@@ -1,0 +1,164 @@
+16:21:03.690 › start http://localhost:9222
+16:21:03.706 › listenDevtoolMsg 已经创建监听事件
+16:21:03.801 › initStats true
+16:21:05.166 › 当前本机Node版本：v14.17.0
+16:21:05.166 › apiServer started on 9001
+16:21:05.167 › wsServer started on 127.0.0.1:9002
+16:21:05.176 › install `vue-devtools` success
+
+16:21:05.310 › referer null
+16:21:05.310 › configRoot /fdt/httprequest/log/vue.config.js
+16:21:05.310 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.1.3_im_refactor_25063_64 Android/8008 (Mi 10; Android 10; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+    'Fdt-Token': 'F0A923FD-1D33-22ED-32C4-42A9831A6176',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+16:21:05.323 › 写入完成
+16:21:05.409 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1641457265,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Thu, 06 Jan 2022 08:21:05 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '0',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.1.3_im_refactor_25063_64 Android/8008 (Mi 10; Android 10; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+      'Fdt-Token': 'F0A923FD-1D33-22ED-32C4-42A9831A6176',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+16:21:05.553 › 写入完成
+16:21:05.766 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+16:21:05.766 › stdout 安装/更新准备就绪..
+16:21:05.771 › checkInnerNetwork 10.92.120.187
+16:21:05.777 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+16:21:05.793 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+16:21:05.794 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+16:21:05.925 › 写入完成
+16:21:06.006 › on:update.ready null
+16:21:06.010 › Checking for update
+16:21:06.014 › requestCookie {}
+16:21:06.014 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+16:21:06.053 › requestCookie {}
+16:21:06.053 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+16:21:06.058 › requestCookie {}
+16:21:06.058 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+16:21:06.063 › requestCookie {}
+16:21:06.063 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+16:21:06.225 › 写入完成
+16:21:06.318 › did-finish-load
+16:21:06.344 › Update for version 2.3.1 is not available (latest version: 2.3.1, downgrade is disallowed).
+16:21:06.345 › updateResult {
+  versionInfo: {
+    version: '2.3.1',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.3.1-mac.zip',
+    sha512: 'ofNTqbQhpD86m+voDT8K87EbpA0NaMYT3PZlfP+GpPPSbuXfPPRplCEOSoMSJPDCx4CyiM/gYVnqbgTgo9FZsA==',
+    releaseNotes: '1、支持MWC容器调试\n2、修复已知问题',
+    releaseDate: '2022-01-05T11:10:48.978Z'
+  },
+  updateInfo: {
+    version: '2.3.1',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.3.1-mac.zip',
+    sha512: 'ofNTqbQhpD86m+voDT8K87EbpA0NaMYT3PZlfP+GpPPSbuXfPPRplCEOSoMSJPDCx4CyiM/gYVnqbgTgo9FZsA==',
+    releaseNotes: '1、支持MWC容器调试\n2、修复已知问题',
+    releaseDate: '2022-01-05T11:10:48.978Z'
+  }
+}
+16:21:06.490 › 写入完成
+16:21:07.973 › 写入完成
+16:21:08.761 › device_manager create
+16:21:08.865 › 写入完成
+16:21:09.209 › 写入完成
+16:21:09.228 › did-finish-load
+16:21:09.319 › 写入完成
+16:21:10.805 › j4a4nnn24ew00000 onTimeout says nothing
+16:21:10.806 › 2ssgy0ol1ck00000 onTimeout says nothing
+16:21:14.665 › 写入完成
+16:21:17.829 › 写入完成
+16:21:19.554 › yvzhk4clx0w00000 onTimeout says nothing
+16:21:20.843 › 写入完成
+20:32:24.607 › device_manager close
+20:32:24.708 › 写入完成
+20:32:44.718 › --closeManagerWin--- {}

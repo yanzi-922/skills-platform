@@ -1,0 +1,152 @@
+17:56:03.719 › start http://localhost:9222
+17:56:03.747 › listenDevtoolMsg 已经创建监听事件
+17:56:03.894 › initStats true
+17:56:05.683 › 当前本机Node版本：v14.17.0
+17:56:05.684 › apiServer started on 9001
+17:56:05.685 › wsServer started on 127.0.0.1:9002
+17:56:05.705 › install `vue-devtools` success
+
+17:56:05.807 › 写入完成
+17:56:05.844 › referer null
+17:56:05.845 › configRoot /fdt/httprequest/log/vue.config.js
+17:56:05.845 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'B43D5A1D-9E0C-D71D-0C4F-AEA319D6C991',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+17:56:05.911 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1628848565,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Fri, 13 Aug 2021 09:56:05 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '0',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+      'Fdt-Token': 'B43D5A1D-9E0C-D71D-0C4F-AEA319D6C991',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+17:56:06.095 › 写入完成
+17:56:06.485 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+17:56:06.486 › stdout 安装/更新准备就绪..
+17:56:06.492 › checkInnerNetwork 10.92.120.187
+17:56:06.497 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+17:56:06.551 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+17:56:06.552 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+17:56:06.664 › on:update.ready null
+17:56:06.668 › Checking for update
+17:56:06.673 › requestCookie {}
+17:56:06.673 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+17:56:06.704 › requestCookie {}
+17:56:06.704 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+17:56:06.717 › requestCookie {}
+17:56:06.718 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+17:56:06.723 › requestCookie {}
+17:56:06.723 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+17:56:06.904 › 写入完成
+17:56:07.180 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+17:56:07.181 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+17:56:07.182 › did-finish-load
+17:56:07.283 › 写入完成
+17:56:09.345 › 写入完成
+17:56:11.560 › 134x2inp7j8g00000 onTimeout says nothing
+17:56:11.561 › fy9id20k2xc00000 onTimeout says nothing
+17:56:12.541 › --closeManagerWin--- {}

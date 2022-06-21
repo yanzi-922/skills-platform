@@ -1,0 +1,1057 @@
+17:23:37.671 › start http://localhost:9222
+17:23:37.697 › listenDevtoolMsg 已经创建监听事件
+17:23:37.868 › initStats true
+17:23:39.537 › 当前本机Node版本：v14.17.0
+17:23:39.538 › apiServer started on 9001
+17:23:39.539 › wsServer started on 127.0.0.1:9002
+17:23:39.548 › install `vue-devtools` success
+
+17:23:39.641 › referer null
+17:23:39.642 › configRoot /fdt/httprequest/log/vue.config.js
+17:23:39.642 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': '2C17DB42-6319-C980-F56F-B2A181857AB9',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+17:23:39.650 › 写入完成
+17:23:39.700 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1628760219,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Thu, 12 Aug 2021 09:23:39 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+      'Fdt-Token': '2C17DB42-6319-C980-F56F-B2A181857AB9',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+17:23:39.707 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+17:23:39.886 › 写入完成
+17:23:40.153 › did-finish-load
+17:23:40.241 › 写入完成
+17:23:44.593 › 4q9pxs5kxts00000 onTimeout says nothing
+17:23:44.594 › fdc6ma09os000000 onTimeout says nothing
+17:24:17.309 › 授权登录成功
+17:24:17.327 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+17:24:17.474 › 写入完成
+17:24:17.643 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+17:24:17.643 › stdout 安装/更新准备就绪..
+17:24:17.653 › checkInnerNetwork 10.92.120.187
+17:24:17.659 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+17:24:17.671 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+17:24:17.672 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+17:24:17.734 › on:update.ready null
+17:24:17.738 › Checking for update
+17:24:17.742 › requestCookie {}
+17:24:17.742 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+17:24:17.773 › requestCookie {}
+17:24:17.773 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+17:24:17.778 › requestCookie {}
+17:24:17.778 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+17:24:17.782 › requestCookie {}
+17:24:17.782 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+17:24:17.882 › 写入完成
+17:24:17.943 › did-finish-load
+17:24:18.070 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+17:24:18.070 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+17:24:18.174 › 写入完成
+17:24:20.086 › HomeWin initEvents 55254b8bfef1aedecff113e5bad61b3e
+17:24:20.112 › this.processStats { start: { status: true, cid: 29104 } }
+17:24:20.122 › Serving "/Applications/fdt.app/Contents/Resources/app.asar.unpacked/devtools-frontend" at http://127.0.0.1:8080
+17:24:20.130 › Ready for changes
+17:24:20.233 › 写入完成
+17:24:20.437 › 写入完成
+17:24:21.045 › 写入完成
+17:24:21.275 › did-finish-load
+17:24:21.616 › 写入完成
+17:24:22.686 › 7j327013vvo00000 onTimeout says nothing
+17:24:22.687 › jf5gb3f6b3400000 onTimeout says nothing
+17:24:22.691 › 55254b8bfef1aedecff113e5bad61b3e {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760262689',
+  currentHref: 'http://local.m.immomo.com:3090/customerService.html?_bid=0&_resize=1',
+  href: 'local.m.immomo.com:3090',
+  pathname: '/customerService.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:24:22.701 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760262689',
+      currentHref: 'http://local.m.immomo.com:3090/customerService.html?_bid=0&_resize=1',
+      href: 'local.m.immomo.com:3090',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:22.728 › referer http://local.m.immomo.com:3090/customerService.html?_bid=0&_resize=1
+17:24:22.729 › configRoot /fdt/httprequest/group/vue.config.js
+17:24:22.729 › sendData {
+  uri: 'http://local.m.immomo.com:3090/group/rank/index',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'FC056473-B8D6-B502-F29E-8693115751A1',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: 'true',
+  qs: {
+    tab: '0',
+    navTab: '1',
+    type: 'week',
+    gid: '',
+    __FDT_URL__: 'http://local.m.immomo.com:3090/group/rank/index',
+    __FDT_METHOD__: 'post',
+    __FDT_JSON__: 'true'
+  }
+}
+17:24:22.766 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'http.request',
+    param: {
+      url: 'http://local.m.immomo.com:3090/group/rank/index',
+      data: '[object]',
+      dataType: 'json',
+      type: 'POST',
+      method: 'post',
+      callback: 'mm._callbacks.request.__BRIDGE_CALLBACK__2_1628760262720',
+      currentHref: 'http://local.m.immomo.com:3090/customerService.html?_bid=0&_resize=1',
+      href: 'local.m.immomo.com:3090',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:22.858 › 写入完成
+17:24:22.901 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3090/customerService.html?_bid=0&_resize=1',
+      href: 'local.m.immomo.com:3090',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:23.042 › 写入完成
+17:24:23.112 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760262689',
+      result: '[object]'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:24:23.121 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.request.__BRIDGE_CALLBACK__2_1628760262720',
+      result: '[object]'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:24:23.470 › 写入完成
+17:24:24.362 › procressCallback plugin:ready
+17:24:24.463 › 写入完成
+17:24:25.516 › 写入完成
+17:24:25.753 › procressCallback server.start
+17:24:25.860 › 写入完成
+17:24:26.056 › 写入完成
+17:24:29.842 › 写入完成
+17:24:30.714 › 写入完成
+17:24:31.182 › 55254b8bfef1aedecff113e5bad61b3e {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760271174',
+  currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/customerService.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:24:31.191 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760271174',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:31.216 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'http.request',
+    param: {
+      url: 'http://local.m.immomo.com:3091/group/rank/index',
+      data: '[object]',
+      dataType: 'json',
+      type: 'POST',
+      method: 'post',
+      callback: 'mm._callbacks.request.__BRIDGE_CALLBACK__2_1628760271212',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:31.222 › referer http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1
+17:24:31.222 › configRoot /fdt/httprequest/group/vue.config.js
+17:24:31.222 › sendData {
+  uri: 'http://local.m.immomo.com:3091/group/rank/index',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'FC056473-B8D6-B502-F29E-8693115751A1',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: 'true',
+  qs: {
+    tab: '0',
+    navTab: '1',
+    type: 'week',
+    gid: '',
+    __FDT_URL__: 'http://local.m.immomo.com:3091/group/rank/index',
+    __FDT_METHOD__: 'post',
+    __FDT_JSON__: 'true'
+  }
+}
+17:24:31.357 › 写入完成
+17:24:31.488 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:31.585 › 写入完成
+17:24:31.641 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760271174',
+      result: '[object]'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:24:31.720 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.request.__BRIDGE_CALLBACK__2_1628760271212',
+      result: '[object]'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:24:55.182 › 55254b8bfef1aedecff113e5bad61b3e {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760295180',
+  currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/customerService.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:24:55.186 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760295180',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:55.243 › referer http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256
+17:24:55.243 › configRoot /fdt/httprequest/group/vue.config.js
+17:24:55.243 › sendData {
+  uri: 'http://local.m.immomo.com:3091/group/rank/index',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'FC056473-B8D6-B502-F29E-8693115751A1',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: 'true',
+  qs: {
+    tab: '0',
+    navTab: '1',
+    type: 'week',
+    gid: '',
+    __FDT_URL__: 'http://local.m.immomo.com:3091/group/rank/index',
+    __FDT_METHOD__: 'post',
+    __FDT_JSON__: 'true'
+  }
+}
+17:24:55.270 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'http.request',
+    param: {
+      url: 'http://local.m.immomo.com:3091/group/rank/index',
+      data: '[object]',
+      dataType: 'json',
+      type: 'POST',
+      method: 'post',
+      callback: 'mm._callbacks.request.__BRIDGE_CALLBACK__2_1628760295236',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:55.374 › 写入完成
+17:24:55.407 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:24:55.501 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1628760295180',
+      result: '[object]'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:24:55.506 › 写入完成
+17:24:55.556 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.request.__BRIDGE_CALLBACK__2_1628760295236',
+      result: '[object]'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:07.526 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__3_1628760307520',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:07.530 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__3_1628760307520',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:07.630 › 写入完成
+17:25:09.209 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__4_1628760309198',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:09.214 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__4_1628760309198',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:09.307 › 写入完成
+17:25:41.957 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__5_1628760341946',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:41.962 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__5_1628760341946',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:42.058 › 写入完成
+17:25:42.646 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__6_1628760342635',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:42.650 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__6_1628760342635',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:42.746 › 写入完成
+17:25:43.302 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__7_1628760343292',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:43.306 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__7_1628760343292',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:43.403 › 写入完成
+17:25:43.505 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__8_1628760343495',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:43.509 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__8_1628760343495',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:43.603 › 写入完成
+17:25:43.672 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__9_1628760343661',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:43.676 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__9_1628760343661',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:43.771 › 写入完成
+17:25:43.871 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'media.shotVideo',
+    param: {
+      save: 1,
+      param: '[object]',
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__10_1628760343860',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:25:43.876 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.shotVideo.__BRIDGE_CALLBACK__10_1628760343860',
+      result: 'mm.media.shotVideo暂未模拟'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:25:43.969 › 写入完成
+17:27:10.733 › 写入完成
+17:27:10.959 › 写入完成
+17:27:11.691 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:27:11.852 › 写入完成
+17:31:17.582 › 写入完成
+17:31:17.818 › 写入完成
+17:31:18.775 › 写入完成
+17:31:19.031 › 写入完成
+17:31:47.126 › 写入完成
+17:31:47.336 › 写入完成
+17:31:47.901 › 写入完成
+17:31:48.020 › 写入完成
+17:55:07.980 › 写入完成
+17:55:08.207 › 写入完成
+17:55:09.640 › 写入完成
+17:55:09.851 › 写入完成
+17:58:42.689 › 写入完成
+17:58:42.895 › 写入完成
+17:58:43.633 › 写入完成
+18:00:34.057 › 写入完成
+18:00:34.277 › 写入完成
+18:00:35.056 › 写入完成
+18:01:20.685 › 写入完成
+18:01:20.941 › 写入完成
+18:01:21.912 › 写入完成
+18:01:30.101 › 写入完成
+18:01:30.415 › 写入完成
+18:01:31.162 › 写入完成
+18:01:44.427 › 写入完成
+18:01:44.634 › 写入完成
+18:01:45.320 › 写入完成
+18:03:53.955 › 写入完成
+18:03:54.172 › 写入完成
+18:03:55.040 › 写入完成
+18:03:55.166 › 写入完成
+18:09:17.458 › 写入完成
+18:09:17.692 › 写入完成
+18:09:18.551 › 写入完成
+18:09:34.070 › 写入完成
+18:09:34.286 › 写入完成
+18:09:34.731 › 写入完成
+18:09:52.728 › 写入完成
+18:09:52.948 › 写入完成
+18:09:53.440 › 写入完成
+18:31:41.496 › 写入完成
+18:31:41.723 › 写入完成
+18:31:42.528 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:31:42.629 › 写入完成
+18:31:42.838 › 写入完成
+18:35:18.466 › 写入完成
+18:35:18.690 › 写入完成
+18:35:19.296 › 写入完成
+18:35:19.355 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:35:19.457 › 写入完成
+18:35:46.746 › 写入完成
+18:35:46.958 › 写入完成
+18:35:47.635 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:35:47.735 › 写入完成
+18:35:47.918 › 写入完成
+18:40:33.736 › 写入完成
+18:40:33.952 › 写入完成
+18:40:34.528 › 写入完成
+18:40:34.604 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:40:34.709 › 写入完成
+18:50:28.785 › 写入完成
+18:50:28.998 › 写入完成
+18:50:29.691 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:50:29.796 › 写入完成
+18:50:30.083 › 写入完成
+18:50:31.649 › 写入完成
+18:50:31.965 › 写入完成
+18:50:32.567 › 写入完成
+18:51:12.324 › 写入完成
+18:51:12.547 › 写入完成
+18:51:12.993 › 写入完成
+18:51:13.095 › 写入完成
+18:51:13.153 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:51:13.253 › 写入完成
+18:53:28.288 › 写入完成
+18:53:28.506 › 写入完成
+18:53:29.184 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:53:29.288 › 写入完成
+18:53:29.430 › 写入完成
+18:53:29.562 › 写入完成
+18:59:08.909 › 写入完成
+18:59:09.137 › 写入完成
+18:59:10.106 › 写入完成
+18:59:10.185 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+18:59:10.288 › 写入完成
+18:59:15.413 › 写入完成
+18:59:15.633 › 写入完成
+18:59:15.829 › 写入完成
+19:00:02.022 › 写入完成
+19:00:02.233 › 写入完成
+19:00:02.968 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+19:00:03.165 › 写入完成
+19:00:03.279 › 写入完成
+19:00:05.571 › 写入完成
+19:00:05.796 › 写入完成
+19:00:05.954 › 写入完成
+19:03:17.959 › 写入完成
+19:03:18.165 › 写入完成
+19:03:19.023 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setTitle',
+    param: {
+      title: 'MOMO客服',
+      currentHref: 'http://local.m.immomo.com:3091/customerService.html?_bid=0&_resize=1&_ui=256',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/customerService.html',
+      protocol: 'http:'
+    },
+    id: '55254b8bfef1aedecff113e5bad61b3e',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+19:03:19.125 › 写入完成
+19:10:25.929 › this.processStats { start: { status: true, cid: 29104 } }
+19:10:26.046 › child_process 29104 has been closed
+19:10:26.048 › 写入完成
+19:10:48.955 › --closeManagerWin--- {}

@@ -1,0 +1,947 @@
+19:03:00.131 › start http://localhost:9222
+19:03:00.175 › listenDevtoolMsg 已经创建监听事件
+19:03:00.381 › initStats true
+19:03:02.250 › 当前本机Node版本：v14.17.0
+19:03:02.251 › apiServer started on 9001
+19:03:02.252 › wsServer started on 127.0.0.1:9002
+19:03:02.261 › install `vue-devtools` success
+
+19:03:02.362 › referer null
+19:03:02.362 › configRoot /fdt/httprequest/log/vue.config.js
+19:03:02.362 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'B684949C-1CF5-EB88-87F1-C201356258C4',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+19:03:02.374 › 写入完成
+19:03:02.440 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1631012582,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Tue, 07 Sep 2021 11:03:02 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+      'Fdt-Token': 'B684949C-1CF5-EB88-87F1-C201356258C4',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+19:03:02.446 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+19:03:02.629 › 写入完成
+19:03:03.200 › did-finish-load
+19:03:03.289 › 写入完成
+19:03:07.316 › tyuse6g3is000000 onTimeout says nothing
+19:03:07.317 › plw36wpnx4w00000 onTimeout says nothing
+19:03:17.950 › 授权登录成功
+19:03:17.967 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+19:03:18.097 › 写入完成
+19:03:18.271 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+19:03:18.272 › stdout 安装/更新准备就绪..
+19:03:18.281 › checkInnerNetwork 10.92.120.187
+19:03:18.286 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+19:03:18.303 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+19:03:18.304 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+19:03:18.372 › on:update.ready null
+19:03:18.376 › Checking for update
+19:03:18.380 › requestCookie {}
+19:03:18.380 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+19:03:18.410 › requestCookie {}
+19:03:18.410 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+19:03:18.415 › requestCookie {}
+19:03:18.415 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+19:03:18.419 › requestCookie {}
+19:03:18.420 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+19:03:18.520 › 写入完成
+19:03:18.576 › did-finish-load
+19:03:18.777 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+19:03:18.778 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+19:03:18.883 › 写入完成
+19:03:20.026 › 写入完成
+19:03:21.786 › device_manager create
+19:03:21.889 › 写入完成
+19:03:22.276 › 写入完成
+19:03:22.381 › did-finish-load
+19:03:22.438 › 写入完成
+19:03:23.313 › 4wf30fejgk800000 onTimeout says nothing
+19:03:23.321 › q9e3f6rhg4w00000 onTimeout says nothing
+19:03:34.505 › 写入完成
+19:03:35.338 › 写入完成
+19:03:37.337 › 写入完成
+19:03:39.133 › vwfm1iag7kg00000 onTimeout says nothing
+19:03:40.286 › 写入完成
+19:03:41.536 › 写入完成
+19:03:41.937 › 写入完成
+19:03:42.313 › 写入完成
+19:03:43.263 › 写入完成
+19:03:43.966 › 写入完成
+19:03:44.770 › 写入完成
+19:03:45.256 › 写入完成
+19:03:45.917 › 真机bridges面板 又读取了文件
+19:03:46.004 › 写入完成
+19:03:46.407 › did-finish-load
+19:03:46.408 › did-finish-load
+19:03:46.408 › DevtoolsWin-opts.title 意见反馈
+19:03:46.496 › 写入完成
+19:03:47.524 › 写入完成
+19:03:47.973 › 写入完成
+19:03:48.673 › 写入完成
+19:03:49.352 › 写入完成
+19:03:50.681 › 写入完成
+19:03:51.255 › 187w60uzog9s00000 onTimeout says nothing
+19:03:52.305 › 写入完成
+19:03:55.295 › 写入完成
+19:03:56.008 › 写入完成
+19:03:57.660 › 写入完成
+19:03:58.261 › 写入完成
+19:03:59.210 › 写入完成
+19:04:01.336 › 写入完成
+19:04:04.303 › 写入完成
+19:04:07.266 › 写入完成
+19:04:07.665 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:10.344 › 写入完成
+19:04:12.787 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:13.314 › 写入完成
+19:04:16.311 › 写入完成
+19:04:17.905 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:19.353 › 写入完成
+19:04:22.326 › 写入完成
+19:04:22.923 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:24.823 › 写入完成
+19:04:24.922 › 写入完成
+19:04:25.292 › 写入完成
+19:04:26.753 › 写入完成
+19:04:26.970 › 写入完成
+19:04:28.256 › 写入完成
+19:04:31.325 › 写入完成
+19:04:32.483 › 写入完成
+19:04:34.259 › 写入完成
+19:04:34.829 › 写入完成
+19:04:37.259 › 写入完成
+19:04:39.079 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:40.276 › 写入完成
+19:04:41.717 › 写入完成
+19:04:42.158 › 写入完成
+19:04:43.314 › 写入完成
+19:04:46.287 › 写入完成
+19:04:49.141 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:49.360 › 写入完成
+19:04:52.287 › 写入完成
+19:04:54.258 › q9e3f6rhg4w00000 onTimeout says nothing
+19:04:54.470 › 写入完成
+19:04:54.659 › 写入完成
+19:04:55.311 › 写入完成
+19:04:56.292 › 写入完成
+19:04:56.596 › 写入完成
+19:04:58.369 › 写入完成
+19:04:59.672 › 写入完成
+19:05:01.412 › 写入完成
+19:05:02.338 › 写入完成
+19:05:04.253 › 写入完成
+19:05:07.286 › 写入完成
+19:05:09.518 › q9e3f6rhg4w00000 onTimeout says nothing
+19:05:10.253 › 写入完成
+19:05:13.323 › 写入完成
+19:05:14.636 › q9e3f6rhg4w00000 onTimeout says nothing
+19:05:16.263 › 写入完成
+19:05:19.263 › 写入完成
+19:05:20.077 › 写入完成
+19:05:20.823 › 写入完成
+19:05:22.330 › 写入完成
+19:05:23.358 › 写入完成
+19:05:25.261 › 写入完成
+19:05:27.292 › 写入完成
+19:05:28.434 › 写入完成
+19:05:29.294 › 写入完成
+19:05:30.742 › 写入完成
+19:05:31.262 › 写入完成
+19:05:34.269 › 写入完成
+19:05:37.293 › 写入完成
+19:05:38.864 › 写入完成
+19:05:40.136 › q9e3f6rhg4w00000 onTimeout says nothing
+19:05:40.287 › 写入完成
+19:05:42.916 › 写入完成
+19:05:43.297 › 写入完成
+19:05:44.344 › 写入完成
+19:05:45.206 › q9e3f6rhg4w00000 onTimeout says nothing
+19:05:45.275 › 写入完成
+19:05:46.273 › 写入完成
+19:05:46.685 › 写入完成
+19:05:49.347 › 写入完成
+19:05:51.062 › q9e3f6rhg4w00000 onTimeout says nothing
+19:05:52.337 › 写入完成
+19:05:55.310 › 写入完成
+19:05:56.110 › q9e3f6rhg4w00000 onTimeout says nothing
+19:05:58.373 › 写入完成
+19:06:01.230 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:01.562 › 写入完成
+19:06:04.259 › 写入完成
+19:06:06.465 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:07.295 › 写入完成
+19:06:10.416 › 写入完成
+19:06:11.571 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:13.327 › 写入完成
+19:06:16.298 › 写入完成
+19:06:16.732 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:19.374 › 写入完成
+19:06:21.786 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:22.339 › 写入完成
+19:06:25.306 › 写入完成
+19:06:26.828 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:28.292 › 写入完成
+19:06:31.352 › 写入完成
+19:06:31.858 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:34.318 › 写入完成
+19:06:36.965 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:37.260 › 写入完成
+19:06:39.124 › 写入完成
+19:06:40.363 › 写入完成
+19:06:41.346 › 写入完成
+19:06:42.089 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:43.334 › 写入完成
+19:06:44.047 › 写入完成
+19:06:46.266 › 写入完成
+19:06:46.653 › 写入完成
+19:06:47.182 › 写入完成
+19:06:47.784 › 写入完成
+19:06:49.370 › 写入完成
+19:06:50.554 › 写入完成
+19:06:51.216 › 写入完成
+19:06:52.128 › q9e3f6rhg4w00000 onTimeout says nothing
+19:06:52.237 › 写入完成
+19:06:52.444 › 写入完成
+19:06:55.317 › 写入完成
+19:06:57.880 › 写入完成
+19:06:58.284 › 写入完成
+19:07:01.352 › 写入完成
+19:07:02.347 › 写入完成
+19:07:04.322 › 写入完成
+19:07:04.951 › 写入完成
+19:07:07.292 › 写入完成
+19:07:09.032 › 写入完成
+19:07:10.276 › 写入完成
+19:07:10.925 › 写入完成
+19:07:12.411 › 写入完成
+19:07:13.334 › 写入完成
+19:07:15.380 › 写入完成
+19:07:16.254 › 写入完成
+19:07:17.020 › 写入完成
+19:07:17.524 › q9e3f6rhg4w00000 onTimeout says nothing
+19:07:17.837 › 写入完成
+19:07:19.346 › 写入完成
+19:07:20.397 › 写入完成
+19:07:22.351 › 写入完成
+19:07:22.536 › q9e3f6rhg4w00000 onTimeout says nothing
+19:07:23.537 › 写入完成
+19:07:25.007 › 写入完成
+19:07:25.252 › 写入完成
+19:07:27.414 › 写入完成
+19:07:28.061 › 写入完成
+19:07:28.259 › 写入完成
+19:07:29.996 › 写入完成
+19:07:30.840 › 写入完成
+19:07:31.259 › 写入完成
+19:07:31.518 › 写入完成
+19:07:32.965 › 写入完成
+19:07:33.182 › q9e3f6rhg4w00000 onTimeout says nothing
+19:07:34.269 › 写入完成
+19:07:34.632 › 写入完成
+19:07:37.294 › 写入完成
+19:07:40.363 › 写入完成
+19:07:43.325 › q9e3f6rhg4w00000 onTimeout says nothing
+19:07:43.376 › 写入完成
+19:07:46.410 › 写入完成
+19:07:49.073 › q9e3f6rhg4w00000 onTimeout says nothing
+19:07:49.276 › 写入完成
+19:07:52.350 › 写入完成
+19:07:55.101 › q9e3f6rhg4w00000 onTimeout says nothing
+19:07:55.274 › 写入完成
+19:07:58.297 › 写入完成
+19:08:01.141 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:01.358 › 写入完成
+19:08:04.332 › 写入完成
+19:08:07.180 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:07.296 › 写入完成
+19:08:10.369 › 写入完成
+19:08:13.123 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:13.337 › 写入完成
+19:08:16.313 › 写入完成
+19:08:19.081 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:19.378 › 写入完成
+19:08:22.352 › 写入完成
+19:08:25.106 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:25.324 › 写入完成
+19:08:28.276 › 写入完成
+19:08:31.145 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:31.265 › 写入完成
+19:08:34.336 › 写入完成
+19:08:37.080 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:37.300 › 写入完成
+19:08:40.281 › 写入完成
+19:08:43.121 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:43.363 › 写入完成
+19:08:46.327 › 写入完成
+19:08:49.163 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:49.387 › 写入完成
+19:08:52.359 › 写入完成
+19:08:55.104 › q9e3f6rhg4w00000 onTimeout says nothing
+19:08:55.327 › 写入完成
+19:08:58.297 › 写入完成
+19:09:01.145 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:01.282 › 写入完成
+19:09:04.336 › 写入完成
+19:09:05.281 › 写入完成
+19:09:07.093 › 写入完成
+19:09:07.262 › 写入完成
+19:09:09.758 › 写入完成
+19:09:10.265 › 写入完成
+19:09:13.128 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:13.347 › 写入完成
+19:09:16.320 › 写入完成
+19:09:18.250 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:19.294 › 写入完成
+19:09:22.466 › 写入完成
+19:09:23.368 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:25.387 › 写入完成
+19:09:28.405 › 写入完成
+19:09:28.424 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:31.390 › 写入完成
+19:09:33.456 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:34.071 › 写入完成
+19:09:34.340 › 写入完成
+19:09:35.652 › 写入完成
+19:09:35.836 › 写入完成
+19:09:35.957 › 写入完成
+19:09:37.270 › 写入完成
+19:09:40.379 › 写入完成
+19:09:43.355 › 写入完成
+19:09:43.524 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:46.422 › 写入完成
+19:09:48.570 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:49.299 › 写入完成
+19:09:52.370 › 写入完成
+19:09:53.678 › q9e3f6rhg4w00000 onTimeout says nothing
+19:09:55.278 › 写入完成
+19:09:58.442 › 写入完成
+19:09:58.800 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:01.277 › 写入完成
+19:10:03.854 › 写入完成
+19:10:04.025 › 写入完成
+19:10:04.278 › 写入完成
+19:10:05.144 › 写入完成
+19:10:07.308 › 写入完成
+19:10:10.330 › 写入完成
+19:10:13.357 › 写入完成
+19:10:14.059 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:16.338 › 写入完成
+19:10:19.176 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:19.385 › 写入完成
+19:10:19.675 › 写入完成
+19:10:19.877 › 写入完成
+19:10:20.908 › 写入完成
+19:10:21.182 › 写入完成
+19:10:21.385 › 写入完成
+19:10:21.608 › 写入完成
+19:10:21.902 › 写入完成
+19:10:22.388 › 写入完成
+19:10:22.772 › 写入完成
+19:10:24.511 › 写入完成
+19:10:25.379 › 写入完成
+19:10:26.153 › 写入完成
+19:10:28.305 › 写入完成
+19:10:29.417 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:31.379 › 写入完成
+19:10:34.447 › 写入完成
+19:10:34.455 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:37.417 › 写入完成
+19:10:39.552 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:40.287 › 写入完成
+19:10:43.359 › 写入完成
+19:10:44.674 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:46.326 › 写入完成
+19:10:49.295 › 写入完成
+19:10:49.791 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:52.367 › 写入完成
+19:10:54.913 › q9e3f6rhg4w00000 onTimeout says nothing
+19:10:55.254 › 写入完成
+19:10:58.310 › 写入完成
+19:11:00.031 › q9e3f6rhg4w00000 onTimeout says nothing
+19:11:01.286 › 写入完成
+19:11:04.349 › 写入完成
+19:11:05.152 › q9e3f6rhg4w00000 onTimeout says nothing
+19:11:07.318 › 写入完成
+19:11:10.182 › q9e3f6rhg4w00000 onTimeout says nothing
+19:11:10.389 › 写入完成
+19:11:12.409 › 写入完成
+19:11:12.819 › 写入完成
+19:11:13.359 › 写入完成
+19:11:14.130 › 写入完成
+19:11:14.445 › 写入完成
+19:11:14.756 › 写入完成
+19:11:16.334 › 写入完成
+19:11:19.324 › 写入完成
+19:11:20.330 › q9e3f6rhg4w00000 onTimeout says nothing
+19:11:22.297 › 写入完成
+19:11:23.087 › 写入完成
+19:11:23.747 › 写入完成
+19:11:24.582 › 写入完成
+19:11:25.340 › 写入完成
+19:11:26.380 › 写入完成
+19:11:26.682 › 写入完成
+19:11:27.693 › 写入完成
+19:11:28.270 › 写入完成
+19:11:30.063 › 写入完成
+19:11:31.254 › 写入完成
+19:11:31.937 › 写入完成
+19:11:32.607 › 写入完成
+19:11:33.576 › 写入完成
+19:11:34.098 › 写入完成
+19:11:34.298 › 写入完成
+19:11:37.330 › 写入完成
+19:11:40.301 › 写入完成
+19:11:41.926 › q9e3f6rhg4w00000 onTimeout says nothing
+19:11:43.364 › 写入完成
+19:11:46.333 › 写入完成
+19:11:47.036 › q9e3f6rhg4w00000 onTimeout says nothing
+19:11:49.298 › 写入完成
+19:11:50.927 › 写入完成
+19:11:52.373 › 写入完成
+19:11:52.894 › 写入完成
+19:11:53.441 › 写入完成
+19:11:55.345 › 写入完成
+19:11:56.778 › 写入完成
+19:11:58.382 › 写入完成
+19:12:00.131 › 写入完成
+19:12:01.287 › 写入完成
+19:12:01.787 › 写入完成
+19:12:04.266 › 写入完成
+19:12:07.328 › 写入完成
+19:12:08.228 › q9e3f6rhg4w00000 onTimeout says nothing
+19:12:10.302 › 写入完成
+19:12:13.352 › q9e3f6rhg4w00000 onTimeout says nothing
+19:12:13.368 › 写入完成
+19:12:16.339 › 写入完成
+19:12:18.375 › q9e3f6rhg4w00000 onTimeout says nothing
+19:12:19.405 › 写入完成
+19:12:22.376 › 写入完成
+19:12:23.493 › q9e3f6rhg4w00000 onTimeout says nothing
+19:12:25.348 › 写入完成
+19:12:28.316 › 写入完成
+19:12:28.609 › q9e3f6rhg4w00000 onTimeout says nothing
+19:12:31.267 › 写入完成
+19:12:33.760 › 写入完成
+19:12:33.878 › 写入完成
+19:12:34.357 › 写入完成
+19:12:35.506 › 写入完成
+19:12:35.710 › 写入完成
+19:12:35.849 › 写入完成
+19:12:37.262 › 写入完成
+19:12:40.287 › 写入完成
+19:12:43.370 › 写入完成
+19:12:43.867 › q9e3f6rhg4w00000 onTimeout says nothing
+19:12:45.252 › 写入完成
+19:12:46.339 › 写入完成
+19:12:46.678 › 写入完成
+19:12:48.366 › 写入完成
+19:12:49.273 › 写入完成
+19:12:49.684 › 写入完成
+19:12:50.010 › 写入完成
+19:12:51.384 › 写入完成
+19:12:51.970 › 写入完成
+19:12:52.385 › 写入完成
+19:12:52.787 › 写入完成
+19:12:52.932 › 写入完成
+19:12:55.354 › 写入完成
+19:12:56.860 › 写入完成
+19:12:58.324 › 写入完成
+19:13:01.274 › 写入完成
+19:13:04.362 › 写入完成
+19:13:07.358 › 写入完成
+19:13:10.259 › 写入完成
+19:13:13.266 › 写入完成
+19:13:16.260 › 写入完成
+19:13:19.273 › 写入完成
+19:13:22.264 › 写入完成
+19:13:25.259 › 写入完成
+19:13:28.832 › 写入完成
+19:13:31.267 › 写入完成
+19:13:34.265 › 写入完成
+19:13:37.264 › 写入完成
+19:13:40.266 › 写入完成
+19:13:43.259 › 写入完成
+19:13:46.264 › 写入完成
+19:13:49.254 › 写入完成
+19:13:52.293 › 写入完成
+19:13:55.358 › 写入完成
+19:13:58.284 › 写入完成
+19:14:01.297 › 写入完成
+19:14:04.370 › 写入完成
+19:14:07.337 › 写入完成
+19:14:10.258 › 写入完成
+19:14:13.281 › 写入完成
+19:14:16.348 › 写入完成
+19:14:19.320 › 写入完成
+19:14:22.392 › 写入完成
+19:14:25.362 › 写入完成
+19:14:28.299 › 写入完成
+19:14:31.310 › 写入完成
+19:14:34.374 › 写入完成
+19:14:37.340 › 写入完成
+19:14:40.066 › 写入完成
+19:14:40.257 › 写入完成
+19:14:41.561 › 写入完成
+19:14:43.279 › 写入完成
+19:14:44.926 › 写入完成
+19:14:46.253 › 写入完成
+19:14:47.076 › 写入完成
+19:14:47.682 › 写入完成
+19:14:48.780 › 写入完成
+19:14:49.258 › 写入完成
+19:14:52.279 › 写入完成
+19:14:53.650 › 真机bridges面板 又读取了文件
+19:14:53.738 › 写入完成
+19:14:53.960 › 写入完成
+19:14:54.043 › did-finish-load
+19:14:54.043 › did-finish-load
+19:14:54.044 › DevtoolsWin-opts.title 意见反馈
+19:14:54.149 › 写入完成
+19:14:55.275 › 写入完成
+19:14:55.381 › 写入完成
+19:14:58.274 › 写入完成
+19:14:58.754 › jyx11kpeg3k00000 onTimeout says nothing
+19:15:01.280 › 写入完成
+19:15:03.846 › 187w60uzog9s00000 onTimeout says nothing
+19:15:04.377 › 写入完成
+19:15:07.343 › 写入完成
+19:15:08.881 › 187w60uzog9s00000 onTimeout says nothing
+19:15:10.259 › 写入完成
+19:15:13.294 › 写入完成
+19:15:13.930 › 187w60uzog9s00000 onTimeout says nothing
+19:15:16.356 › 写入完成
+19:15:18.969 › 187w60uzog9s00000 onTimeout says nothing
+19:15:19.324 › 写入完成
+19:15:22.274 › 写入完成
+19:15:24.000 › 187w60uzog9s00000 onTimeout says nothing
+19:15:25.368 › 写入完成
+19:15:28.305 › 写入完成
+19:15:29.027 › 187w60uzog9s00000 onTimeout says nothing
+19:15:31.378 › 写入完成
+19:15:34.054 › 187w60uzog9s00000 onTimeout says nothing
+19:15:34.266 › 写入完成
+19:15:37.351 › 写入完成
+19:15:39.086 › 187w60uzog9s00000 onTimeout says nothing
+19:15:40.256 › 写入完成
+19:15:43.293 › 写入完成
+19:15:44.114 › 187w60uzog9s00000 onTimeout says nothing
+19:15:46.364 › 写入完成
+19:15:47.690 › 写入完成
+19:15:47.887 › 写入完成
+19:15:49.159 › 187w60uzog9s00000 onTimeout says nothing
+19:15:49.259 › 写入完成
+19:15:52.273 › 写入完成
+19:15:55.150 › 187w60uzog9s00000 onTimeout says nothing
+19:15:55.301 › 写入完成
+19:15:58.337 › 写入完成
+19:16:01.297 › 187w60uzog9s00000 onTimeout says nothing
+19:16:01.312 › 写入完成
+19:16:04.344 › 写入完成
+19:16:07.089 › 187w60uzog9s00000 onTimeout says nothing
+19:16:07.351 › 写入完成
+19:16:10.318 › 写入完成
+19:16:13.169 › 187w60uzog9s00000 onTimeout says nothing
+19:16:13.394 › 写入完成
+19:16:16.361 › 写入完成
+19:16:19.213 › 187w60uzog9s00000 onTimeout says nothing
+19:16:19.331 › 写入完成
+19:16:22.277 › 写入完成
+19:16:25.165 › 187w60uzog9s00000 onTimeout says nothing
+19:16:25.373 › 写入完成
+19:16:28.344 › 写入完成
+19:16:31.095 › 187w60uzog9s00000 onTimeout says nothing
+19:16:31.309 › 写入完成
+19:16:34.387 › 写入完成
+19:16:37.136 › 187w60uzog9s00000 onTimeout says nothing
+19:16:37.357 › 写入完成
+19:16:40.327 › 写入完成
+19:16:43.181 › 187w60uzog9s00000 onTimeout says nothing
+19:16:43.395 › 写入完成
+19:16:46.360 › 写入完成
+19:16:49.115 › 187w60uzog9s00000 onTimeout says nothing
+19:16:49.342 › 写入完成
+19:16:52.300 › 写入完成
+19:16:55.153 › 187w60uzog9s00000 onTimeout says nothing
+19:16:55.378 › 写入完成
+19:16:58.344 › 写入完成
+19:17:01.099 › 187w60uzog9s00000 onTimeout says nothing
+19:17:01.322 › 写入完成
+19:17:04.281 › 写入完成
+19:17:07.097 › 187w60uzog9s00000 onTimeout says nothing
+19:17:07.358 › 写入完成
+19:17:10.330 › 写入完成
+19:17:13.182 › 187w60uzog9s00000 onTimeout says nothing
+19:17:13.292 › 写入完成
+19:17:16.365 › 写入完成
+19:17:19.121 › 187w60uzog9s00000 onTimeout says nothing
+19:17:19.337 › 写入完成
+19:17:22.281 › 写入完成
+19:17:25.160 › 187w60uzog9s00000 onTimeout says nothing
+19:17:25.394 › 写入完成
+19:17:28.354 › 写入完成
+19:17:31.204 › 187w60uzog9s00000 onTimeout says nothing
+19:17:31.316 › 写入完成
+19:17:34.301 › 写入完成
+19:17:37.140 › 187w60uzog9s00000 onTimeout says nothing
+19:17:37.365 › 写入完成
+19:17:40.337 › 写入完成
+19:17:43.183 › 187w60uzog9s00000 onTimeout says nothing
+19:17:43.315 › 写入完成
+19:17:46.369 › 写入完成
+19:17:49.118 › 187w60uzog9s00000 onTimeout says nothing
+19:17:49.358 › 写入完成
+19:17:52.310 › 写入完成
+19:17:55.086 › 187w60uzog9s00000 onTimeout says nothing
+19:17:55.382 › 写入完成
+19:17:58.354 › 写入完成
+19:18:01.086 › 187w60uzog9s00000 onTimeout says nothing
+19:18:01.324 › 写入完成
+19:18:04.291 › 写入完成
+19:18:07.149 › 187w60uzog9s00000 onTimeout says nothing
+19:18:07.362 › 写入完成
+19:18:10.348 › 写入完成
+19:18:13.187 › 187w60uzog9s00000 onTimeout says nothing
+19:18:13.304 › 写入完成
+19:18:16.374 › 写入完成
+19:18:19.092 › 187w60uzog9s00000 onTimeout says nothing
+19:18:19.342 › 写入完成
+19:18:22.319 › 写入完成
+19:18:25.168 › 187w60uzog9s00000 onTimeout says nothing
+19:18:25.388 › 写入完成
+19:18:28.465 › 写入完成
+19:18:31.110 › 187w60uzog9s00000 onTimeout says nothing
+19:18:31.327 › 写入完成
+19:18:34.295 › 写入完成
+19:18:37.149 › 187w60uzog9s00000 onTimeout says nothing
+19:18:37.366 › 写入完成
+19:18:40.391 › 写入完成
+19:18:43.186 › 187w60uzog9s00000 onTimeout says nothing
+19:18:43.308 › 写入完成
+19:18:46.374 › 写入完成
+19:18:49.132 › 187w60uzog9s00000 onTimeout says nothing
+19:18:49.352 › 写入完成
+19:18:52.387 › 写入完成
+19:18:55.170 › 187w60uzog9s00000 onTimeout says nothing
+19:18:55.387 › 写入完成
+19:18:58.465 › 写入完成
+19:19:01.222 › 187w60uzog9s00000 onTimeout says nothing
+19:19:01.287 › 写入完成
+19:19:04.403 › 写入完成
+19:19:07.155 › 187w60uzog9s00000 onTimeout says nothing
+19:19:07.372 › 写入完成
+19:19:10.393 › 写入完成
+19:19:13.191 › 187w60uzog9s00000 onTimeout says nothing
+19:19:13.309 › 写入完成
+19:19:16.381 › 写入完成
+19:19:19.129 › 187w60uzog9s00000 onTimeout says nothing
+19:19:19.363 › 写入完成
+19:19:22.320 › 写入完成
+19:19:25.178 › 187w60uzog9s00000 onTimeout says nothing
+19:19:25.394 › 写入完成
+19:19:28.361 › 写入完成
+19:19:31.114 › 187w60uzog9s00000 onTimeout says nothing
+19:19:31.337 › 写入完成
+19:19:34.286 › 写入完成
+19:19:37.155 › 187w60uzog9s00000 onTimeout says nothing
+19:19:37.376 › 写入完成
+19:19:40.346 › 写入完成
+19:19:43.097 › 187w60uzog9s00000 onTimeout says nothing
+19:19:43.417 › 写入完成
+19:19:46.287 › 写入完成
+19:19:49.136 › 187w60uzog9s00000 onTimeout says nothing
+19:19:49.367 › 写入完成
+19:19:52.324 › 写入完成
+19:19:55.094 › 187w60uzog9s00000 onTimeout says nothing
+19:19:55.296 › 写入完成
+19:19:58.396 › 写入完成
+19:20:01.215 › 187w60uzog9s00000 onTimeout says nothing
+19:20:01.337 › 写入完成
+19:20:04.282 › 写入完成
+19:20:07.157 › 187w60uzog9s00000 onTimeout says nothing
+19:20:07.376 › 写入完成
+19:20:10.342 › 写入完成
+19:20:13.181 › 187w60uzog9s00000 onTimeout says nothing
+19:20:13.301 › 写入完成
+19:20:16.391 › 写入完成
+19:20:19.140 › 187w60uzog9s00000 onTimeout says nothing
+19:20:19.358 › 写入完成
+19:20:22.317 › 写入完成
+19:20:25.093 › 187w60uzog9s00000 onTimeout says nothing
+19:20:25.303 › 写入完成
+19:20:28.314 › 写入完成
+19:20:31.121 › 187w60uzog9s00000 onTimeout says nothing
+19:20:31.346 › 写入完成
+19:20:34.288 › 写入完成
+19:20:37.211 › 187w60uzog9s00000 onTimeout says nothing
+19:20:37.336 › 写入完成
+19:20:40.350 › 写入完成
+19:20:43.114 › 187w60uzog9s00000 onTimeout says nothing
+19:20:43.325 › 写入完成
+19:20:46.407 › 写入完成
+19:20:49.143 › 187w60uzog9s00000 onTimeout says nothing
+19:20:49.303 › 写入完成
+19:20:52.354 › 写入完成
+19:20:54.305 › 写入完成
+19:20:55.301 › 写入完成
+19:20:57.256 › 写入完成
+19:20:58.374 › 写入完成
+19:21:01.342 › 写入完成
+19:21:04.309 › 写入完成
+19:21:07.391 › 写入完成
+19:21:10.467 › 写入完成
+19:21:13.324 › 写入完成
+19:21:16.291 › 写入完成
+19:21:19.361 › 写入完成
+19:21:22.355 › 写入完成
+19:21:25.319 › 写入完成
+19:21:28.377 › 写入完成
+19:21:31.282 › 写入完成
+19:21:34.325 › 写入完成
+19:21:37.389 › 写入完成
+19:21:40.363 › 写入完成
+19:21:43.255 › 写入完成
+19:21:46.307 › 写入完成
+19:21:49.367 › 写入完成
+19:21:52.337 › 写入完成
+19:21:55.305 › 写入完成
+19:21:58.377 › 写入完成
+19:22:01.349 › 写入完成
+19:22:04.321 › 写入完成
+19:22:07.278 › 写入完成
+19:22:10.355 › 写入完成
+19:22:13.330 › 写入完成
+19:22:16.302 › 写入完成
+19:22:19.371 › 写入完成
+19:22:22.338 › 写入完成
+19:22:25.315 › 写入完成
+19:22:28.333 › 写入完成
+19:22:31.347 › 写入完成
+19:22:34.279 › 写入完成
+19:22:37.396 › 写入完成
+19:22:40.363 › 写入完成
+19:22:43.318 › 写入完成
+19:22:46.407 › 写入完成
+19:22:49.322 › 写入完成
+19:22:52.347 › 写入完成
+19:22:55.325 › 写入完成
+19:22:58.387 › 写入完成
+19:23:01.356 › 写入完成
+19:23:04.324 › 写入完成
+19:23:07.395 › 写入完成
+19:23:10.368 › 写入完成
+19:23:13.348 › 写入完成
+19:23:16.422 › 写入完成
+19:23:19.376 › 写入完成
+19:23:22.348 › 写入完成
+19:23:25.313 › 写入完成
+19:23:28.294 › 写入完成
+19:23:31.288 › 写入完成
+19:23:34.331 › 写入完成
+19:23:37.315 › 写入完成
+19:23:40.372 › 写入完成
+19:23:43.337 › 写入完成
+19:23:46.314 › 写入完成
+19:23:49.307 › 写入完成
+19:23:52.349 › 写入完成
+19:23:55.421 › 写入完成
+19:23:58.290 › 写入完成
+19:24:01.367 › 写入完成
+19:24:04.333 › 写入完成
+19:24:07.411 › 写入完成
+19:24:10.374 › 写入完成
+19:24:13.343 › 写入完成
+19:24:16.317 › 写入完成
+19:24:19.388 › 写入完成
+19:24:22.351 › 写入完成
+19:24:25.332 › 写入完成
+19:24:28.297 › 写入完成
+19:24:31.321 › 写入完成
+19:24:34.334 › 写入完成
+19:24:37.408 › 写入完成
+19:24:40.379 › 写入完成
+19:24:43.346 › 写入完成
+19:24:46.313 › 写入完成
+19:24:49.299 › 写入完成
+19:24:52.359 › 写入完成
+19:24:55.326 › 写入完成
+19:24:58.304 › 写入完成
+19:25:01.365 › 写入完成
+19:25:04.338 › 写入完成
+19:25:07.314 › 写入完成
+19:25:10.296 › 写入完成
+19:25:13.352 › 写入完成
+19:25:16.276 › 写入完成
+19:25:19.383 › 写入完成
+19:25:22.362 › 写入完成
+19:25:25.330 › 写入完成
+19:25:28.404 › 写入完成
+19:25:31.364 › 写入完成
+19:25:34.341 › 写入完成
+19:25:37.311 › 写入完成
+19:25:40.383 › 写入完成
+19:25:43.351 › 写入完成
+19:25:46.322 › 写入完成
+19:25:49.289 › 写入完成
+19:25:52.365 › 写入完成
+19:25:55.333 › 写入完成
+19:25:58.263 › 写入完成
+19:26:01.377 › 写入完成
+19:26:04.343 › 写入完成
+19:26:07.321 › 写入完成
+19:26:10.387 › 写入完成
+19:26:13.356 › 写入完成
+19:26:16.323 › 写入完成
+19:26:19.300 › 写入完成
+19:26:22.368 › 写入完成
+19:26:25.339 › 写入完成
+19:26:28.322 › 写入完成
+19:26:31.378 › 写入完成
+19:26:34.350 › 写入完成
+19:26:37.319 › 写入完成
+19:26:40.298 › 写入完成
+19:26:43.359 › 写入完成
+19:26:46.332 › 写入完成
+19:26:49.293 › 写入完成
+19:26:52.370 › 写入完成
+19:26:55.341 › 写入完成
+19:26:58.411 › 写入完成
+19:27:01.381 › 写入完成
+19:27:04.348 › 写入完成
+19:27:07.324 › 写入完成
+19:27:10.293 › 写入完成
+19:27:13.366 › 写入完成
+19:27:16.331 › 写入完成
+19:27:19.306 › 写入完成
+19:27:22.368 › 写入完成
+19:27:25.346 › 写入完成
+19:27:28.325 › 写入完成
+19:27:31.382 › 写入完成
+19:27:34.353 › 写入完成
+19:27:37.324 › 写入完成
+19:27:40.291 › 写入完成
+19:27:43.378 › 写入完成
+19:27:44.766 › 写入完成
+19:37:26.166 › 写入完成
+19:37:28.243 › device_manager close
+19:40:28.119 › --closeManagerWin--- {}

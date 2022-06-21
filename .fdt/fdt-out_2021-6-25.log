@@ -1,0 +1,15 @@
+18:24:31.895 › start http://localhost:9222
+18:24:31.921 › listenDevtoolMsg 已经创建监听事件
+18:24:31.922 › log文件夹创建完成
+18:24:31.993 › initStats false
+18:24:33.713 › 当前本机Node版本：v14.17.0
+18:24:33.715 › apiServer started on 9001
+18:24:33.716 › wsServer started on 127.0.0.1:9002
+18:24:34.044 › 写入完成
+18:24:34.137 › 写入完成
+18:24:34.461 › did-finish-load
+18:24:36.038 › install `vue-devtools` success
+
+18:24:38.939 › 197fn0yfp7eo00000 onTimeout says nothing
+18:24:38.941 › 192xxpdl3m0000000 onTimeout says nothing
+19:19:45.049 › --closeManagerWin--- {}

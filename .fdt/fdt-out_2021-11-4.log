@@ -1,0 +1,331 @@
+17:48:35.284 › start http://localhost:9222
+17:48:35.300 › listenDevtoolMsg 已经创建监听事件
+17:48:35.486 › initStats true
+17:48:37.497 › 当前本机Node版本：v14.17.0
+17:48:37.497 › apiServer started on 9001
+17:48:37.499 › wsServer started on 127.0.0.1:9002
+17:48:37.509 › install `vue-devtools` success
+
+17:48:37.609 › referer null
+17:48:37.609 › configRoot /fdt/httprequest/log/vue.config.js
+17:48:37.610 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'B4E78543-2EB1-7313-E984-5CCBA635FCE3',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+17:48:37.618 › 写入完成
+17:48:37.674 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1636019317,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Thu, 04 Nov 2021 09:48:37 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+      'Fdt-Token': 'B4E78543-2EB1-7313-E984-5CCBA635FCE3',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+17:48:37.681 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+17:48:37.811 › 写入完成
+17:48:38.249 › did-finish-load
+17:48:38.293 › 写入完成
+17:48:42.561 › eklhyweefhk00000 onTimeout says nothing
+17:48:42.562 › hyfmzsyhrk800000 onTimeout says nothing
+17:49:23.562 › 授权登录成功
+17:49:23.583 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+17:49:23.719 › 写入完成
+17:49:23.900 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+17:49:23.900 › stdout 安装/更新准备就绪..
+17:49:23.909 › checkInnerNetwork 10.92.120.187
+17:49:23.915 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+17:49:23.930 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+17:49:23.932 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+17:49:24.052 › 写入完成
+17:49:24.064 › on:update.ready null
+17:49:24.068 › Checking for update
+17:49:24.072 › requestCookie {}
+17:49:24.073 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+17:49:24.106 › requestCookie {}
+17:49:24.107 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+17:49:24.112 › requestCookie {}
+17:49:24.112 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+17:49:24.117 › requestCookie {}
+17:49:24.117 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+17:49:24.217 › 写入完成
+17:49:24.288 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+17:49:24.289 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+17:49:24.308 › did-finish-load
+17:49:24.391 › 写入完成
+17:49:25.541 › 写入完成
+17:49:28.939 › oen3een4reo00000 onTimeout says nothing
+17:49:28.940 › 15sxuhbdz9kw00000 onTimeout says nothing
+17:50:18.710 › device_manager create
+17:50:18.812 › 写入完成
+17:50:19.200 › 写入完成
+17:50:19.348 › 写入完成
+17:50:19.370 › did-finish-load
+17:50:27.122 › 写入完成
+17:50:27.473 › 写入完成
+17:50:28.181 › 写入完成
+17:50:28.594 › 写入完成
+17:50:30.096 › 写入完成
+17:50:31.953 › 189qm31naluo00000 onTimeout says nothing
+17:50:33.240 › 写入完成
+17:50:36.167 › 写入完成
+17:50:39.138 › 写入完成
+17:50:42.118 › 写入完成
+17:50:45.101 › 写入完成
+17:50:48.154 › 写入完成
+17:50:51.123 › 写入完成
+17:50:54.192 › 写入完成
+17:50:57.160 › 写入完成
+17:51:00.110 › 写入完成
+17:51:03.121 › 写入完成
+17:51:06.173 › 写入完成
+17:51:09.119 › 写入完成
+17:51:12.215 › 写入完成
+17:51:15.183 › 写入完成
+17:51:16.039 › 写入完成
+17:51:16.515 › 写入完成
+17:51:17.482 › 写入完成
+17:51:18.153 › 写入完成
+17:51:19.075 › 写入完成
+17:51:21.127 › 写入完成
+17:51:24.198 › 写入完成
+17:51:27.173 › 写入完成
+17:51:30.134 › 写入完成
+17:51:33.221 › 写入完成
+17:51:36.173 › 写入完成
+17:51:39.146 › 写入完成
+17:51:42.215 › 写入完成
+17:51:45.188 › 写入完成
+17:51:48.159 › 写入完成
+17:51:51.128 › 写入完成
+17:51:54.115 › 写入完成
+17:51:57.124 › 写入完成
+17:52:00.112 › 写入完成
+17:52:03.125 › 写入完成
+17:52:06.115 › 写入完成
+17:52:09.157 › 写入完成
+17:52:12.128 › 写入完成
+17:52:15.188 › 写入完成
+17:52:18.165 › 写入完成
+17:52:21.117 › 写入完成
+17:52:24.206 › 写入完成
+17:52:27.175 › 写入完成
+17:52:30.140 › 写入完成
+17:52:33.214 › 写入完成
+17:52:36.185 › 写入完成
+17:52:39.154 › 写入完成
+17:52:42.121 › 写入完成
+17:52:45.135 › 写入完成
+17:52:48.166 › 写入完成
+17:52:51.136 › 写入完成
+17:52:54.206 › 写入完成
+17:52:57.175 › 写入完成
+17:53:00.150 › 写入完成
+17:53:03.216 › 写入完成
+17:53:06.288 › 写入完成
+17:53:09.159 › 写入完成
+17:53:12.119 › 写入完成
+17:53:15.092 › 写入完成
+17:53:18.113 › 写入完成
+17:53:21.146 › 写入完成
+17:53:24.093 › 写入完成
+17:53:27.101 › 写入完成
+17:53:30.152 › 写入完成
+17:53:33.118 › 写入完成
+17:53:36.191 › 写入完成
+17:53:39.091 › 写入完成
+17:53:42.133 › 写入完成
+17:53:45.204 › 写入完成
+17:53:48.171 › 写入完成
+17:53:51.244 › 写入完成
+17:53:54.107 › 写入完成
+17:53:57.182 › 写入完成
+17:54:00.151 › 写入完成
+17:54:03.098 › 写入完成
+17:54:06.191 › 写入完成
+17:54:09.164 › 写入完成
+17:54:12.097 › 写入完成
+17:54:15.108 › 写入完成
+17:54:18.174 › 写入完成
+17:54:21.141 › 写入完成
+17:54:24.117 › 写入完成
+17:54:27.100 › 写入完成
+17:54:30.158 › 写入完成
+17:54:33.125 › 写入完成
+17:54:36.195 › 写入完成
+17:54:39.168 › 写入完成
+17:54:42.238 › 写入完成
+17:54:45.103 › 写入完成
+17:54:48.280 › 写入完成
+17:54:51.142 › 写入完成
+17:54:54.115 › 写入完成
+17:54:57.187 › 写入完成
+17:55:00.107 › 写入完成
+17:55:03.137 › 写入完成
+17:55:06.202 › 写入完成
+17:55:09.174 › 写入完成
+17:55:12.145 › 写入完成
+17:55:15.092 › 写入完成
+17:55:18.118 › 写入完成
+17:55:21.150 › 写入完成
+17:55:24.119 › 写入完成
+17:55:27.093 › 写入完成
+17:55:27.816 › device_manager close
+17:55:27.919 › 写入完成
+17:55:30.160 › 写入完成
+17:55:33.143 › 写入完成
+17:55:36.202 › 写入完成
+17:55:39.117 › 写入完成
+17:55:42.342 › 写入完成
+17:55:45.113 › 写入完成
+17:55:48.127 › 写入完成
+17:55:51.121 › 写入完成
+17:55:54.133 › 写入完成
+17:55:57.112 › 写入完成
+17:56:00.167 › 写入完成
+17:56:03.143 › 写入完成
+17:56:06.208 › 写入完成
+17:56:09.178 › 写入完成
+17:56:11.530 › 写入完成
+17:56:12.145 › 写入完成
+17:56:17.040 › oen3een4reo00000 onTimeout says nothing
+17:56:17.574 › 写入完成
+17:56:18.153 › 写入完成
+17:56:21.159 › 写入完成
+17:56:24.228 › 写入完成
+17:56:27.133 › 写入完成
+17:56:30.170 › 写入完成
+17:56:33.140 › 写入完成
+17:56:36.207 › 写入完成
+17:56:39.179 › 写入完成
+17:56:42.247 › 写入完成
+17:56:45.221 › 写入完成
+17:56:48.189 › 写入完成
+17:56:51.167 › 写入完成
+17:56:54.138 › 写入完成
+17:56:57.147 › 写入完成
+17:57:00.175 › 写入完成
+17:57:03.244 › 写入完成
+17:57:06.321 › 写入完成
+17:57:09.185 › 写入完成
+17:57:14.082 › oen3een4reo00000 onTimeout says nothing
+18:07:09.151 › 写入完成
+19:06:48.633 › --closeManagerWin--- {}

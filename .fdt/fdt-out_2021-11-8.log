@@ -1,0 +1,4851 @@
+15:52:30.320 › start http://localhost:9222
+15:52:30.352 › listenDevtoolMsg 已经创建监听事件
+15:52:30.482 › initStats true
+15:52:32.145 › 当前本机Node版本：v14.17.0
+15:52:32.146 › apiServer started on 9001
+15:52:32.147 › wsServer started on 127.0.0.1:9002
+15:52:32.156 › install `vue-devtools` success
+
+15:52:32.262 › 写入完成
+15:52:32.277 › referer null
+15:52:32.277 › configRoot /fdt/httprequest/log/vue.config.js
+15:52:32.278 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.1.1.1_64 Android/7952 (Mi 10; Android 10; Gapps 1; zh_CN; 23; Xiaomi)',
+    'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+    'Fdt-Token': '9A721C81-3109-B796-ABE7-8C5F16135E91',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+15:52:32.350 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1636357952,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Mon, 08 Nov 2021 07:52:32 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.1.1.1_64 Android/7952 (Mi 10; Android 10; Gapps 1; zh_CN; 23; Xiaomi)',
+      'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+      'Fdt-Token': '9A721C81-3109-B796-ABE7-8C5F16135E91',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+15:52:32.356 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+15:52:32.480 › 写入完成
+15:52:33.002 › did-finish-load
+15:52:33.066 › 写入完成
+15:52:37.236 › 6stjfxhfp2000000 onTimeout says nothing
+15:52:37.238 › lug8339tg8w00000 onTimeout says nothing
+15:52:57.304 › 授权登录成功
+15:52:57.323 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+15:52:57.484 › 写入完成
+15:52:57.704 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+15:52:57.705 › stdout 安装/更新准备就绪..
+15:52:57.714 › checkInnerNetwork 10.92.120.187
+15:52:57.720 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+15:52:57.732 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+15:52:57.733 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+15:52:57.800 › on:update.ready null
+15:52:57.804 › Checking for update
+15:52:57.808 › requestCookie {}
+15:52:57.808 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+15:52:57.841 › requestCookie {}
+15:52:57.841 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+15:52:57.845 › requestCookie {}
+15:52:57.846 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+15:52:57.851 › requestCookie {}
+15:52:57.851 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+15:52:57.978 › 写入完成
+15:52:58.098 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+15:52:58.099 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+15:52:58.102 › did-finish-load
+15:52:58.204 › 写入完成
+15:53:02.741 › 19419hwx12qo00000 onTimeout says nothing
+15:53:02.742 › u5gfjidptq800000 onTimeout says nothing
+15:53:03.893 › 写入完成
+15:53:04.830 › 写入完成
+15:53:05.425 › did-finish-load
+15:53:05.530 › 写入完成
+15:53:10.165 › render.close.window
+15:53:10.270 › 写入完成
+15:53:16.108 › device_manager create
+15:53:16.208 › 写入完成
+15:53:16.595 › 写入完成
+15:53:16.635 › did-finish-load
+15:53:16.702 › 写入完成
+15:53:23.784 › 写入完成
+15:53:24.699 › 写入完成
+15:53:26.699 › 写入完成
+15:53:28.426 › g14cmjz2ok000000 onTimeout says nothing
+15:53:29.670 › 写入完成
+15:53:32.647 › 写入完成
+15:53:35.710 › 写入完成
+15:53:38.684 › 写入完成
+15:53:39.396 › 写入完成
+15:53:39.603 › 写入完成
+15:53:39.766 › 写入完成
+15:53:40.788 › 写入完成
+15:53:41.069 › 写入完成
+15:53:41.591 › 写入完成
+15:53:42.196 › 写入完成
+15:53:42.774 › 写入完成
+15:53:43.052 › 写入完成
+15:53:44.618 › 写入完成
+15:53:47.797 › 写入完成
+15:53:50.664 › 写入完成
+15:53:53.627 › 写入完成
+15:53:56.704 › 写入完成
+15:53:59.674 › 写入完成
+15:54:02.625 › 写入完成
+15:54:05.614 › 写入完成
+15:54:08.684 › 写入完成
+15:54:11.652 › 写入完成
+15:54:14.613 › 写入完成
+15:54:17.695 › 写入完成
+15:54:20.668 › 写入完成
+15:54:23.632 › 写入完成
+15:54:26.604 › 写入完成
+15:54:29.680 › 写入完成
+15:54:32.612 › 写入完成
+15:54:35.626 › 写入完成
+15:54:38.689 › 写入完成
+15:54:41.673 › 写入完成
+15:54:44.638 › 写入完成
+15:54:47.595 › 写入完成
+15:54:50.671 › 写入完成
+15:54:53.666 › 写入完成
+15:54:54.525 › 真机bridges面板 又读取了文件
+15:54:54.851 › 写入完成
+15:54:54.882 › did-finish-load
+15:54:54.882 › did-finish-load
+15:54:54.883 › DevtoolsWin-opts.title 我的客服
+15:54:54.987 › 写入完成
+15:54:56.199 › 写入完成
+15:54:56.815 › 写入完成
+15:54:59.621 › jrhjwn0r49s00000 onTimeout says nothing
+15:54:59.684 › 写入完成
+15:55:02.651 › 写入完成
+15:55:04.782 › u5gfjidptq800000 onTimeout says nothing
+15:55:05.619 › 写入完成
+15:55:08.688 › 写入完成
+15:55:09.903 › u5gfjidptq800000 onTimeout says nothing
+15:55:11.664 › 写入完成
+15:55:14.632 › 写入完成
+15:55:14.953 › u5gfjidptq800000 onTimeout says nothing
+15:55:17.701 › 写入完成
+15:55:20.042 › u5gfjidptq800000 onTimeout says nothing
+15:55:20.671 › 写入完成
+15:55:23.643 › 写入完成
+15:55:25.115 › 写入完成
+15:55:25.251 › 写入完成
+15:55:25.792 › 写入完成
+15:55:26.711 › 写入完成
+15:55:29.684 › 写入完成
+15:55:32.654 › 写入完成
+15:55:35.126 › u5gfjidptq800000 onTimeout says nothing
+15:55:35.591 › 写入完成
+15:55:38.453 › 写入完成
+15:55:38.658 › 写入完成
+15:55:40.078 › 写入完成
+15:55:40.267 › 写入完成
+15:55:40.766 › 写入完成
+15:55:41.664 › 写入完成
+15:55:44.590 › 写入完成
+15:55:45.575 › precbre5fhs00000 onTimeout says nothing
+15:55:46.573 › 写入完成
+15:55:47.282 › 写入完成
+15:55:47.620 › 写入完成
+15:55:50.625 › 写入完成
+15:55:52.128 › ob42z7n3v5s00000 onTimeout says nothing
+15:55:52.191 › precbre5fhs00000 onTimeout says nothing
+15:55:53.608 › 写入完成
+15:55:56.618 › 写入完成
+15:55:57.216 › precbre5fhs00000 onTimeout says nothing
+15:55:59.686 › 写入完成
+15:56:00.755 › 写入完成
+15:56:02.294 › precbre5fhs00000 onTimeout says nothing
+15:56:02.656 › 写入完成
+15:56:03.989 › device_manager close
+15:56:05.775 › 写入完成
+15:56:07.349 › precbre5fhs00000 onTimeout says nothing
+15:56:08.652 › 写入完成
+15:56:11.584 › 写入完成
+15:56:12.003 › HomeWin initEvents 2fc208956b4be68429110b8352f9b93b
+15:56:12.088 › NEWPROJECT_CREATE_CALLBACK HomeWin
+15:56:12.125 › this.processStats { start: { status: true, cid: 5320 } }
+15:56:12.127 › Serving "/Applications/fdt.app/Contents/Resources/app.asar.unpacked/devtools-frontend" at http://127.0.0.1:8080
+15:56:12.133 › Ready for changes
+15:56:12.232 › 写入完成
+15:56:12.467 › precbre5fhs00000 onTimeout says nothing
+15:56:13.508 › 写入完成
+15:56:13.694 › 写入完成
+15:56:13.932 › did-finish-load
+15:56:14.637 › 写入完成
+15:56:15.186 › 写入完成
+15:56:15.771 › procressCallback plugin:ready
+15:56:15.872 › 写入完成
+15:56:17.019 › 写入完成
+15:56:17.201 › procressCallback server.start
+15:56:17.322 › 写入完成
+15:56:17.580 › precbre5fhs00000 onTimeout says nothing
+15:56:17.610 › 写入完成
+15:56:17.802 › 写入完成
+15:56:20.652 › 写入完成
+15:56:22.612 › precbre5fhs00000 onTimeout says nothing
+15:56:23.644 › 写入完成
+15:56:24.489 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+15:56:24.959 › 写入完成
+15:56:25.069 › 写入完成
+15:56:25.275 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358185273',
+  currentHref: 'http://local.m.immomo.com:3091/index.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/index.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+15:56:25.280 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358185273',
+      currentHref: 'http://local.m.immomo.com:3091/index.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/index.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+15:56:25.379 › 写入完成
+15:56:25.658 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358185656',
+  currentHref: 'http://local.m.immomo.com:3091/index.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/index.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+15:56:25.668 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358185656',
+      currentHref: 'http://local.m.immomo.com:3091/index.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/index.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+15:56:25.764 › 写入完成
+15:56:26.049 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.setBackBtn.__BRIDGE_CALLBACK__2_1636358186046',
+  currentHref: 'http://local.m.immomo.com:3091/index.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/index.html',
+  protocol: 'http:'
+} mk.ui.setBackBtn
+15:56:26.051 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'ui.setBackBtn',
+    param: {
+      callback: 'mm._callbacks.setBackBtn.__BRIDGE_CALLBACK__2_1636358186046',
+      currentHref: 'http://local.m.immomo.com:3091/index.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/index.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+15:56:26.150 › 写入完成
+15:56:26.621 › 写入完成
+15:56:27.712 › precbre5fhs00000 onTimeout says nothing
+15:56:29.722 › 写入完成
+15:56:32.657 › 写入完成
+15:56:32.749 › precbre5fhs00000 onTimeout says nothing
+15:56:35.623 › 写入完成
+15:56:36.055 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358196052',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+15:56:36.061 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358196052',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+15:56:36.156 › 写入完成
+15:56:36.533 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358185273',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+15:56:36.564 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358185656',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+15:56:36.579 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358196052',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+15:56:37.144 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358197140',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+15:56:37.148 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358197140',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+15:56:37.156 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358197140',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+15:56:37.253 › 写入完成
+15:56:37.877 › precbre5fhs00000 onTimeout says nothing
+15:56:38.705 › 写入完成
+15:56:41.605 › 写入完成
+15:56:42.984 › precbre5fhs00000 onTimeout says nothing
+15:56:44.676 › 写入完成
+15:56:47.614 › 写入完成
+15:56:48.105 › precbre5fhs00000 onTimeout says nothing
+15:56:50.623 › 写入完成
+15:56:53.143 › precbre5fhs00000 onTimeout says nothing
+15:56:53.619 › 写入完成
+15:56:56.615 › 写入完成
+15:56:58.170 › precbre5fhs00000 onTimeout says nothing
+15:56:59.695 › 写入完成
+15:57:02.663 › 写入完成
+15:57:03.299 › precbre5fhs00000 onTimeout says nothing
+15:57:05.651 › 写入完成
+15:57:08.373 › precbre5fhs00000 onTimeout says nothing
+15:57:08.594 › 写入完成
+15:57:11.612 › 写入完成
+15:57:13.491 › precbre5fhs00000 onTimeout says nothing
+15:57:14.743 › 写入完成
+15:57:17.623 › 写入完成
+15:57:18.529 › precbre5fhs00000 onTimeout says nothing
+15:57:20.622 › 写入完成
+15:57:23.568 › precbre5fhs00000 onTimeout says nothing
+15:57:23.589 › 写入完成
+15:57:26.601 › 写入完成
+15:57:28.583 › precbre5fhs00000 onTimeout says nothing
+15:57:29.615 › 写入完成
+15:57:32.608 › 写入完成
+15:57:33.616 › precbre5fhs00000 onTimeout says nothing
+15:57:35.607 › 写入完成
+15:57:38.610 › 写入完成
+15:57:38.653 › precbre5fhs00000 onTimeout says nothing
+15:57:41.644 › 写入完成
+15:57:43.674 › precbre5fhs00000 onTimeout says nothing
+15:57:44.648 › 写入完成
+15:57:47.619 › 写入完成
+15:57:48.692 › precbre5fhs00000 onTimeout says nothing
+15:57:50.623 › 写入完成
+15:57:53.609 › 写入完成
+15:57:53.725 › precbre5fhs00000 onTimeout says nothing
+15:57:56.604 › 写入完成
+15:57:58.746 › precbre5fhs00000 onTimeout says nothing
+15:57:59.613 › 写入完成
+15:58:02.670 › 写入完成
+15:58:03.789 › precbre5fhs00000 onTimeout says nothing
+15:58:05.613 › 写入完成
+15:58:08.612 › 写入完成
+15:58:08.826 › precbre5fhs00000 onTimeout says nothing
+15:58:11.679 › 写入完成
+15:58:13.863 › precbre5fhs00000 onTimeout says nothing
+15:58:14.649 › 写入完成
+15:58:17.616 › 写入完成
+15:58:18.935 › precbre5fhs00000 onTimeout says nothing
+15:58:20.624 › 写入完成
+15:58:23.596 › 写入完成
+15:58:24.005 › precbre5fhs00000 onTimeout says nothing
+15:58:26.613 › 写入完成
+15:58:29.076 › precbre5fhs00000 onTimeout says nothing
+15:58:29.704 › 写入完成
+15:58:32.672 › 写入完成
+15:58:34.194 › precbre5fhs00000 onTimeout says nothing
+15:58:35.603 › 写入完成
+15:58:38.618 › 写入完成
+15:58:39.315 › precbre5fhs00000 onTimeout says nothing
+15:58:41.594 › 写入完成
+15:58:44.389 › precbre5fhs00000 onTimeout says nothing
+15:58:44.594 › 写入完成
+15:58:47.626 › 写入完成
+15:58:49.451 › precbre5fhs00000 onTimeout says nothing
+15:58:50.620 › 写入完成
+15:58:53.608 › 写入完成
+15:58:54.570 › precbre5fhs00000 onTimeout says nothing
+15:58:56.608 › 写入完成
+15:58:59.608 › precbre5fhs00000 onTimeout says nothing
+15:58:59.707 › 写入完成
+15:59:02.679 › 写入完成
+15:59:04.624 › precbre5fhs00000 onTimeout says nothing
+15:59:05.622 › 写入完成
+15:59:08.718 › 写入完成
+15:59:09.729 › precbre5fhs00000 onTimeout says nothing
+15:59:11.627 › 写入完成
+15:59:14.657 › 写入完成
+15:59:14.843 › precbre5fhs00000 onTimeout says nothing
+15:59:17.637 › 写入完成
+15:59:19.963 › precbre5fhs00000 onTimeout says nothing
+15:59:20.622 › 写入完成
+15:59:23.667 › 写入完成
+15:59:25.086 › precbre5fhs00000 onTimeout says nothing
+15:59:26.609 › 写入完成
+15:59:29.613 › 写入完成
+15:59:30.204 › precbre5fhs00000 onTimeout says nothing
+15:59:32.678 › 写入完成
+15:59:35.326 › precbre5fhs00000 onTimeout says nothing
+15:59:35.597 › 写入完成
+15:59:38.619 › 写入完成
+15:59:40.445 › precbre5fhs00000 onTimeout says nothing
+15:59:41.697 › 写入完成
+15:59:44.663 › 写入完成
+15:59:45.515 › precbre5fhs00000 onTimeout says nothing
+15:59:47.629 › 写入完成
+15:59:50.590 › precbre5fhs00000 onTimeout says nothing
+15:59:50.619 › 写入完成
+15:59:53.671 › 写入完成
+15:59:55.645 › precbre5fhs00000 onTimeout says nothing
+15:59:56.595 › 写入完成
+15:59:59.709 › 写入完成
+16:00:00.720 › precbre5fhs00000 onTimeout says nothing
+16:00:02.683 › 写入完成
+16:00:05.653 › 写入完成
+16:00:05.843 › precbre5fhs00000 onTimeout says nothing
+16:00:07.206 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358407203',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:00:07.210 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358407203',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:00:07.312 › 写入完成
+16:00:07.613 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358407203',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:00:08.225 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358408223',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:00:08.229 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358408223',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:00:08.331 › 写入完成
+16:00:08.560 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358408223',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:00:08.614 › 写入完成
+16:00:10.875 › precbre5fhs00000 onTimeout says nothing
+16:00:11.695 › 写入完成
+16:00:14.661 › 写入完成
+16:00:14.716 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358414714',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:00:14.719 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358414714',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:00:14.823 › 写入完成
+16:00:15.097 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358414714',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:00:15.450 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358415448',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:00:15.460 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358415448',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:00:15.477 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358415448',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:00:15.556 › 写入完成
+16:00:15.907 › precbre5fhs00000 onTimeout says nothing
+16:00:17.636 › 写入完成
+16:00:20.704 › 写入完成
+16:00:20.940 › precbre5fhs00000 onTimeout says nothing
+16:00:23.673 › 写入完成
+16:00:25.960 › precbre5fhs00000 onTimeout says nothing
+16:00:26.613 › 写入完成
+16:00:29.619 › 写入完成
+16:00:31.041 › precbre5fhs00000 onTimeout says nothing
+16:00:32.684 › 写入完成
+16:00:35.607 › 写入完成
+16:00:35.860 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358435846',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:00:35.865 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358435846',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:00:35.961 › 写入完成
+16:00:35.991 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358435846',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:00:36.149 › precbre5fhs00000 onTimeout says nothing
+16:00:36.622 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358436619',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:00:36.627 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358436619',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:00:36.653 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358436619',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:00:36.726 › 写入完成
+16:00:38.604 › 写入完成
+16:00:41.267 › precbre5fhs00000 onTimeout says nothing
+16:00:41.669 › 写入完成
+16:00:44.668 › 写入完成
+16:00:46.393 › precbre5fhs00000 onTimeout says nothing
+16:00:47.647 › 写入完成
+16:00:50.615 › 写入完成
+16:00:51.408 › precbre5fhs00000 onTimeout says nothing
+16:00:53.677 › 写入完成
+16:00:56.444 › precbre5fhs00000 onTimeout says nothing
+16:00:56.599 › 写入完成
+16:00:59.614 › 写入完成
+16:01:01.472 › precbre5fhs00000 onTimeout says nothing
+16:01:02.690 › 写入完成
+16:01:02.749 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:01:03.109 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358463107',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:01:03.115 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358463107',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:01:03.140 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358463107',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:01:03.214 › 写入完成
+16:01:05.657 › 写入完成
+16:01:06.566 › precbre5fhs00000 onTimeout says nothing
+16:01:08.628 › 写入完成
+16:01:11.603 › 写入完成
+16:01:11.683 › precbre5fhs00000 onTimeout says nothing
+16:01:14.672 › 写入完成
+16:01:16.794 › precbre5fhs00000 onTimeout says nothing
+16:01:17.644 › 写入完成
+16:01:20.709 › 写入完成
+16:01:21.934 › precbre5fhs00000 onTimeout says nothing
+16:01:23.597 › 写入完成
+16:01:26.611 › 写入完成
+16:01:27.043 › precbre5fhs00000 onTimeout says nothing
+16:01:29.631 › 写入完成
+16:01:32.167 › precbre5fhs00000 onTimeout says nothing
+16:01:32.695 › 写入完成
+16:01:35.604 › 写入完成
+16:01:37.294 › precbre5fhs00000 onTimeout says nothing
+16:01:38.638 › 写入完成
+16:01:41.702 › 写入完成
+16:01:42.406 › precbre5fhs00000 onTimeout says nothing
+16:01:44.674 › 写入完成
+16:01:47.451 › precbre5fhs00000 onTimeout says nothing
+16:01:47.643 › 写入完成
+16:01:50.635 › 写入完成
+16:01:52.548 › precbre5fhs00000 onTimeout says nothing
+16:01:53.690 › 写入完成
+16:01:56.605 › 写入完成
+16:01:57.660 › precbre5fhs00000 onTimeout says nothing
+16:01:59.640 › 写入完成
+16:02:02.783 › precbre5fhs00000 onTimeout says nothing
+16:02:02.800 › 写入完成
+16:02:05.618 › 写入完成
+16:02:07.798 › precbre5fhs00000 onTimeout says nothing
+16:02:08.639 › 写入完成
+16:02:11.712 › 写入完成
+16:02:12.838 › precbre5fhs00000 onTimeout says nothing
+16:02:14.681 › 写入完成
+16:02:17.648 › 写入完成
+16:02:17.864 › precbre5fhs00000 onTimeout says nothing
+16:02:20.627 › 写入完成
+16:02:22.952 › precbre5fhs00000 onTimeout says nothing
+16:02:23.587 › 写入完成
+16:02:26.581 › 写入完成
+16:02:28.111 › precbre5fhs00000 onTimeout says nothing
+16:02:29.636 › 写入完成
+16:02:32.698 › 写入完成
+16:02:33.193 › precbre5fhs00000 onTimeout says nothing
+16:02:35.670 › 写入完成
+16:02:38.313 › precbre5fhs00000 onTimeout says nothing
+16:02:38.594 › 写入完成
+16:02:41.615 › 写入完成
+16:02:43.441 › precbre5fhs00000 onTimeout says nothing
+16:02:44.684 › 写入完成
+16:02:47.648 › 写入完成
+16:02:48.556 › precbre5fhs00000 onTimeout says nothing
+16:02:50.622 › 写入完成
+16:02:53.677 › precbre5fhs00000 onTimeout says nothing
+16:02:53.690 › 写入完成
+16:02:56.613 › 写入完成
+16:02:58.695 › precbre5fhs00000 onTimeout says nothing
+16:02:59.633 › 写入完成
+16:03:02.705 › 写入完成
+16:03:03.811 › precbre5fhs00000 onTimeout says nothing
+16:03:05.674 › 写入完成
+16:03:08.644 › 写入完成
+16:03:08.838 › precbre5fhs00000 onTimeout says nothing
+16:03:11.610 › 写入完成
+16:03:13.927 › precbre5fhs00000 onTimeout says nothing
+16:03:14.611 › 写入完成
+16:03:17.653 › 写入完成
+16:03:18.967 › precbre5fhs00000 onTimeout says nothing
+16:03:20.625 › 写入完成
+16:03:23.597 › 写入完成
+16:03:24.090 › precbre5fhs00000 onTimeout says nothing
+16:03:26.615 › 写入完成
+16:03:29.207 › precbre5fhs00000 onTimeout says nothing
+16:03:29.634 › 写入完成
+16:03:32.707 › 写入完成
+16:03:34.331 › precbre5fhs00000 onTimeout says nothing
+16:03:35.674 › 写入完成
+16:03:38.644 › 写入完成
+16:03:39.451 › precbre5fhs00000 onTimeout says nothing
+16:03:41.636 › 写入完成
+16:03:44.570 › precbre5fhs00000 onTimeout says nothing
+16:03:44.686 › 写入完成
+16:03:47.656 › 写入完成
+16:03:49.590 › precbre5fhs00000 onTimeout says nothing
+16:03:50.621 › 写入完成
+16:03:53.698 › 写入完成
+16:03:54.705 › precbre5fhs00000 onTimeout says nothing
+16:03:56.607 › 写入完成
+16:03:59.638 › 写入完成
+16:03:59.827 › precbre5fhs00000 onTimeout says nothing
+16:04:02.612 › 写入完成
+16:04:04.949 › precbre5fhs00000 onTimeout says nothing
+16:04:05.603 › 写入完成
+16:04:08.650 › 写入完成
+16:04:10.068 › precbre5fhs00000 onTimeout says nothing
+16:04:11.615 › 写入完成
+16:04:14.693 › 写入完成
+16:04:15.189 › precbre5fhs00000 onTimeout says nothing
+16:04:17.661 › 写入完成
+16:04:20.305 › precbre5fhs00000 onTimeout says nothing
+16:04:20.589 › 写入完成
+16:04:23.602 › 写入完成
+16:04:25.428 › precbre5fhs00000 onTimeout says nothing
+16:04:26.672 › 写入完成
+16:04:29.644 › 写入完成
+16:04:30.548 › precbre5fhs00000 onTimeout says nothing
+16:04:32.614 › 写入完成
+16:04:35.670 › precbre5fhs00000 onTimeout says nothing
+16:04:35.681 › 写入完成
+16:04:38.650 › 写入完成
+16:04:40.689 › precbre5fhs00000 onTimeout says nothing
+16:04:41.619 › 写入完成
+16:04:44.693 › 写入完成
+16:04:45.810 › precbre5fhs00000 onTimeout says nothing
+16:04:47.604 › 写入完成
+16:04:50.638 › 写入完成
+16:04:50.923 › precbre5fhs00000 onTimeout says nothing
+16:04:53.600 › 写入完成
+16:04:53.777 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358693775',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:04:53.785 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358693775',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:04:53.880 › 写入完成
+16:04:54.210 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358693775',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:04:55.958 › precbre5fhs00000 onTimeout says nothing
+16:04:56.595 › 写入完成
+16:04:57.300 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358697298',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:04:57.304 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358697298',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:04:57.326 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358697298',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:04:57.404 › 写入完成
+16:04:58.113 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358698110',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:04:58.120 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358698110',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:04:58.219 › 写入完成
+16:04:58.449 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358698110',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:04:59.642 › 写入完成
+16:05:01.058 › precbre5fhs00000 onTimeout says nothing
+16:05:02.614 › 写入完成
+16:05:05.688 › 写入完成
+16:05:06.178 › precbre5fhs00000 onTimeout says nothing
+16:05:08.658 › 写入完成
+16:05:11.301 › precbre5fhs00000 onTimeout says nothing
+16:05:11.627 › 写入完成
+16:05:14.692 › 写入完成
+16:05:16.341 › precbre5fhs00000 onTimeout says nothing
+16:05:17.664 › 写入完成
+16:05:20.636 › 写入完成
+16:05:21.439 › precbre5fhs00000 onTimeout says nothing
+16:05:23.609 › 写入完成
+16:05:26.464 › precbre5fhs00000 onTimeout says nothing
+16:05:26.613 › 写入完成
+16:05:29.645 › 写入完成
+16:05:31.501 › precbre5fhs00000 onTimeout says nothing
+16:05:32.621 › 写入完成
+16:05:35.690 › 写入完成
+16:05:36.594 › precbre5fhs00000 onTimeout says nothing
+16:05:38.656 › 写入完成
+16:05:41.592 › 写入完成
+16:05:41.635 › precbre5fhs00000 onTimeout says nothing
+16:05:44.603 › 写入完成
+16:05:46.714 › precbre5fhs00000 onTimeout says nothing
+16:05:47.646 › 写入完成
+16:05:50.655 › 写入完成
+16:05:51.731 › precbre5fhs00000 onTimeout says nothing
+16:05:53.714 › 写入完成
+16:05:56.598 › 写入完成
+16:05:56.757 › precbre5fhs00000 onTimeout says nothing
+16:05:59.654 › 写入完成
+16:06:01.795 › precbre5fhs00000 onTimeout says nothing
+16:06:02.622 › 写入完成
+16:06:05.619 › 写入完成
+16:06:06.822 › precbre5fhs00000 onTimeout says nothing
+16:06:08.660 › 写入完成
+16:06:11.614 › 写入完成
+16:06:11.851 › precbre5fhs00000 onTimeout says nothing
+16:06:14.701 › 写入完成
+16:06:16.881 › precbre5fhs00000 onTimeout says nothing
+16:06:17.672 › 写入完成
+16:06:20.606 › 写入完成
+16:06:21.923 › precbre5fhs00000 onTimeout says nothing
+16:06:23.610 › 写入完成
+16:06:26.602 › 写入完成
+16:06:26.977 › precbre5fhs00000 onTimeout says nothing
+16:06:29.656 › 写入完成
+16:06:32.094 › precbre5fhs00000 onTimeout says nothing
+16:06:32.610 › 写入完成
+16:06:35.606 › 写入完成
+16:06:37.219 › precbre5fhs00000 onTimeout says nothing
+16:06:38.610 › 写入完成
+16:06:41.608 › 写入完成
+16:06:42.259 › precbre5fhs00000 onTimeout says nothing
+16:06:44.619 › 写入完成
+16:06:47.351 › precbre5fhs00000 onTimeout says nothing
+16:06:47.594 › 写入完成
+16:06:50.605 › 写入完成
+16:06:52.472 › precbre5fhs00000 onTimeout says nothing
+16:06:53.615 › 写入完成
+16:06:56.608 › 写入完成
+16:06:57.504 › precbre5fhs00000 onTimeout says nothing
+16:06:59.612 › 写入完成
+16:07:02.613 › precbre5fhs00000 onTimeout says nothing
+16:07:02.627 › 写入完成
+16:07:05.607 › 写入完成
+16:07:07.628 › precbre5fhs00000 onTimeout says nothing
+16:07:08.693 › 写入完成
+16:07:11.644 › 写入完成
+16:07:12.747 › precbre5fhs00000 onTimeout says nothing
+16:07:14.611 › 写入完成
+16:07:17.678 › 写入完成
+16:07:17.827 › precbre5fhs00000 onTimeout says nothing
+16:07:20.651 › 写入完成
+16:07:22.890 › precbre5fhs00000 onTimeout says nothing
+16:07:23.722 › 写入完成
+16:07:26.600 › 写入完成
+16:07:28.003 › precbre5fhs00000 onTimeout says nothing
+16:07:29.662 › 写入完成
+16:07:32.652 › 写入完成
+16:07:33.031 › precbre5fhs00000 onTimeout says nothing
+16:07:35.624 › 写入完成
+16:07:38.145 › precbre5fhs00000 onTimeout says nothing
+16:07:38.673 › 写入完成
+16:07:41.600 › 写入完成
+16:07:43.269 › precbre5fhs00000 onTimeout says nothing
+16:07:44.613 › 写入完成
+16:07:47.785 › 写入完成
+16:07:48.303 › precbre5fhs00000 onTimeout says nothing
+16:07:50.586 › 写入完成
+16:07:53.402 › precbre5fhs00000 onTimeout says nothing
+16:07:53.611 › 写入完成
+16:07:56.641 › 写入完成
+16:07:58.437 › precbre5fhs00000 onTimeout says nothing
+16:07:59.602 › 写入完成
+16:08:02.670 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358882668',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:08:02.673 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358882668',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:08:02.773 › 写入完成
+16:08:03.053 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358882668',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:08:03.511 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358883508',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:08:03.516 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358883508',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:08:03.578 › precbre5fhs00000 onTimeout says nothing
+16:08:03.615 › 写入完成
+16:08:03.848 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636358883508',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:08:05.748 › 写入完成
+16:08:08.707 › precbre5fhs00000 onTimeout says nothing
+16:08:08.810 › 写入完成
+16:08:11.669 › 写入完成
+16:08:13.851 › precbre5fhs00000 onTimeout says nothing
+16:08:14.685 › 写入完成
+16:08:17.772 › 写入完成
+16:08:19.042 › precbre5fhs00000 onTimeout says nothing
+16:08:20.679 › 写入完成
+16:08:23.660 › 写入完成
+16:08:24.185 › precbre5fhs00000 onTimeout says nothing
+16:08:26.735 › 写入完成
+16:08:29.530 › precbre5fhs00000 onTimeout says nothing
+16:08:29.833 › 写入完成
+16:08:32.827 › 写入完成
+16:08:34.733 › precbre5fhs00000 onTimeout says nothing
+16:08:35.597 › 写入完成
+16:08:38.682 › 写入完成
+16:08:39.894 › precbre5fhs00000 onTimeout says nothing
+16:08:41.610 › 写入完成
+16:08:44.720 › 写入完成
+16:08:45.011 › precbre5fhs00000 onTimeout says nothing
+16:08:47.692 › 写入完成
+16:08:50.130 › precbre5fhs00000 onTimeout says nothing
+16:08:50.597 › 写入完成
+16:08:53.633 › 写入完成
+16:08:55.161 › precbre5fhs00000 onTimeout says nothing
+16:08:56.585 › 写入完成
+16:08:59.675 › 写入完成
+16:09:00.278 › precbre5fhs00000 onTimeout says nothing
+16:09:02.637 › 写入完成
+16:09:05.386 › precbre5fhs00000 onTimeout says nothing
+16:09:05.618 › 写入完成
+16:09:08.599 › 写入完成
+16:09:10.509 › precbre5fhs00000 onTimeout says nothing
+16:09:11.652 › 写入完成
+16:09:14.621 › 写入完成
+16:09:15.601 › precbre5fhs00000 onTimeout says nothing
+16:09:17.697 › 写入完成
+16:09:20.662 › 写入完成
+16:09:20.752 › precbre5fhs00000 onTimeout says nothing
+16:09:23.636 › 写入完成
+16:09:25.870 › precbre5fhs00000 onTimeout says nothing
+16:09:26.589 › 写入完成
+16:09:29.671 › 写入完成
+16:09:30.898 › precbre5fhs00000 onTimeout says nothing
+16:09:32.652 › 写入完成
+16:09:35.612 › 写入完成
+16:09:35.931 › precbre5fhs00000 onTimeout says nothing
+16:09:38.682 › 写入完成
+16:09:40.959 › precbre5fhs00000 onTimeout says nothing
+16:09:41.603 › 写入完成
+16:09:44.633 › 写入完成
+16:09:45.991 › precbre5fhs00000 onTimeout says nothing
+16:09:47.622 › 写入完成
+16:09:50.628 › 写入完成
+16:09:51.061 › precbre5fhs00000 onTimeout says nothing
+16:09:53.636 › 写入完成
+16:09:56.182 › precbre5fhs00000 onTimeout says nothing
+16:09:56.605 › 写入完成
+16:09:59.690 › 写入完成
+16:10:01.209 › precbre5fhs00000 onTimeout says nothing
+16:10:02.645 › 写入完成
+16:10:05.605 › 写入完成
+16:10:06.328 › precbre5fhs00000 onTimeout says nothing
+16:10:08.687 › 写入完成
+16:10:11.437 › precbre5fhs00000 onTimeout says nothing
+16:10:11.654 › 写入完成
+16:10:14.738 › 写入完成
+16:10:16.554 › precbre5fhs00000 onTimeout says nothing
+16:10:17.610 › 写入完成
+16:10:20.605 › 写入完成
+16:10:21.675 › precbre5fhs00000 onTimeout says nothing
+16:10:23.588 › 写入完成
+16:10:26.598 › 写入完成
+16:10:26.796 › precbre5fhs00000 onTimeout says nothing
+16:10:29.611 › 写入完成
+16:10:31.918 › precbre5fhs00000 onTimeout says nothing
+16:10:32.606 › 写入完成
+16:10:35.629 › 写入完成
+16:10:37.037 › precbre5fhs00000 onTimeout says nothing
+16:10:38.635 › 写入完成
+16:10:41.657 › 写入完成
+16:10:42.156 › precbre5fhs00000 onTimeout says nothing
+16:10:44.635 › 写入完成
+16:10:47.281 › precbre5fhs00000 onTimeout says nothing
+16:10:47.583 › 写入完成
+16:10:50.600 › 写入完成
+16:10:52.400 › precbre5fhs00000 onTimeout says nothing
+16:10:53.643 › 写入完成
+16:10:56.615 › 写入完成
+16:10:57.515 › precbre5fhs00000 onTimeout says nothing
+16:10:59.684 › 写入完成
+16:11:02.613 › precbre5fhs00000 onTimeout says nothing
+16:11:02.657 › 写入完成
+16:11:05.627 › 写入完成
+16:11:07.636 › precbre5fhs00000 onTimeout says nothing
+16:11:08.699 › 写入完成
+16:11:11.605 › 写入完成
+16:11:12.663 › precbre5fhs00000 onTimeout says nothing
+16:11:14.644 › 写入完成
+16:11:17.694 › precbre5fhs00000 onTimeout says nothing
+16:11:17.705 › 写入完成
+16:11:20.679 › 写入完成
+16:11:22.710 › precbre5fhs00000 onTimeout says nothing
+16:11:23.643 › 写入完成
+16:11:26.604 › 写入完成
+16:11:27.748 › precbre5fhs00000 onTimeout says nothing
+16:11:29.687 › 写入完成
+16:11:32.658 › 写入完成
+16:11:32.784 › precbre5fhs00000 onTimeout says nothing
+16:11:35.631 › 写入完成
+16:11:37.818 › precbre5fhs00000 onTimeout says nothing
+16:11:38.697 › 写入完成
+16:11:41.600 › 写入完成
+16:11:42.841 › precbre5fhs00000 onTimeout says nothing
+16:11:44.639 › 写入完成
+16:11:47.597 › 写入完成
+16:11:47.876 › precbre5fhs00000 onTimeout says nothing
+16:11:50.679 › 写入完成
+16:11:52.905 › precbre5fhs00000 onTimeout says nothing
+16:11:53.650 › 写入完成
+16:11:56.612 › 写入完成
+16:11:57.943 › precbre5fhs00000 onTimeout says nothing
+16:11:59.692 › 写入完成
+16:12:02.601 › 写入完成
+16:12:03.006 › precbre5fhs00000 onTimeout says nothing
+16:12:05.632 › 写入完成
+16:12:08.067 › precbre5fhs00000 onTimeout says nothing
+16:12:08.615 › 写入完成
+16:12:11.671 › 写入完成
+16:12:13.192 › precbre5fhs00000 onTimeout says nothing
+16:12:14.636 › 写入完成
+16:12:17.713 › 写入完成
+16:12:18.311 › precbre5fhs00000 onTimeout says nothing
+16:12:20.605 › 写入完成
+16:12:23.390 › precbre5fhs00000 onTimeout says nothing
+16:12:23.602 › 写入完成
+16:12:26.620 › 写入完成
+16:12:28.449 › precbre5fhs00000 onTimeout says nothing
+16:12:29.695 › 写入完成
+16:12:32.596 › 写入完成
+16:12:33.617 › precbre5fhs00000 onTimeout says nothing
+16:12:35.658 › 写入完成
+16:12:38.669 › precbre5fhs00000 onTimeout says nothing
+16:12:38.711 › 写入完成
+16:12:41.683 › 写入完成
+16:12:43.685 › precbre5fhs00000 onTimeout says nothing
+16:12:44.646 › 写入完成
+16:12:47.625 › 写入完成
+16:12:48.723 › precbre5fhs00000 onTimeout says nothing
+16:12:50.690 › 写入完成
+16:12:53.653 › 写入完成
+16:12:53.766 › precbre5fhs00000 onTimeout says nothing
+16:12:56.625 › 写入完成
+16:12:58.961 › precbre5fhs00000 onTimeout says nothing
+16:12:59.699 › 写入完成
+16:13:02.670 › 写入完成
+16:13:04.083 › precbre5fhs00000 onTimeout says nothing
+16:13:05.639 › 写入完成
+16:13:08.711 › 写入完成
+16:13:09.202 › precbre5fhs00000 onTimeout says nothing
+16:13:11.677 › 写入完成
+16:13:14.233 › precbre5fhs00000 onTimeout says nothing
+16:13:14.648 › 写入完成
+16:13:17.609 › 写入完成
+16:13:19.337 › precbre5fhs00000 onTimeout says nothing
+16:13:20.693 › 写入完成
+16:13:23.658 › 写入完成
+16:13:24.463 › precbre5fhs00000 onTimeout says nothing
+16:13:26.630 › 写入完成
+16:13:29.583 › precbre5fhs00000 onTimeout says nothing
+16:13:29.699 › 写入完成
+16:13:32.600 › 写入完成
+16:13:34.603 › precbre5fhs00000 onTimeout says nothing
+16:13:35.644 › 写入完成
+16:13:36.212 › device_manager create
+16:13:36.315 › 写入完成
+16:13:36.766 › 写入完成
+16:13:36.970 › 写入完成
+16:13:37.008 › did-finish-load
+16:13:38.611 › 写入完成
+16:13:39.722 › precbre5fhs00000 onTimeout says nothing
+16:13:40.672 › 真机bridges面板 又读取了文件
+16:13:40.768 › 写入完成
+16:13:40.957 › 写入完成
+16:13:40.970 › did-finish-load
+16:13:40.971 › did-finish-load
+16:13:40.971 › DevtoolsWin-opts.title 我的客服
+16:13:41.075 › 写入完成
+16:13:41.589 › 写入完成
+16:13:41.914 › 写入完成
+16:13:44.653 › 写入完成
+16:13:47.623 › 写入完成
+16:13:49.964 › precbre5fhs00000 onTimeout says nothing
+16:13:50.696 › 写入完成
+16:13:53.665 › 写入完成
+16:13:55.077 › precbre5fhs00000 onTimeout says nothing
+16:13:55.609 › 写入完成
+16:13:56.603 › 写入完成
+16:13:57.072 › 写入完成
+16:13:57.189 › did-finish-load
+16:13:57.190 › did-finish-load
+16:13:57.190 › DevtoolsWin-opts.title 我的客服
+16:13:57.294 › 写入完成
+16:13:57.748 › 写入完成
+16:13:58.005 › 写入完成
+16:13:58.565 › 写入完成
+16:13:59.701 › 写入完成
+16:14:00.082 › 写入完成
+16:14:00.417 › 写入完成
+16:14:00.638 › 写入完成
+16:14:01.570 › 写入完成
+16:14:03.184 › 写入完成
+16:14:04.212 › 写入完成
+16:14:04.583 › 写入完成
+16:14:05.458 › kuy8bffs8z400000 onTimeout says nothing
+16:14:05.597 › 写入完成
+16:14:05.905 › 写入完成
+16:14:06.699 › 写入完成
+16:14:07.488 › 写入完成
+16:14:07.650 › 写入完成
+16:14:08.095 › 写入完成
+16:14:08.715 › 写入完成
+16:14:09.698 › 真机bridges面板 又读取了文件
+16:14:09.782 › 写入完成
+16:14:09.990 › 写入完成
+16:14:09.996 › did-finish-load
+16:14:09.997 › did-finish-load
+16:14:09.998 › DevtoolsWin-opts.title 我的客服
+16:14:10.102 › 写入完成
+16:14:11.016 › 写入完成
+16:14:11.687 › 写入完成
+16:14:14.656 › 写入完成
+16:14:14.825 › gjcfjomik0000000 onTimeout says nothing
+16:14:17.726 › 写入完成
+16:14:20.171 › kuy8bffs8z400000 onTimeout says nothing
+16:14:20.700 › 写入完成
+16:14:23.597 › 写入完成
+16:14:25.291 › kuy8bffs8z400000 onTimeout says nothing
+16:14:26.642 › 写入完成
+16:14:29.617 › 写入完成
+16:14:30.446 › kuy8bffs8z400000 onTimeout says nothing
+16:14:32.680 › 写入完成
+16:14:35.528 › kuy8bffs8z400000 onTimeout says nothing
+16:14:35.648 › 写入完成
+16:14:38.621 › 写入完成
+16:14:40.550 › kuy8bffs8z400000 onTimeout says nothing
+16:14:41.692 › 写入完成
+16:14:44.659 › 写入完成
+16:14:45.666 › kuy8bffs8z400000 onTimeout says nothing
+16:14:47.599 › 写入完成
+16:14:50.686 › kuy8bffs8z400000 onTimeout says nothing
+16:14:50.699 › 写入完成
+16:14:53.775 › 写入完成
+16:14:55.702 › kuy8bffs8z400000 onTimeout says nothing
+16:14:56.611 › 写入完成
+16:14:59.614 › 写入完成
+16:15:00.748 › kuy8bffs8z400000 onTimeout says nothing
+16:15:02.682 › 写入完成
+16:15:05.650 › 写入完成
+16:15:05.841 › kuy8bffs8z400000 onTimeout says nothing
+16:15:08.724 › 写入完成
+16:15:10.962 › kuy8bffs8z400000 onTimeout says nothing
+16:15:11.605 › 写入完成
+16:15:14.661 › 写入完成
+16:15:16.081 › kuy8bffs8z400000 onTimeout says nothing
+16:15:17.628 › 写入完成
+16:15:20.707 › 写入完成
+16:15:21.308 › kuy8bffs8z400000 onTimeout says nothing
+16:15:23.676 › 写入完成
+16:15:26.342 › kuy8bffs8z400000 onTimeout says nothing
+16:15:26.590 › 写入完成
+16:15:29.615 › 写入完成
+16:15:31.440 › kuy8bffs8z400000 onTimeout says nothing
+16:15:32.686 › 写入完成
+16:15:35.655 › 写入完成
+16:15:36.469 › kuy8bffs8z400000 onTimeout says nothing
+16:15:38.621 › 写入完成
+16:15:41.512 › kuy8bffs8z400000 onTimeout says nothing
+16:15:41.700 › 写入完成
+16:15:44.607 › 写入完成
+16:15:46.604 › kuy8bffs8z400000 onTimeout says nothing
+16:15:47.606 › 写入完成
+16:15:50.705 › 写入完成
+16:15:51.711 › kuy8bffs8z400000 onTimeout says nothing
+16:15:53.680 › 写入完成
+16:15:56.609 › 写入完成
+16:15:56.833 › kuy8bffs8z400000 onTimeout says nothing
+16:15:59.613 › 写入完成
+16:16:01.955 › kuy8bffs8z400000 onTimeout says nothing
+16:16:02.689 › 写入完成
+16:16:05.658 › 写入完成
+16:16:07.081 › kuy8bffs8z400000 onTimeout says nothing
+16:16:08.634 › 写入完成
+16:16:11.699 › 写入完成
+16:16:12.137 › kuy8bffs8z400000 onTimeout says nothing
+16:16:14.671 › 写入完成
+16:16:17.211 › kuy8bffs8z400000 onTimeout says nothing
+16:16:17.597 › 写入完成
+16:16:20.625 › 写入完成
+16:16:22.331 › kuy8bffs8z400000 onTimeout says nothing
+16:16:23.599 › 写入完成
+16:16:26.608 › 写入完成
+16:16:27.366 › kuy8bffs8z400000 onTimeout says nothing
+16:16:29.624 › 写入完成
+16:16:32.472 › kuy8bffs8z400000 onTimeout says nothing
+16:16:32.608 › 写入完成
+16:16:35.660 › 写入完成
+16:16:37.503 › kuy8bffs8z400000 onTimeout says nothing
+16:16:38.632 › 写入完成
+16:16:41.602 › 写入完成
+16:16:42.609 › kuy8bffs8z400000 onTimeout says nothing
+16:16:44.679 › 写入完成
+16:16:47.639 › 写入完成
+16:16:47.726 › kuy8bffs8z400000 onTimeout says nothing
+16:16:50.713 › 写入完成
+16:16:52.847 › kuy8bffs8z400000 onTimeout says nothing
+16:16:53.680 › 写入完成
+16:16:56.610 › 写入完成
+16:16:58.067 › kuy8bffs8z400000 onTimeout says nothing
+16:16:59.632 › 写入完成
+16:17:02.698 › 写入完成
+16:17:03.187 › kuy8bffs8z400000 onTimeout says nothing
+16:17:05.664 › 写入完成
+16:17:08.312 › kuy8bffs8z400000 onTimeout says nothing
+16:17:08.589 › 写入完成
+16:17:11.640 › 写入完成
+16:17:13.427 › kuy8bffs8z400000 onTimeout says nothing
+16:17:14.674 › 写入完成
+16:17:17.642 › 写入完成
+16:17:18.546 › kuy8bffs8z400000 onTimeout says nothing
+16:17:20.613 › 写入完成
+16:17:23.588 › 写入完成
+16:17:23.629 › kuy8bffs8z400000 onTimeout says nothing
+16:17:26.602 › 写入完成
+16:17:28.644 › kuy8bffs8z400000 onTimeout says nothing
+16:17:29.604 › 写入完成
+16:17:32.696 › 写入完成
+16:17:33.703 › kuy8bffs8z400000 onTimeout says nothing
+16:17:35.674 › 写入完成
+16:17:38.766 › kuy8bffs8z400000 onTimeout says nothing
+16:17:38.837 › 写入完成
+16:17:41.710 › 写入完成
+16:17:43.803 › kuy8bffs8z400000 onTimeout says nothing
+16:17:44.681 › 写入完成
+16:17:47.749 › 写入完成
+16:17:48.858 › kuy8bffs8z400000 onTimeout says nothing
+16:17:50.615 › 写入完成
+16:17:53.793 › 写入完成
+16:17:53.906 › kuy8bffs8z400000 onTimeout says nothing
+16:17:56.603 › 写入完成
+16:17:59.005 › kuy8bffs8z400000 onTimeout says nothing
+16:17:59.634 › 写入完成
+16:18:02.700 › 写入完成
+16:18:04.115 › kuy8bffs8z400000 onTimeout says nothing
+16:18:05.771 › 写入完成
+16:18:08.642 › 写入完成
+16:18:09.342 › kuy8bffs8z400000 onTimeout says nothing
+16:18:11.614 › 写入完成
+16:18:14.466 › kuy8bffs8z400000 onTimeout says nothing
+16:18:14.682 › 写入完成
+16:18:17.765 › 写入完成
+16:18:19.581 › kuy8bffs8z400000 onTimeout says nothing
+16:18:20.624 › 写入完成
+16:18:23.593 › 写入完成
+16:18:24.704 › kuy8bffs8z400000 onTimeout says nothing
+16:18:26.622 › 写入完成
+16:18:29.633 › 写入完成
+16:18:29.827 › kuy8bffs8z400000 onTimeout says nothing
+16:18:32.707 › 写入完成
+16:18:34.938 › kuy8bffs8z400000 onTimeout says nothing
+16:18:35.687 › 写入完成
+16:18:38.641 › 写入完成
+16:18:39.971 › kuy8bffs8z400000 onTimeout says nothing
+16:18:41.614 › 写入完成
+16:18:44.681 › 写入完成
+16:18:45.078 › kuy8bffs8z400000 onTimeout says nothing
+16:18:47.653 › 写入完成
+16:18:50.199 › kuy8bffs8z400000 onTimeout says nothing
+16:18:50.629 › 写入完成
+16:18:53.696 › 写入完成
+16:18:55.319 › kuy8bffs8z400000 onTimeout says nothing
+16:18:56.603 › 写入完成
+16:18:59.645 › 写入完成
+16:19:00.438 › kuy8bffs8z400000 onTimeout says nothing
+16:19:02.707 › 写入完成
+16:19:05.557 › kuy8bffs8z400000 onTimeout says nothing
+16:19:05.675 › 写入完成
+16:19:08.647 › 写入完成
+16:19:10.581 › kuy8bffs8z400000 onTimeout says nothing
+16:19:11.615 › 写入完成
+16:19:14.692 › 写入完成
+16:19:15.698 › kuy8bffs8z400000 onTimeout says nothing
+16:19:17.602 › 写入完成
+16:19:20.598 › 写入完成
+16:19:20.815 › kuy8bffs8z400000 onTimeout says nothing
+16:19:23.652 › 写入完成
+16:19:25.844 › kuy8bffs8z400000 onTimeout says nothing
+16:19:26.614 › 写入完成
+16:19:29.638 › 写入完成
+16:19:30.949 › kuy8bffs8z400000 onTimeout says nothing
+16:19:32.712 › 写入完成
+16:19:35.670 › 写入完成
+16:19:36.070 › kuy8bffs8z400000 onTimeout says nothing
+16:19:38.656 › 写入完成
+16:19:41.198 › kuy8bffs8z400000 onTimeout says nothing
+16:19:41.617 › 写入完成
+16:19:44.689 › 写入完成
+16:19:46.315 › kuy8bffs8z400000 onTimeout says nothing
+16:19:47.692 › 写入完成
+16:19:50.628 › 写入完成
+16:19:51.438 › kuy8bffs8z400000 onTimeout says nothing
+16:19:53.708 › 写入完成
+16:19:56.552 › kuy8bffs8z400000 onTimeout says nothing
+16:19:56.605 › 写入完成
+16:19:59.654 › 写入完成
+16:20:01.576 › kuy8bffs8z400000 onTimeout says nothing
+16:20:02.612 › 写入完成
+16:20:05.602 › 写入完成
+16:20:06.687 › kuy8bffs8z400000 onTimeout says nothing
+16:20:08.611 › 写入完成
+16:20:11.616 › 写入完成
+16:20:11.798 › kuy8bffs8z400000 onTimeout says nothing
+16:20:14.701 › 写入完成
+16:20:16.926 › kuy8bffs8z400000 onTimeout says nothing
+16:20:17.605 › 写入完成
+16:20:20.640 › 写入完成
+16:20:22.053 › kuy8bffs8z400000 onTimeout says nothing
+16:20:23.601 › 写入完成
+16:20:26.608 › 写入完成
+16:20:27.088 › kuy8bffs8z400000 onTimeout says nothing
+16:20:29.648 › 写入完成
+16:20:32.188 › kuy8bffs8z400000 onTimeout says nothing
+16:20:32.612 › 写入完成
+16:20:35.684 › 写入完成
+16:20:37.311 › kuy8bffs8z400000 onTimeout says nothing
+16:20:38.656 › 写入完成
+16:20:41.623 › 写入完成
+16:20:42.429 › kuy8bffs8z400000 onTimeout says nothing
+16:20:44.697 › 写入完成
+16:20:47.454 › kuy8bffs8z400000 onTimeout says nothing
+16:20:47.588 › 写入完成
+16:20:50.643 › 写入完成
+16:20:52.489 › kuy8bffs8z400000 onTimeout says nothing
+16:20:53.711 › 写入完成
+16:20:56.603 › 写入完成
+16:20:57.528 › kuy8bffs8z400000 onTimeout says nothing
+16:20:59.648 › 写入完成
+16:21:02.559 › kuy8bffs8z400000 onTimeout says nothing
+16:21:02.609 › 写入完成
+16:21:05.688 › 写入完成
+16:21:07.577 › kuy8bffs8z400000 onTimeout says nothing
+16:21:08.660 › 写入完成
+16:21:11.609 › 写入完成
+16:21:12.614 › kuy8bffs8z400000 onTimeout says nothing
+16:21:14.702 › 写入完成
+16:21:17.647 › kuy8bffs8z400000 onTimeout says nothing
+16:21:17.672 › 写入完成
+16:21:20.639 › 写入完成
+16:21:22.664 › kuy8bffs8z400000 onTimeout says nothing
+16:21:23.608 › 写入完成
+16:21:26.601 › 写入完成
+16:21:27.720 › kuy8bffs8z400000 onTimeout says nothing
+16:21:29.651 › 写入完成
+16:21:32.602 › 写入完成
+16:21:32.770 › kuy8bffs8z400000 onTimeout says nothing
+16:21:35.697 › 写入完成
+16:21:37.832 › kuy8bffs8z400000 onTimeout says nothing
+16:21:38.665 › 写入完成
+16:21:41.602 › 写入完成
+16:21:42.860 › kuy8bffs8z400000 onTimeout says nothing
+16:21:44.607 › 写入完成
+16:21:47.605 › 写入完成
+16:21:47.893 › kuy8bffs8z400000 onTimeout says nothing
+16:21:50.617 › 写入完成
+16:21:52.925 › kuy8bffs8z400000 onTimeout says nothing
+16:21:53.613 › 写入完成
+16:21:56.615 › 写入完成
+16:21:57.960 › kuy8bffs8z400000 onTimeout says nothing
+16:21:59.653 › 写入完成
+16:22:02.630 › 写入完成
+16:22:02.990 › kuy8bffs8z400000 onTimeout says nothing
+16:22:05.602 › 写入完成
+16:22:08.020 › kuy8bffs8z400000 onTimeout says nothing
+16:22:08.669 › 写入完成
+16:22:11.641 › 写入完成
+16:22:13.053 › kuy8bffs8z400000 onTimeout says nothing
+16:22:14.704 › 写入完成
+16:22:17.680 › 写入完成
+16:22:18.087 › kuy8bffs8z400000 onTimeout says nothing
+16:22:20.617 › 写入完成
+16:22:23.116 › kuy8bffs8z400000 onTimeout says nothing
+16:22:23.616 › 写入完成
+16:22:26.612 › 写入完成
+16:22:28.211 › kuy8bffs8z400000 onTimeout says nothing
+16:22:29.660 › 写入完成
+16:22:32.629 › 写入完成
+16:22:33.328 › kuy8bffs8z400000 onTimeout says nothing
+16:22:35.669 › 写入完成
+16:22:38.447 › kuy8bffs8z400000 onTimeout says nothing
+16:22:38.669 › 写入完成
+16:22:41.648 › 写入完成
+16:22:43.574 › kuy8bffs8z400000 onTimeout says nothing
+16:22:44.713 › 写入完成
+16:22:47.592 › 写入完成
+16:22:48.595 › kuy8bffs8z400000 onTimeout says nothing
+16:22:50.594 › 写入完成
+16:22:53.620 › 写入完成
+16:22:53.707 › kuy8bffs8z400000 onTimeout says nothing
+16:22:56.612 › 写入完成
+16:22:58.824 › kuy8bffs8z400000 onTimeout says nothing
+16:22:59.664 › 写入完成
+16:23:02.619 › 写入完成
+16:23:03.947 › kuy8bffs8z400000 onTimeout says nothing
+16:23:05.746 › 写入完成
+16:23:08.671 › 写入完成
+16:23:09.063 › kuy8bffs8z400000 onTimeout says nothing
+16:23:11.604 › 写入完成
+16:23:14.187 › kuy8bffs8z400000 onTimeout says nothing
+16:23:14.600 › 写入完成
+16:23:17.602 › 写入完成
+16:23:19.303 › kuy8bffs8z400000 onTimeout says nothing
+16:23:20.596 › 写入完成
+16:23:23.591 › 写入完成
+16:23:24.326 › kuy8bffs8z400000 onTimeout says nothing
+16:23:26.602 › 写入完成
+16:23:29.441 › kuy8bffs8z400000 onTimeout says nothing
+16:23:29.656 › 写入完成
+16:23:32.648 › 写入完成
+16:23:34.536 › kuy8bffs8z400000 onTimeout says nothing
+16:23:35.757 › 写入完成
+16:23:38.678 › 写入完成
+16:23:39.697 › kuy8bffs8z400000 onTimeout says nothing
+16:23:41.648 › 写入完成
+16:23:44.625 › 写入完成
+16:23:44.856 › kuy8bffs8z400000 onTimeout says nothing
+16:23:47.608 › 写入完成
+16:23:49.906 › kuy8bffs8z400000 onTimeout says nothing
+16:23:50.656 › 写入完成
+16:23:53.602 › 写入完成
+16:23:55.044 › kuy8bffs8z400000 onTimeout says nothing
+16:23:56.585 › 写入完成
+16:23:59.668 › 写入完成
+16:24:00.162 › kuy8bffs8z400000 onTimeout says nothing
+16:24:02.640 › 写入完成
+16:24:05.287 › kuy8bffs8z400000 onTimeout says nothing
+16:24:05.610 › 写入完成
+16:24:08.602 › 写入完成
+16:24:10.325 › kuy8bffs8z400000 onTimeout says nothing
+16:24:11.600 › 写入完成
+16:24:14.622 › 写入完成
+16:24:15.422 › kuy8bffs8z400000 onTimeout says nothing
+16:24:17.603 › 写入完成
+16:24:20.543 › kuy8bffs8z400000 onTimeout says nothing
+16:24:20.663 › 写入完成
+16:24:23.644 › 写入完成
+16:24:25.563 › kuy8bffs8z400000 onTimeout says nothing
+16:24:26.611 › 写入完成
+16:24:29.674 › 写入完成
+16:24:30.682 › kuy8bffs8z400000 onTimeout says nothing
+16:24:32.608 › 写入完成
+16:24:35.712 › 写入完成
+16:24:35.771 › kuy8bffs8z400000 onTimeout says nothing
+16:24:38.702 › 写入完成
+16:24:40.820 › kuy8bffs8z400000 onTimeout says nothing
+16:24:41.654 › 写入完成
+16:24:44.622 › 写入完成
+16:24:45.934 › kuy8bffs8z400000 onTimeout says nothing
+16:24:47.610 › 写入完成
+16:24:50.668 › 写入完成
+16:24:51.057 › kuy8bffs8z400000 onTimeout says nothing
+16:24:53.633 › 写入完成
+16:24:56.176 › kuy8bffs8z400000 onTimeout says nothing
+16:24:56.614 › 写入完成
+16:24:59.674 › 写入完成
+16:25:01.251 › kuy8bffs8z400000 onTimeout says nothing
+16:25:02.644 › 写入完成
+16:25:05.615 › 写入完成
+16:25:06.319 › kuy8bffs8z400000 onTimeout says nothing
+16:25:08.693 › 写入完成
+16:25:11.350 › kuy8bffs8z400000 onTimeout says nothing
+16:25:11.593 › 写入完成
+16:25:14.634 › 写入完成
+16:25:16.379 › kuy8bffs8z400000 onTimeout says nothing
+16:25:17.902 › 写入完成
+16:25:20.670 › 写入完成
+16:25:21.413 › kuy8bffs8z400000 onTimeout says nothing
+16:25:23.639 › 写入完成
+16:25:26.441 › kuy8bffs8z400000 onTimeout says nothing
+16:25:26.589 › 写入完成
+16:25:29.678 › 写入完成
+16:25:31.481 › kuy8bffs8z400000 onTimeout says nothing
+16:25:32.600 › 写入完成
+16:25:35.722 › 写入完成
+16:25:36.591 › kuy8bffs8z400000 onTimeout says nothing
+16:25:38.691 › 写入完成
+16:25:41.600 › 写入完成
+16:25:41.645 › kuy8bffs8z400000 onTimeout says nothing
+16:25:44.631 › 写入完成
+16:25:46.763 › kuy8bffs8z400000 onTimeout says nothing
+16:25:47.702 › 写入完成
+16:25:50.673 › 写入完成
+16:25:51.884 › kuy8bffs8z400000 onTimeout says nothing
+16:25:53.645 › 写入完成
+16:25:56.609 › 写入完成
+16:25:56.918 › kuy8bffs8z400000 onTimeout says nothing
+16:25:59.681 › 写入完成
+16:26:02.027 › kuy8bffs8z400000 onTimeout says nothing
+16:26:02.650 › 写入完成
+16:26:05.630 › 写入完成
+16:26:07.138 › kuy8bffs8z400000 onTimeout says nothing
+16:26:08.693 › 写入完成
+16:26:11.606 › 写入完成
+16:26:12.261 › kuy8bffs8z400000 onTimeout says nothing
+16:26:14.638 › 写入完成
+16:26:17.384 › kuy8bffs8z400000 onTimeout says nothing
+16:26:17.587 › 写入完成
+16:26:20.679 › 写入完成
+16:26:22.417 › kuy8bffs8z400000 onTimeout says nothing
+16:26:23.646 › 写入完成
+16:26:26.616 › 写入完成
+16:26:27.453 › kuy8bffs8z400000 onTimeout says nothing
+16:26:29.691 › 写入完成
+16:26:32.479 › kuy8bffs8z400000 onTimeout says nothing
+16:26:32.608 › 写入完成
+16:26:35.637 › 写入完成
+16:26:37.505 › kuy8bffs8z400000 onTimeout says nothing
+16:26:38.698 › 写入完成
+16:26:41.669 › 写入完成
+16:26:42.575 › kuy8bffs8z400000 onTimeout says nothing
+16:26:44.635 › 写入完成
+16:26:47.614 › 写入完成
+16:26:47.696 › kuy8bffs8z400000 onTimeout says nothing
+16:26:50.680 › 写入完成
+16:26:52.808 › kuy8bffs8z400000 onTimeout says nothing
+16:26:53.639 › 写入完成
+16:26:56.623 › 写入完成
+16:26:57.851 › kuy8bffs8z400000 onTimeout says nothing
+16:26:59.610 › 写入完成
+16:27:02.601 › 写入完成
+16:27:02.949 › kuy8bffs8z400000 onTimeout says nothing
+16:27:05.626 › 写入完成
+16:27:08.066 › kuy8bffs8z400000 onTimeout says nothing
+16:27:08.698 › 写入完成
+16:27:11.671 › 写入完成
+16:27:13.150 › kuy8bffs8z400000 onTimeout says nothing
+16:27:14.593 › 写入完成
+16:27:17.620 › 写入完成
+16:27:18.206 › kuy8bffs8z400000 onTimeout says nothing
+16:27:20.683 › 写入完成
+16:27:23.343 › kuy8bffs8z400000 onTimeout says nothing
+16:27:23.597 › 写入完成
+16:27:26.622 › 写入完成
+16:27:28.448 › kuy8bffs8z400000 onTimeout says nothing
+16:27:29.650 › 写入完成
+16:27:32.640 › 写入完成
+16:27:33.572 › kuy8bffs8z400000 onTimeout says nothing
+16:27:35.642 › 写入完成
+16:27:38.706 › 写入完成
+16:27:39.019 › kuy8bffs8z400000 onTimeout says nothing
+16:27:41.667 › 写入完成
+16:27:44.117 › kuy8bffs8z400000 onTimeout says nothing
+16:27:44.655 › 写入完成
+16:27:47.625 › 写入完成
+16:27:49.237 › kuy8bffs8z400000 onTimeout says nothing
+16:27:50.689 › 写入完成
+16:27:53.608 › 写入完成
+16:27:54.358 › kuy8bffs8z400000 onTimeout says nothing
+16:27:56.622 › 写入完成
+16:27:59.475 › kuy8bffs8z400000 onTimeout says nothing
+16:27:59.605 › 写入完成
+16:28:02.622 › 写入完成
+16:28:04.501 › kuy8bffs8z400000 onTimeout says nothing
+16:28:05.615 › 写入完成
+16:28:08.604 › 写入完成
+16:28:09.622 › kuy8bffs8z400000 onTimeout says nothing
+16:28:11.658 › 写入完成
+16:28:14.648 › 写入完成
+16:28:14.759 › kuy8bffs8z400000 onTimeout says nothing
+16:28:17.607 › 写入完成
+16:28:19.789 › kuy8bffs8z400000 onTimeout says nothing
+16:28:20.690 › 写入完成
+16:28:23.656 › 写入完成
+16:28:24.826 › kuy8bffs8z400000 onTimeout says nothing
+16:28:26.619 › 写入完成
+16:28:29.701 › 写入完成
+16:28:29.867 › kuy8bffs8z400000 onTimeout says nothing
+16:28:32.671 › 写入完成
+16:28:34.892 › kuy8bffs8z400000 onTimeout says nothing
+16:28:35.638 › 写入完成
+16:28:38.712 › 写入完成
+16:28:39.992 › kuy8bffs8z400000 onTimeout says nothing
+16:28:41.681 › 写入完成
+16:28:44.855 › 写入完成
+16:28:45.018 › kuy8bffs8z400000 onTimeout says nothing
+16:28:47.621 › 写入完成
+16:28:50.057 › kuy8bffs8z400000 onTimeout says nothing
+16:28:50.687 › 写入完成
+16:28:53.660 › 写入完成
+16:28:55.094 › kuy8bffs8z400000 onTimeout says nothing
+16:28:56.604 › 写入完成
+16:28:59.703 › 写入完成
+16:29:00.195 › kuy8bffs8z400000 onTimeout says nothing
+16:29:02.669 › 写入完成
+16:29:05.254 › kuy8bffs8z400000 onTimeout says nothing
+16:29:05.645 › 写入完成
+16:29:08.617 › 写入完成
+16:29:10.332 › kuy8bffs8z400000 onTimeout says nothing
+16:29:11.680 › 写入完成
+16:29:14.657 › 写入完成
+16:29:15.456 › kuy8bffs8z400000 onTimeout says nothing
+16:29:17.619 › 写入完成
+16:29:20.572 › kuy8bffs8z400000 onTimeout says nothing
+16:29:20.696 › 写入完成
+16:29:23.659 › 写入完成
+16:29:25.597 › kuy8bffs8z400000 onTimeout says nothing
+16:29:26.637 › 写入完成
+16:29:29.714 › 写入完成
+16:29:30.805 › kuy8bffs8z400000 onTimeout says nothing
+16:29:32.777 › 写入完成
+16:29:35.642 › 写入完成
+16:29:35.861 › kuy8bffs8z400000 onTimeout says nothing
+16:29:38.613 › 写入完成
+16:29:40.968 › kuy8bffs8z400000 onTimeout says nothing
+16:29:41.689 › 写入完成
+16:29:44.759 › 写入完成
+16:29:46.077 › kuy8bffs8z400000 onTimeout says nothing
+16:29:47.733 › 写入完成
+16:29:50.698 › 写入完成
+16:29:51.194 › kuy8bffs8z400000 onTimeout says nothing
+16:29:53.666 › 写入完成
+16:29:56.315 › kuy8bffs8z400000 onTimeout says nothing
+16:29:56.590 › 写入完成
+16:29:59.702 › 写入完成
+16:30:01.434 › kuy8bffs8z400000 onTimeout says nothing
+16:30:02.672 › 写入完成
+16:30:05.644 › 写入完成
+16:30:06.550 › kuy8bffs8z400000 onTimeout says nothing
+16:30:08.629 › 写入完成
+16:30:11.691 › 写入完成
+16:30:11.761 › kuy8bffs8z400000 onTimeout says nothing
+16:30:14.609 › 写入完成
+16:30:16.847 › kuy8bffs8z400000 onTimeout says nothing
+16:30:17.612 › 写入完成
+16:30:20.610 › 写入完成
+16:30:21.884 › kuy8bffs8z400000 onTimeout says nothing
+16:30:23.592 › 写入完成
+16:30:26.602 › 写入完成
+16:30:26.912 › kuy8bffs8z400000 onTimeout says nothing
+16:30:29.623 › 写入完成
+16:30:31.946 › kuy8bffs8z400000 onTimeout says nothing
+16:30:32.679 › 写入完成
+16:30:35.651 › 写入完成
+16:30:36.979 › kuy8bffs8z400000 onTimeout says nothing
+16:30:38.623 › 写入完成
+16:30:41.692 › 写入完成
+16:30:42.035 › kuy8bffs8z400000 onTimeout says nothing
+16:30:44.664 › 写入完成
+16:30:47.115 › kuy8bffs8z400000 onTimeout says nothing
+16:30:47.627 › 写入完成
+16:30:50.608 › 写入完成
+16:30:52.202 › kuy8bffs8z400000 onTimeout says nothing
+16:30:53.657 › 写入完成
+16:30:56.641 › 写入完成
+16:30:57.239 › kuy8bffs8z400000 onTimeout says nothing
+16:30:59.612 › 写入完成
+16:31:02.367 › kuy8bffs8z400000 onTimeout says nothing
+16:31:02.670 › 写入完成
+16:31:05.652 › 写入完成
+16:31:07.577 › kuy8bffs8z400000 onTimeout says nothing
+16:31:08.624 › 写入完成
+16:31:11.692 › 写入完成
+16:31:12.703 › kuy8bffs8z400000 onTimeout says nothing
+16:31:14.665 › 写入完成
+16:31:17.632 › 写入完成
+16:31:17.823 › kuy8bffs8z400000 onTimeout says nothing
+16:31:20.705 › 写入完成
+16:31:22.937 › kuy8bffs8z400000 onTimeout says nothing
+16:31:23.588 › 写入完成
+16:31:26.643 › 写入完成
+16:31:28.060 › kuy8bffs8z400000 onTimeout says nothing
+16:31:29.611 › 写入完成
+16:31:32.687 › 写入完成
+16:31:33.287 › kuy8bffs8z400000 onTimeout says nothing
+16:31:35.651 › 写入完成
+16:31:38.506 › kuy8bffs8z400000 onTimeout says nothing
+16:31:38.632 › 写入完成
+16:31:41.694 › 写入完成
+16:31:43.522 › kuy8bffs8z400000 onTimeout says nothing
+16:31:44.766 › 写入完成
+16:31:47.634 › 写入完成
+16:31:48.537 › kuy8bffs8z400000 onTimeout says nothing
+16:31:50.706 › 写入完成
+16:31:53.660 › kuy8bffs8z400000 onTimeout says nothing
+16:31:53.673 › 写入完成
+16:31:56.750 › 写入完成
+16:31:58.682 › kuy8bffs8z400000 onTimeout says nothing
+16:31:59.606 › 写入完成
+16:32:02.795 › 写入完成
+16:32:03.794 › kuy8bffs8z400000 onTimeout says nothing
+16:32:05.654 › 写入完成
+16:32:06.525 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:32:07.009 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360327005',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:32:07.019 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360327005',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:32:07.113 › 写入完成
+16:32:07.351 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360327005',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:32:08.672 › 写入完成
+16:32:08.915 › kuy8bffs8z400000 onTimeout says nothing
+16:32:11.973 › 写入完成
+16:32:14.034 › kuy8bffs8z400000 onTimeout says nothing
+16:32:14.671 › 写入完成
+16:32:17.639 › 写入完成
+16:32:19.073 › kuy8bffs8z400000 onTimeout says nothing
+16:32:20.598 › 写入完成
+16:32:23.590 › 写入完成
+16:32:24.173 › kuy8bffs8z400000 onTimeout says nothing
+16:32:26.750 › 写入完成
+16:32:29.294 › kuy8bffs8z400000 onTimeout says nothing
+16:32:29.583 › 写入完成
+16:32:32.688 › 写入完成
+16:32:34.414 › kuy8bffs8z400000 onTimeout says nothing
+16:32:35.756 › 写入完成
+16:32:38.625 › 写入完成
+16:32:39.536 › kuy8bffs8z400000 onTimeout says nothing
+16:32:41.696 › 写入完成
+16:32:44.565 › kuy8bffs8z400000 onTimeout says nothing
+16:32:44.654 › 写入完成
+16:32:47.640 › 写入完成
+16:32:49.583 › kuy8bffs8z400000 onTimeout says nothing
+16:32:50.611 › 写入完成
+16:32:53.685 › 写入完成
+16:32:54.690 › kuy8bffs8z400000 onTimeout says nothing
+16:32:56.651 › 写入完成
+16:32:59.623 › 写入完成
+16:32:59.808 › kuy8bffs8z400000 onTimeout says nothing
+16:33:02.797 › 写入完成
+16:33:04.928 › kuy8bffs8z400000 onTimeout says nothing
+16:33:05.666 › 写入完成
+16:33:08.642 › 写入完成
+16:33:10.005 › kuy8bffs8z400000 onTimeout says nothing
+16:33:11.702 › 写入完成
+16:33:14.676 › 写入完成
+16:33:15.040 › kuy8bffs8z400000 onTimeout says nothing
+16:33:17.647 › 写入完成
+16:33:20.072 › kuy8bffs8z400000 onTimeout says nothing
+16:33:20.613 › 写入完成
+16:33:23.595 › 写入完成
+16:33:25.201 › kuy8bffs8z400000 onTimeout says nothing
+16:33:26.659 › 写入完成
+16:33:29.634 › 写入完成
+16:33:30.309 › kuy8bffs8z400000 onTimeout says nothing
+16:33:32.696 › 写入完成
+16:33:35.470 › kuy8bffs8z400000 onTimeout says nothing
+16:33:35.668 › 写入完成
+16:33:38.636 › 写入完成
+16:33:40.567 › kuy8bffs8z400000 onTimeout says nothing
+16:33:41.704 › 写入完成
+16:33:44.681 › 写入完成
+16:33:45.686 › kuy8bffs8z400000 onTimeout says nothing
+16:33:47.649 › 写入完成
+16:33:50.719 › 写入完成
+16:33:50.802 › kuy8bffs8z400000 onTimeout says nothing
+16:33:53.695 › 写入完成
+16:33:55.925 › kuy8bffs8z400000 onTimeout says nothing
+16:33:56.661 › 写入完成
+16:33:59.625 › 写入完成
+16:34:01.059 › kuy8bffs8z400000 onTimeout says nothing
+16:34:02.702 › 写入完成
+16:34:05.590 › 写入完成
+16:34:06.167 › kuy8bffs8z400000 onTimeout says nothing
+16:34:08.637 › 写入完成
+16:34:11.292 › kuy8bffs8z400000 onTimeout says nothing
+16:34:11.586 › 写入完成
+16:34:14.682 › 写入完成
+16:34:16.401 › kuy8bffs8z400000 onTimeout says nothing
+16:34:17.647 › 写入完成
+16:34:20.719 › 写入完成
+16:34:21.526 › kuy8bffs8z400000 onTimeout says nothing
+16:34:23.587 › 写入完成
+16:34:26.644 › kuy8bffs8z400000 onTimeout says nothing
+16:34:26.661 › 写入完成
+16:34:29.606 › 写入完成
+16:34:31.662 › kuy8bffs8z400000 onTimeout says nothing
+16:34:32.609 › 写入完成
+16:34:35.671 › 写入完成
+16:34:36.781 › kuy8bffs8z400000 onTimeout says nothing
+16:34:38.684 › 写入完成
+16:34:41.627 › 写入完成
+16:34:41.813 › kuy8bffs8z400000 onTimeout says nothing
+16:34:44.683 › 写入完成
+16:34:46.919 › kuy8bffs8z400000 onTimeout says nothing
+16:34:47.650 › 写入完成
+16:34:50.620 › 写入完成
+16:34:52.041 › kuy8bffs8z400000 onTimeout says nothing
+16:34:53.694 › 写入完成
+16:34:56.599 › 写入完成
+16:34:57.166 › kuy8bffs8z400000 onTimeout says nothing
+16:34:59.604 › 写入完成
+16:35:02.603 › 写入完成
+16:35:02.995 › kuy8bffs8z400000 onTimeout says nothing
+16:35:05.607 › 写入完成
+16:35:08.159 › kuy8bffs8z400000 onTimeout says nothing
+16:35:08.644 › 写入完成
+16:35:11.622 › 写入完成
+16:35:13.253 › kuy8bffs8z400000 onTimeout says nothing
+16:35:14.688 › 写入完成
+16:35:17.683 › 写入完成
+16:35:18.355 › kuy8bffs8z400000 onTimeout says nothing
+16:35:20.661 › 写入完成
+16:35:23.477 › kuy8bffs8z400000 onTimeout says nothing
+16:35:23.597 › 写入完成
+16:35:26.669 › 写入完成
+16:35:28.499 › kuy8bffs8z400000 onTimeout says nothing
+16:35:29.604 › 写入完成
+16:35:32.615 › 写入完成
+16:35:33.621 › kuy8bffs8z400000 onTimeout says nothing
+16:35:35.680 › 写入完成
+16:35:38.733 › kuy8bffs8z400000 onTimeout says nothing
+16:35:38.748 › 写入完成
+16:35:41.629 › 写入完成
+16:35:43.754 › kuy8bffs8z400000 onTimeout says nothing
+16:35:44.686 › 写入完成
+16:35:47.601 › 写入完成
+16:35:48.869 › kuy8bffs8z400000 onTimeout says nothing
+16:35:50.631 › 写入完成
+16:35:53.692 › 写入完成
+16:35:53.989 › kuy8bffs8z400000 onTimeout says nothing
+16:35:56.600 › 写入完成
+16:35:59.107 › kuy8bffs8z400000 onTimeout says nothing
+16:35:59.603 › 写入完成
+16:36:02.596 › 写入完成
+16:36:04.229 › kuy8bffs8z400000 onTimeout says nothing
+16:36:05.684 › 写入完成
+16:36:08.654 › 写入完成
+16:36:09.268 › kuy8bffs8z400000 onTimeout says nothing
+16:36:11.623 › 写入完成
+16:36:14.360 › kuy8bffs8z400000 onTimeout says nothing
+16:36:14.597 › 写入完成
+16:36:17.617 › 写入完成
+16:36:19.489 › kuy8bffs8z400000 onTimeout says nothing
+16:36:20.641 › 写入完成
+16:36:23.601 › 写入完成
+16:36:24.609 › kuy8bffs8z400000 onTimeout says nothing
+16:36:26.597 › 写入完成
+16:36:29.650 › 写入完成
+16:36:29.727 › kuy8bffs8z400000 onTimeout says nothing
+16:36:32.609 › 写入完成
+16:36:34.848 › kuy8bffs8z400000 onTimeout says nothing
+16:36:35.687 › 写入完成
+16:36:38.653 › 写入完成
+16:36:39.973 › kuy8bffs8z400000 onTimeout says nothing
+16:36:41.620 › 写入完成
+16:36:44.697 › 写入完成
+16:36:45.087 › kuy8bffs8z400000 onTimeout says nothing
+16:36:47.721 › 写入完成
+16:36:50.126 › kuy8bffs8z400000 onTimeout says nothing
+16:36:50.637 › 写入完成
+16:36:53.613 › 写入完成
+16:36:55.160 › kuy8bffs8z400000 onTimeout says nothing
+16:36:56.596 › 写入完成
+16:36:59.595 › 写入完成
+16:37:00.195 › kuy8bffs8z400000 onTimeout says nothing
+16:37:02.620 › 写入完成
+16:37:05.222 › kuy8bffs8z400000 onTimeout says nothing
+16:37:05.589 › 写入完成
+16:37:08.658 › 写入完成
+16:37:10.253 › kuy8bffs8z400000 onTimeout says nothing
+16:37:11.684 › 写入完成
+16:37:14.799 › 写入完成
+16:37:15.286 › kuy8bffs8z400000 onTimeout says nothing
+16:37:17.671 › 写入完成
+16:37:20.319 › kuy8bffs8z400000 onTimeout says nothing
+16:37:20.612 › 写入完成
+16:37:23.658 › 写入完成
+16:37:25.364 › kuy8bffs8z400000 onTimeout says nothing
+16:37:26.613 › 写入完成
+16:37:29.599 › 写入完成
+16:37:30.472 › kuy8bffs8z400000 onTimeout says nothing
+16:37:32.632 › 写入完成
+16:37:35.588 › kuy8bffs8z400000 onTimeout says nothing
+16:37:35.693 › 写入完成
+16:37:38.665 › 写入完成
+16:37:40.611 › kuy8bffs8z400000 onTimeout says nothing
+16:37:41.735 › 写入完成
+16:37:44.699 › 写入完成
+16:37:45.712 › kuy8bffs8z400000 onTimeout says nothing
+16:37:47.683 › 写入完成
+16:37:50.581 › 写入完成
+16:37:50.829 › kuy8bffs8z400000 onTimeout says nothing
+16:37:53.605 › 写入完成
+16:37:55.841 › kuy8bffs8z400000 onTimeout says nothing
+16:37:56.675 › 写入完成
+16:37:59.655 › 写入完成
+16:38:00.979 › kuy8bffs8z400000 onTimeout says nothing
+16:38:02.628 › 写入完成
+16:38:05.695 › 写入完成
+16:38:06.089 › kuy8bffs8z400000 onTimeout says nothing
+16:38:08.669 › 写入完成
+16:38:11.204 › kuy8bffs8z400000 onTimeout says nothing
+16:38:11.577 › 写入完成
+16:38:14.670 › 写入完成
+16:38:16.269 › kuy8bffs8z400000 onTimeout says nothing
+16:38:17.677 › 写入完成
+16:38:20.602 › 写入完成
+16:38:21.346 › kuy8bffs8z400000 onTimeout says nothing
+16:38:23.617 › 写入完成
+16:38:26.462 › kuy8bffs8z400000 onTimeout says nothing
+16:38:26.598 › 写入完成
+16:38:29.730 › 写入完成
+16:38:31.494 › kuy8bffs8z400000 onTimeout says nothing
+16:38:32.628 › 写入完成
+16:38:35.607 › 写入完成
+16:38:36.605 › kuy8bffs8z400000 onTimeout says nothing
+16:38:38.676 › 写入完成
+16:38:41.653 › 写入完成
+16:38:41.719 › kuy8bffs8z400000 onTimeout says nothing
+16:38:44.605 › 写入完成
+16:38:46.838 › kuy8bffs8z400000 onTimeout says nothing
+16:38:47.674 › 写入完成
+16:38:50.647 › 写入完成
+16:38:51.967 › kuy8bffs8z400000 onTimeout says nothing
+16:38:53.621 › 写入完成
+16:38:56.592 › 写入完成
+16:38:57.034 › kuy8bffs8z400000 onTimeout says nothing
+16:38:59.767 › 写入完成
+16:39:02.100 › kuy8bffs8z400000 onTimeout says nothing
+16:39:02.637 › 写入完成
+16:39:05.704 › 写入完成
+16:39:07.219 › kuy8bffs8z400000 onTimeout says nothing
+16:39:08.599 › 写入完成
+16:39:11.616 › 写入完成
+16:39:12.340 › kuy8bffs8z400000 onTimeout says nothing
+16:39:14.612 › 写入完成
+16:39:17.472 › kuy8bffs8z400000 onTimeout says nothing
+16:39:17.679 › 写入完成
+16:39:20.654 › 写入完成
+16:39:22.584 › kuy8bffs8z400000 onTimeout says nothing
+16:39:23.620 › 写入完成
+16:39:26.605 › 写入完成
+16:39:27.709 › kuy8bffs8z400000 onTimeout says nothing
+16:39:29.668 › 写入完成
+16:39:32.594 › 写入完成
+16:39:32.829 › kuy8bffs8z400000 onTimeout says nothing
+16:39:35.711 › 写入完成
+16:39:38.040 › kuy8bffs8z400000 onTimeout says nothing
+16:39:38.674 › 写入完成
+16:39:41.646 › 写入完成
+16:39:43.079 › kuy8bffs8z400000 onTimeout says nothing
+16:39:44.629 › 写入完成
+16:39:47.684 › 写入完成
+16:39:48.185 › kuy8bffs8z400000 onTimeout says nothing
+16:39:50.654 › 写入完成
+16:39:53.300 › kuy8bffs8z400000 onTimeout says nothing
+16:39:53.580 › 写入完成
+16:39:56.606 › 写入完成
+16:39:58.425 › kuy8bffs8z400000 onTimeout says nothing
+16:39:59.685 › 写入完成
+16:40:02.633 › 写入完成
+16:40:03.538 › kuy8bffs8z400000 onTimeout says nothing
+16:40:05.608 › 写入完成
+16:40:08.564 › kuy8bffs8z400000 onTimeout says nothing
+16:40:08.681 › 写入完成
+16:40:11.683 › 写入完成
+16:40:13.591 › kuy8bffs8z400000 onTimeout says nothing
+16:40:14.721 › 写入完成
+16:40:17.689 › 写入完成
+16:40:18.698 › kuy8bffs8z400000 onTimeout says nothing
+16:40:20.658 › 写入完成
+16:40:23.625 › 写入完成
+16:40:23.816 › kuy8bffs8z400000 onTimeout says nothing
+16:40:26.602 › 写入完成
+16:40:28.940 › kuy8bffs8z400000 onTimeout says nothing
+16:40:29.668 › 写入完成
+16:40:32.640 › 写入完成
+16:40:34.057 › kuy8bffs8z400000 onTimeout says nothing
+16:40:35.592 › 写入完成
+16:40:38.681 › 写入完成
+16:40:39.085 › kuy8bffs8z400000 onTimeout says nothing
+16:40:41.653 › 写入完成
+16:40:44.149 › kuy8bffs8z400000 onTimeout says nothing
+16:40:44.628 › 写入完成
+16:40:47.691 › 写入完成
+16:40:48.925 › 写入完成
+16:40:49.133 › 2fc208956b4be68429110b8352f9b93b-static {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360849131',
+  currentHref: 'http://127.0.0.1:9001//Users/momo/Desktop/im-sdk/.fdt/static/home.html?_bid=0',
+  href: '127.0.0.1:9001',
+  pathname: '//Users/momo/Desktop/im-sdk/.fdt/static/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:40:49.209 › kuy8bffs8z400000 onTimeout says nothing
+16:40:49.237 › 写入完成
+16:40:49.449 › 写入完成
+16:40:49.634 › 写入完成
+16:40:50.661 › 写入完成
+16:40:53.626 › 写入完成
+16:40:53.679 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:54.331 › kuy8bffs8z400000 onTimeout says nothing
+16:40:54.473 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:55.377 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:55.845 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:56.099 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:56.312 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:56.508 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:56.596 › 写入完成
+16:40:56.690 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:56.887 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:57.089 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:40:59.456 › kuy8bffs8z400000 onTimeout says nothing
+16:40:59.675 › 写入完成
+16:41:02.601 › 写入完成
+16:41:04.576 › kuy8bffs8z400000 onTimeout says nothing
+16:41:05.614 › 写入完成
+16:41:08.684 › 写入完成
+16:41:09.610 › kuy8bffs8z400000 onTimeout says nothing
+16:41:11.653 › 写入完成
+16:41:14.630 › 写入完成
+16:41:14.796 › kuy8bffs8z400000 onTimeout says nothing
+16:41:17.698 › 写入完成
+16:41:18.718 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:19.902 › kuy8bffs8z400000 onTimeout says nothing
+16:41:19.906 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:20.627 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:20.664 › 写入完成
+16:41:21.407 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:21.670 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:21.850 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:22.022 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:22.195 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:23.737 › 写入完成
+16:41:24.953 › kuy8bffs8z400000 onTimeout says nothing
+16:41:26.605 › 写入完成
+16:41:29.676 › 写入完成
+16:41:29.983 › kuy8bffs8z400000 onTimeout says nothing
+16:41:32.645 › 写入完成
+16:41:35.093 › kuy8bffs8z400000 onTimeout says nothing
+16:41:35.615 › 写入完成
+16:41:38.694 › 写入完成
+16:41:40.120 › kuy8bffs8z400000 onTimeout says nothing
+16:41:41.655 › 写入完成
+16:41:41.793 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:42.508 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:42.734 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:42.966 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:43.740 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:44.125 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:44.306 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:44.462 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:44.627 › 写入完成
+16:41:45.226 › kuy8bffs8z400000 onTimeout says nothing
+16:41:47.702 › 写入完成
+16:41:50.342 › kuy8bffs8z400000 onTimeout says nothing
+16:41:50.583 › 写入完成
+16:41:51.336 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:51.824 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:52.418 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:52.594 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:52.816 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:41:53.639 › 写入完成
+16:41:55.464 › kuy8bffs8z400000 onTimeout says nothing
+16:41:56.610 › 写入完成
+16:41:59.677 › 写入完成
+16:42:00.582 › kuy8bffs8z400000 onTimeout says nothing
+16:42:02.658 › 写入完成
+16:42:05.626 › 写入完成
+16:42:05.701 › kuy8bffs8z400000 onTimeout says nothing
+16:42:08.689 › 写入完成
+16:42:10.821 › kuy8bffs8z400000 onTimeout says nothing
+16:42:11.667 › 写入完成
+16:42:11.845 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:42:12.544 › {
+  id: '2fc208956b4be68429110b8352f9b93b',
+  type: 'pause',
+  href: 'home.href',
+  event: {
+    preventDefault: '[function] function preventDefault() { [native code] }',
+    sender: {
+      webContents: '[object]',
+      history: '[array]',
+      currentIndex: 0,
+      pendingIndex: -1,
+      inPageIndex: -1,
+      _events: '[object]',
+      _eventsCount: 14,
+      _maxListeners: 0
+    },
+    frameId: 4,
+    reply: '[function] (...args) => {\n' +
+      '    event.sender.sendToFrame(event.frameId, ...args);\n' +
+      '  }'
+  }
+} 通知bridge.event 切前台切后台事件
+16:42:12.553 › render.home.bridge.ui 切后台弹窗展示隐藏 {
+  id: '2fc208956b4be68429110b8352f9b93b',
+  page: 'bridgeMask',
+  text: '进入后台运行',
+  type: false,
+  href: 'home.href'
+}
+16:42:12.553 › {
+  id: '2fc208956b4be68429110b8352f9b93b',
+  page: 'bridgeMask',
+  text: '进入后台运行',
+  type: false,
+  href: 'home.href'
+} 切换后台弹窗展示
+16:42:14.634 › 写入完成
+16:42:14.687 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:42:15.952 › kuy8bffs8z400000 onTimeout says nothing
+16:42:17.702 › 写入完成
+16:42:20.672 › 写入完成
+16:42:21.102 › kuy8bffs8z400000 onTimeout says nothing
+16:42:23.642 › 写入完成
+16:42:26.188 › kuy8bffs8z400000 onTimeout says nothing
+16:42:26.611 › 写入完成
+16:42:29.374 › this.processStats { start: { status: true, cid: 5320 } }
+16:42:29.507 › child_process 5320 has been closed
+16:42:29.754 › 写入完成
+16:42:29.859 › 写入完成
+16:42:31.225 › kuy8bffs8z400000 onTimeout says nothing
+16:42:31.890 › HomeWin initEvents 2fc208956b4be68429110b8352f9b93b
+16:42:31.939 › this.processStats { start: { status: true, cid: 5592 } }
+16:42:31.949 › http://0.0.0.0:8080 is already in use. Trying another port.
+16:42:31.955 › Ready for changes
+16:42:32.054 › 写入完成
+16:42:32.650 › 写入完成
+16:42:32.951 › Serving "/Applications/fdt.app/Contents/Resources/app.asar.unpacked/devtools-frontend" at http://127.0.0.1:49493
+16:42:33.436 › 写入完成
+16:42:34.169 › 写入完成
+16:42:34.275 › 2fc208956b4be68429110b8352f9b93b-static {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360954272',
+  currentHref: 'http://127.0.0.1:9001//Users/momo/Desktop/im-sdk/.fdt/static/home.html?_bid=0',
+  href: '127.0.0.1:9001',
+  pathname: '//Users/momo/Desktop/im-sdk/.fdt/static/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:42:34.377 › 写入完成
+16:42:34.485 › did-finish-load
+16:42:34.782 › 写入完成
+16:42:35.123 › 写入完成
+16:42:35.591 › 写入完成
+16:42:35.946 › procressCallback plugin:ready
+16:42:36.046 › 写入完成
+16:42:36.320 › kuy8bffs8z400000 onTimeout says nothing
+16:42:37.017 › 写入完成
+16:42:37.195 › procressCallback server.start
+16:42:37.364 › 写入完成
+16:42:38.703 › 写入完成
+16:42:41.437 › kuy8bffs8z400000 onTimeout says nothing
+16:42:41.664 › 写入完成
+16:42:43.116 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:42:43.843 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:42:44.036 › 写入完成
+16:42:44.246 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360964230',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:42:44.253 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360964230',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:42:44.349 › 写入完成
+16:42:44.642 › 写入完成
+16:42:44.763 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360964230',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:42:45.316 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360965313',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:42:45.322 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360965313',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:42:45.418 › 写入完成
+16:42:45.749 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636360965313',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:42:46.564 › kuy8bffs8z400000 onTimeout says nothing
+16:42:47.595 › 写入完成
+16:42:50.676 › 写入完成
+16:42:51.678 › kuy8bffs8z400000 onTimeout says nothing
+16:42:53.643 › 写入完成
+16:42:56.612 › 写入完成
+16:42:56.718 › kuy8bffs8z400000 onTimeout says nothing
+16:42:59.687 › 写入完成
+16:43:01.820 › kuy8bffs8z400000 onTimeout says nothing
+16:43:02.660 › 写入完成
+16:43:05.632 › 写入完成
+16:43:06.860 › kuy8bffs8z400000 onTimeout says nothing
+16:43:08.726 › 写入完成
+16:43:11.670 › 写入完成
+16:43:11.892 › kuy8bffs8z400000 onTimeout says nothing
+16:43:14.633 › 写入完成
+16:43:16.964 › kuy8bffs8z400000 onTimeout says nothing
+16:43:17.601 › 写入完成
+16:43:20.680 › 写入完成
+16:43:22.091 › kuy8bffs8z400000 onTimeout says nothing
+16:43:23.650 › 写入完成
+16:43:26.619 › 写入完成
+16:43:27.213 › kuy8bffs8z400000 onTimeout says nothing
+16:43:29.588 › 写入完成
+16:43:32.342 › kuy8bffs8z400000 onTimeout says nothing
+16:43:32.581 › 写入完成
+16:43:35.642 › 写入完成
+16:43:37.453 › kuy8bffs8z400000 onTimeout says nothing
+16:43:38.609 › 写入完成
+16:43:41.665 › 写入完成
+16:43:42.586 › kuy8bffs8z400000 onTimeout says nothing
+16:43:44.641 › 写入完成
+16:43:47.593 › 写入完成
+16:43:47.692 › kuy8bffs8z400000 onTimeout says nothing
+16:43:50.685 › 写入完成
+16:43:52.925 › kuy8bffs8z400000 onTimeout says nothing
+16:43:53.652 › 写入完成
+16:43:56.599 › 写入完成
+16:43:58.107 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:43:58.140 › kuy8bffs8z400000 onTimeout says nothing
+16:43:58.533 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361038529',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:43:58.538 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361038529',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:43:58.636 › 写入完成
+16:43:58.928 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361038529',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:43:59.794 › 写入完成
+16:44:02.661 › 写入完成
+16:44:03.275 › kuy8bffs8z400000 onTimeout says nothing
+16:44:05.636 › 写入完成
+16:44:08.377 › kuy8bffs8z400000 onTimeout says nothing
+16:44:08.605 › 写入完成
+16:44:11.673 › 写入完成
+16:44:13.505 › kuy8bffs8z400000 onTimeout says nothing
+16:44:14.643 › 写入完成
+16:44:15.799 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:44:16.193 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361056191',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:44:16.197 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361056191',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:44:16.297 › 写入完成
+16:44:16.561 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361056191',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:44:17.621 › 写入完成
+16:44:18.619 › kuy8bffs8z400000 onTimeout says nothing
+16:44:18.907 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:44:19.200 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361059197',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:44:19.206 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361059197',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:44:19.212 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361059197',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:44:19.301 › 写入完成
+16:44:20.687 › 写入完成
+16:44:23.657 › 写入完成
+16:44:23.742 › kuy8bffs8z400000 onTimeout says nothing
+16:44:26.620 › 写入完成
+16:44:28.873 › kuy8bffs8z400000 onTimeout says nothing
+16:44:29.698 › 写入完成
+16:44:32.669 › 写入完成
+16:44:33.962 › kuy8bffs8z400000 onTimeout says nothing
+16:44:35.638 › 写入完成
+16:44:38.595 › 写入完成
+16:44:39.002 › kuy8bffs8z400000 onTimeout says nothing
+16:44:41.677 › 写入完成
+16:44:44.038 › kuy8bffs8z400000 onTimeout says nothing
+16:44:44.644 › 写入完成
+16:44:47.617 › 写入完成
+16:44:49.136 › kuy8bffs8z400000 onTimeout says nothing
+16:44:50.693 › 写入完成
+16:44:53.680 › 写入完成
+16:44:54.261 › kuy8bffs8z400000 onTimeout says nothing
+16:44:56.631 › 写入完成
+16:44:59.376 › kuy8bffs8z400000 onTimeout says nothing
+16:44:59.598 › 写入完成
+16:45:02.671 › 写入完成
+16:45:04.499 › kuy8bffs8z400000 onTimeout says nothing
+16:45:05.641 › 写入完成
+16:45:08.611 › 写入完成
+16:45:09.535 › kuy8bffs8z400000 onTimeout says nothing
+16:45:10.022 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:45:10.417 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361110414',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:45:10.421 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361110414',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:45:10.520 › 写入完成
+16:45:10.796 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361110414',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:45:11.682 › 写入完成
+16:45:14.638 › kuy8bffs8z400000 onTimeout says nothing
+16:45:14.646 › 写入完成
+16:45:17.623 › 写入完成
+16:45:19.652 › kuy8bffs8z400000 onTimeout says nothing
+16:45:20.690 › 写入完成
+16:45:23.576 › 写入完成
+16:45:24.775 › kuy8bffs8z400000 onTimeout says nothing
+16:45:26.635 › 写入完成
+16:45:29.708 › 写入完成
+16:45:29.893 › kuy8bffs8z400000 onTimeout says nothing
+16:45:32.674 › 写入完成
+16:45:35.013 › kuy8bffs8z400000 onTimeout says nothing
+16:45:35.639 › 写入完成
+16:45:38.601 › 写入完成
+16:45:40.236 › kuy8bffs8z400000 onTimeout says nothing
+16:45:41.682 › 写入完成
+16:45:44.656 › 写入完成
+16:45:45.352 › kuy8bffs8z400000 onTimeout says nothing
+16:45:47.639 › 写入完成
+16:45:50.472 › kuy8bffs8z400000 onTimeout says nothing
+16:45:50.691 › 写入完成
+16:45:53.665 › 写入完成
+16:45:55.597 › kuy8bffs8z400000 onTimeout says nothing
+16:45:56.635 › 写入完成
+16:45:59.608 › 写入完成
+16:46:00.727 › kuy8bffs8z400000 onTimeout says nothing
+16:46:02.602 › 写入完成
+16:46:05.646 › 写入完成
+16:46:05.769 › kuy8bffs8z400000 onTimeout says nothing
+16:46:08.618 › 写入完成
+16:46:10.805 › kuy8bffs8z400000 onTimeout says nothing
+16:46:11.688 › 写入完成
+16:46:14.654 › 写入完成
+16:46:15.868 › kuy8bffs8z400000 onTimeout says nothing
+16:46:17.623 › 写入完成
+16:46:20.697 › 写入完成
+16:46:20.966 › kuy8bffs8z400000 onTimeout says nothing
+16:46:23.667 › 写入完成
+16:46:26.005 › kuy8bffs8z400000 onTimeout says nothing
+16:46:26.657 › 写入完成
+16:46:29.611 › 写入完成
+16:46:31.032 › kuy8bffs8z400000 onTimeout says nothing
+16:46:32.685 › 写入完成
+16:46:35.768 › 写入完成
+16:46:36.146 › kuy8bffs8z400000 onTimeout says nothing
+16:46:38.607 › 写入完成
+16:46:41.264 › kuy8bffs8z400000 onTimeout says nothing
+16:46:41.597 › 写入完成
+16:46:44.683 › 写入完成
+16:46:46.307 › kuy8bffs8z400000 onTimeout says nothing
+16:46:47.632 › 写入完成
+16:46:50.698 › 写入完成
+16:46:51.412 › kuy8bffs8z400000 onTimeout says nothing
+16:46:53.678 › 写入完成
+16:46:56.519 › kuy8bffs8z400000 onTimeout says nothing
+16:46:56.650 › 写入完成
+16:46:59.612 › 写入完成
+16:47:01.548 › kuy8bffs8z400000 onTimeout says nothing
+16:47:02.682 › 写入完成
+16:47:05.648 › 写入完成
+16:47:06.660 › kuy8bffs8z400000 onTimeout says nothing
+16:47:08.633 › 写入完成
+16:47:11.695 › 写入完成
+16:47:11.781 › kuy8bffs8z400000 onTimeout says nothing
+16:47:14.665 › 写入完成
+16:47:16.898 › kuy8bffs8z400000 onTimeout says nothing
+16:47:17.634 › 写入完成
+16:47:20.905 › 写入完成
+16:47:22.122 › kuy8bffs8z400000 onTimeout says nothing
+16:47:23.587 › 写入完成
+16:47:26.647 › 写入完成
+16:47:27.342 › kuy8bffs8z400000 onTimeout says nothing
+16:47:29.612 › 写入完成
+16:47:32.465 › kuy8bffs8z400000 onTimeout says nothing
+16:47:32.687 › 写入完成
+16:47:35.672 › 写入完成
+16:47:37.585 › kuy8bffs8z400000 onTimeout says nothing
+16:47:38.620 › 写入完成
+16:47:41.695 › 写入完成
+16:47:42.710 › kuy8bffs8z400000 onTimeout says nothing
+16:47:44.599 › 写入完成
+16:47:47.600 › 写入完成
+16:47:47.824 › kuy8bffs8z400000 onTimeout says nothing
+16:47:50.610 › 写入完成
+16:47:52.923 › kuy8bffs8z400000 onTimeout says nothing
+16:47:53.682 › 写入完成
+16:47:56.651 › 写入完成
+16:47:57.965 › kuy8bffs8z400000 onTimeout says nothing
+16:47:59.621 › 写入完成
+16:48:02.692 › 写入完成
+16:48:03.083 › kuy8bffs8z400000 onTimeout says nothing
+16:48:05.669 › 写入完成
+16:48:08.205 › kuy8bffs8z400000 onTimeout says nothing
+16:48:08.628 › 写入完成
+16:48:11.703 › 写入完成
+16:48:13.328 › kuy8bffs8z400000 onTimeout says nothing
+16:48:14.436 › 写入完成
+16:48:14.667 › 写入完成
+16:48:17.639 › 写入完成
+16:48:18.444 › kuy8bffs8z400000 onTimeout says nothing
+16:48:20.598 › 写入完成
+16:48:23.573 › kuy8bffs8z400000 onTimeout says nothing
+16:48:23.587 › 写入完成
+16:48:26.657 › 写入完成
+16:48:28.612 › kuy8bffs8z400000 onTimeout says nothing
+16:48:29.625 › 写入完成
+16:48:32.696 › 写入完成
+16:48:33.692 › kuy8bffs8z400000 onTimeout says nothing
+16:48:35.667 › 写入完成
+16:48:38.636 › 写入完成
+16:48:38.730 › kuy8bffs8z400000 onTimeout says nothing
+16:48:41.606 › 写入完成
+16:48:43.838 › kuy8bffs8z400000 onTimeout says nothing
+16:48:44.623 › 写入完成
+16:48:47.648 › 写入完成
+16:48:48.960 › kuy8bffs8z400000 onTimeout says nothing
+16:48:50.623 › 写入完成
+16:48:53.599 › 写入完成
+16:48:54.080 › kuy8bffs8z400000 onTimeout says nothing
+16:48:56.657 › 写入完成
+16:48:59.207 › kuy8bffs8z400000 onTimeout says nothing
+16:48:59.623 › 写入完成
+16:49:02.697 › 写入完成
+16:49:04.329 › kuy8bffs8z400000 onTimeout says nothing
+16:49:05.670 › 写入完成
+16:49:08.634 › 写入完成
+16:49:09.367 › kuy8bffs8z400000 onTimeout says nothing
+16:49:11.611 › 写入完成
+16:49:14.462 › kuy8bffs8z400000 onTimeout says nothing
+16:49:14.676 › 写入完成
+16:49:17.649 › 写入完成
+16:49:19.579 › kuy8bffs8z400000 onTimeout says nothing
+16:49:20.626 › 写入完成
+16:49:23.597 › 写入完成
+16:49:24.697 › kuy8bffs8z400000 onTimeout says nothing
+16:49:26.663 › 写入完成
+16:49:29.639 › 写入完成
+16:49:29.822 › kuy8bffs8z400000 onTimeout says nothing
+16:49:32.704 › 写入完成
+16:49:34.902 › kuy8bffs8z400000 onTimeout says nothing
+16:49:35.674 › 写入完成
+16:49:38.643 › 写入完成
+16:49:39.955 › kuy8bffs8z400000 onTimeout says nothing
+16:49:41.615 › 写入完成
+16:49:44.683 › 写入完成
+16:49:45.078 › kuy8bffs8z400000 onTimeout says nothing
+16:49:47.655 › 写入完成
+16:49:50.195 › kuy8bffs8z400000 onTimeout says nothing
+16:49:50.628 › 写入完成
+16:49:53.697 › 写入完成
+16:49:55.312 › kuy8bffs8z400000 onTimeout says nothing
+16:49:56.661 › 写入完成
+16:49:59.744 › 写入完成
+16:50:00.432 › kuy8bffs8z400000 onTimeout says nothing
+16:50:02.615 › 写入完成
+16:50:05.589 › kuy8bffs8z400000 onTimeout says nothing
+16:50:05.684 › 写入完成
+16:50:08.615 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:50:08.652 › 写入完成
+16:50:09.050 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361409047',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:50:09.065 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361409047',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:50:09.153 › 写入完成
+16:50:09.467 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361409047',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:50:10.618 › kuy8bffs8z400000 onTimeout says nothing
+16:50:11.615 › 写入完成
+16:50:14.690 › 写入完成
+16:50:15.667 › kuy8bffs8z400000 onTimeout says nothing
+16:50:17.658 › 写入完成
+16:50:18.532 › 主进程接收到来自webview的devtool消息 { msg: 'mk页面刷新' }
+16:50:18.837 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361418834',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+16:50:18.841 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361418834',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+16:50:18.848 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636361418834',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+16:50:18.941 › 写入完成
+16:50:20.596 › 写入完成
+16:50:20.813 › kuy8bffs8z400000 onTimeout says nothing
+16:50:23.606 › 写入完成
+16:50:25.895 › kuy8bffs8z400000 onTimeout says nothing
+16:50:26.673 › 写入完成
+16:50:29.639 › 写入完成
+16:50:30.951 › kuy8bffs8z400000 onTimeout says nothing
+16:50:32.609 › 写入完成
+16:50:35.680 › 写入完成
+16:50:36.068 › kuy8bffs8z400000 onTimeout says nothing
+16:50:38.651 › 写入完成
+16:50:41.188 › kuy8bffs8z400000 onTimeout says nothing
+16:50:41.615 › 写入完成
+16:50:44.690 › 写入完成
+16:50:46.314 › kuy8bffs8z400000 onTimeout says nothing
+16:50:47.662 › 写入完成
+16:50:50.597 › 写入完成
+16:50:51.435 › kuy8bffs8z400000 onTimeout says nothing
+16:50:53.699 › 写入完成
+16:50:56.552 › kuy8bffs8z400000 onTimeout says nothing
+16:50:56.672 › 写入完成
+16:50:59.639 › 写入完成
+16:51:01.576 › kuy8bffs8z400000 onTimeout says nothing
+16:51:02.613 › 写入完成
+16:51:05.684 › 写入完成
+16:51:06.689 › kuy8bffs8z400000 onTimeout says nothing
+16:51:08.652 › 写入完成
+16:51:11.621 › 写入完成
+16:51:11.806 › kuy8bffs8z400000 onTimeout says nothing
+16:51:14.690 › 写入完成
+16:51:16.844 › kuy8bffs8z400000 onTimeout says nothing
+16:51:17.661 › 写入完成
+16:51:20.635 › 写入完成
+16:51:21.988 › kuy8bffs8z400000 onTimeout says nothing
+16:51:23.605 › 写入完成
+16:51:26.671 › 写入完成
+16:51:27.074 › kuy8bffs8z400000 onTimeout says nothing
+16:51:29.645 › 写入完成
+16:51:32.186 › kuy8bffs8z400000 onTimeout says nothing
+16:51:32.616 › 写入完成
+16:51:35.685 › 写入完成
+16:51:37.306 › kuy8bffs8z400000 onTimeout says nothing
+16:51:38.657 › 写入完成
+16:51:41.623 › 写入完成
+16:51:42.431 › kuy8bffs8z400000 onTimeout says nothing
+16:51:44.592 › 写入完成
+16:51:47.552 › kuy8bffs8z400000 onTimeout says nothing
+16:51:47.663 › 写入完成
+16:51:50.633 › 写入完成
+16:51:52.575 › kuy8bffs8z400000 onTimeout says nothing
+16:51:53.612 › 写入完成
+16:51:56.690 › 写入完成
+16:51:57.683 › kuy8bffs8z400000 onTimeout says nothing
+16:51:59.650 › 写入完成
+16:52:02.618 › 写入完成
+16:52:02.803 › kuy8bffs8z400000 onTimeout says nothing
+16:52:05.690 › 写入完成
+16:52:07.922 › kuy8bffs8z400000 onTimeout says nothing
+16:52:08.652 › 写入完成
+16:52:11.630 › 写入完成
+16:52:13.067 › kuy8bffs8z400000 onTimeout says nothing
+16:52:14.698 › 写入完成
+16:52:17.667 › 写入完成
+16:52:18.162 › kuy8bffs8z400000 onTimeout says nothing
+16:52:20.643 › 写入完成
+16:52:23.287 › kuy8bffs8z400000 onTimeout says nothing
+16:52:23.600 › 写入完成
+16:52:26.678 › 写入完成
+16:52:28.406 › kuy8bffs8z400000 onTimeout says nothing
+16:52:29.602 › 写入完成
+16:52:32.624 › 写入完成
+16:52:33.606 › kuy8bffs8z400000 onTimeout says nothing
+16:52:35.690 › 写入完成
+16:52:38.660 › 写入完成
+16:52:38.745 › kuy8bffs8z400000 onTimeout says nothing
+16:52:41.634 › 写入完成
+16:52:43.862 › kuy8bffs8z400000 onTimeout says nothing
+16:52:44.680 › 写入完成
+16:52:47.677 › 写入完成
+16:52:48.985 › kuy8bffs8z400000 onTimeout says nothing
+16:52:50.614 › 写入完成
+16:52:53.965 › 写入完成
+16:52:54.137 › kuy8bffs8z400000 onTimeout says nothing
+16:52:56.685 › 写入完成
+16:52:59.228 › kuy8bffs8z400000 onTimeout says nothing
+16:52:59.649 › 写入完成
+16:53:02.621 › 写入完成
+16:53:04.344 › kuy8bffs8z400000 onTimeout says nothing
+16:53:05.694 › 写入完成
+16:53:08.671 › 写入完成
+16:53:09.613 › kuy8bffs8z400000 onTimeout says nothing
+16:53:11.640 › 写入完成
+16:53:14.675 › kuy8bffs8z400000 onTimeout says nothing
+16:53:14.709 › 写入完成
+16:53:17.675 › 写入完成
+16:53:19.696 › kuy8bffs8z400000 onTimeout says nothing
+16:53:20.643 › 写入完成
+16:53:23.617 › 写入完成
+16:53:24.730 › kuy8bffs8z400000 onTimeout says nothing
+16:53:26.606 › 写入完成
+16:53:29.676 › 写入完成
+16:53:29.765 › kuy8bffs8z400000 onTimeout says nothing
+16:53:32.629 › 写入完成
+16:53:34.785 › kuy8bffs8z400000 onTimeout says nothing
+16:53:35.604 › 写入完成
+16:53:38.677 › 写入完成
+16:53:39.834 › kuy8bffs8z400000 onTimeout says nothing
+16:53:41.636 › 写入完成
+16:53:44.624 › 写入完成
+16:53:44.860 › kuy8bffs8z400000 onTimeout says nothing
+16:53:47.694 › 写入完成
+16:53:49.903 › kuy8bffs8z400000 onTimeout says nothing
+16:53:50.647 › 写入完成
+16:53:53.619 › 写入完成
+16:53:54.939 › kuy8bffs8z400000 onTimeout says nothing
+16:53:56.586 › 写入完成
+16:53:59.602 › 写入完成
+16:53:59.974 › kuy8bffs8z400000 onTimeout says nothing
+16:54:02.609 › 写入完成
+16:54:05.023 › kuy8bffs8z400000 onTimeout says nothing
+16:54:05.596 › 写入完成
+16:54:08.602 › 写入完成
+16:54:10.084 › kuy8bffs8z400000 onTimeout says nothing
+16:54:11.608 › 写入完成
+16:54:14.617 › 写入完成
+16:54:15.205 › kuy8bffs8z400000 onTimeout says nothing
+16:54:17.597 › 写入完成
+16:54:20.329 › kuy8bffs8z400000 onTimeout says nothing
+16:54:20.592 › 写入完成
+16:54:23.632 › 写入完成
+16:54:25.450 › kuy8bffs8z400000 onTimeout says nothing
+16:54:26.710 › 写入完成
+16:54:29.658 › 写入完成
+16:54:30.566 › kuy8bffs8z400000 onTimeout says nothing
+16:54:32.632 › 写入完成
+16:54:35.690 › kuy8bffs8z400000 onTimeout says nothing
+16:54:35.700 › 写入完成
+16:54:38.687 › 写入完成
+16:54:40.707 › kuy8bffs8z400000 onTimeout says nothing
+16:54:41.641 › 写入完成
+16:54:44.599 › 写入完成
+16:54:45.746 › kuy8bffs8z400000 onTimeout says nothing
+16:54:47.685 › 写入完成
+16:54:50.655 › 写入完成
+16:54:50.846 › kuy8bffs8z400000 onTimeout says nothing
+16:54:53.631 › 写入完成
+16:54:55.881 › kuy8bffs8z400000 onTimeout says nothing
+16:54:56.705 › 写入完成
+16:54:59.670 › 写入完成
+16:55:00.980 › kuy8bffs8z400000 onTimeout says nothing
+16:55:02.635 › 写入完成
+16:55:05.606 › 写入完成
+16:55:06.100 › kuy8bffs8z400000 onTimeout says nothing
+16:55:08.676 › 写入完成
+16:55:11.217 › kuy8bffs8z400000 onTimeout says nothing
+16:55:11.643 › 写入完成
+16:55:14.617 › 写入完成
+16:55:16.342 › kuy8bffs8z400000 onTimeout says nothing
+16:55:17.690 › 写入完成
+16:55:20.657 › 写入完成
+16:55:21.462 › kuy8bffs8z400000 onTimeout says nothing
+16:55:23.637 › 写入完成
+16:55:26.583 › kuy8bffs8z400000 onTimeout says nothing
+16:55:26.599 › 写入完成
+16:55:29.670 › 写入完成
+16:55:31.605 › kuy8bffs8z400000 onTimeout says nothing
+16:55:32.643 › 写入完成
+16:55:35.613 › 写入完成
+16:55:36.723 › kuy8bffs8z400000 onTimeout says nothing
+16:55:38.681 › 写入完成
+16:55:41.650 › 写入完成
+16:55:41.842 › kuy8bffs8z400000 onTimeout says nothing
+16:55:44.624 › 写入完成
+16:55:46.957 › kuy8bffs8z400000 onTimeout says nothing
+16:55:47.701 › 写入完成
+16:55:50.601 › 写入完成
+16:55:52.079 › kuy8bffs8z400000 onTimeout says nothing
+16:55:53.640 › 写入完成
+16:55:56.704 › 写入完成
+16:55:57.201 › kuy8bffs8z400000 onTimeout says nothing
+16:55:59.673 › 写入完成
+16:56:02.322 › kuy8bffs8z400000 onTimeout says nothing
+16:56:02.582 › 写入完成
+16:56:05.595 › 写入完成
+16:56:07.438 › kuy8bffs8z400000 onTimeout says nothing
+16:56:08.686 › 写入完成
+16:56:11.654 › 写入完成
+16:56:12.490 › kuy8bffs8z400000 onTimeout says nothing
+16:56:14.624 › 写入完成
+16:56:17.581 › kuy8bffs8z400000 onTimeout says nothing
+16:56:17.693 › 写入完成
+16:56:20.666 › 写入完成
+16:56:22.604 › kuy8bffs8z400000 onTimeout says nothing
+16:56:23.632 › 写入完成
+16:56:26.606 › 写入完成
+16:56:27.713 › kuy8bffs8z400000 onTimeout says nothing
+16:56:29.677 › 写入完成
+16:56:32.648 › 写入完成
+16:56:32.746 › kuy8bffs8z400000 onTimeout says nothing
+16:56:35.619 › 写入完成
+16:56:37.855 › kuy8bffs8z400000 onTimeout says nothing
+16:56:38.596 › 写入完成
+16:56:41.658 › 写入完成
+16:56:42.972 › kuy8bffs8z400000 onTimeout says nothing
+16:56:44.652 › 写入完成
+16:56:47.698 › 写入完成
+16:56:48.007 › kuy8bffs8z400000 onTimeout says nothing
+16:56:50.666 › 写入完成
+16:56:53.110 › kuy8bffs8z400000 onTimeout says nothing
+16:56:53.599 › 写入完成
+16:56:56.601 › 写入完成
+16:56:58.225 › kuy8bffs8z400000 onTimeout says nothing
+16:56:59.679 › 写入完成
+16:57:02.649 › 写入完成
+16:57:03.359 › kuy8bffs8z400000 onTimeout says nothing
+16:57:05.625 › 写入完成
+16:57:08.622 › 写入完成
+16:57:08.877 › kuy8bffs8z400000 onTimeout says nothing
+16:57:11.655 › 写入完成
+16:57:13.997 › kuy8bffs8z400000 onTimeout says nothing
+16:57:14.627 › 写入完成
+16:57:17.706 › 写入完成
+16:57:19.033 › kuy8bffs8z400000 onTimeout says nothing
+16:57:20.670 › 写入完成
+16:57:23.642 › 写入完成
+16:57:24.136 › kuy8bffs8z400000 onTimeout says nothing
+16:57:26.608 › 写入完成
+16:57:29.256 › kuy8bffs8z400000 onTimeout says nothing
+16:57:29.585 › 写入完成
+16:57:32.657 › 写入完成
+16:57:34.379 › kuy8bffs8z400000 onTimeout says nothing
+16:57:35.619 › 写入完成
+16:57:38.693 › 写入完成
+16:57:39.410 › kuy8bffs8z400000 onTimeout says nothing
+16:57:41.663 › 写入完成
+16:57:44.511 › kuy8bffs8z400000 onTimeout says nothing
+16:57:44.641 › 写入完成
+16:57:47.712 › 写入完成
+16:57:49.535 › kuy8bffs8z400000 onTimeout says nothing
+16:57:50.675 › 写入完成
+16:57:53.648 › 写入完成
+16:57:54.570 › kuy8bffs8z400000 onTimeout says nothing
+16:57:56.612 › 写入完成
+16:57:59.671 › kuy8bffs8z400000 onTimeout says nothing
+16:57:59.682 › 写入完成
+16:58:02.658 › 写入完成
+16:58:04.689 › kuy8bffs8z400000 onTimeout says nothing
+16:58:05.631 › 写入完成
+16:58:08.699 › 写入完成
+16:58:09.723 › kuy8bffs8z400000 onTimeout says nothing
+16:58:11.666 › 写入完成
+16:58:14.636 › 写入完成
+16:58:14.826 › kuy8bffs8z400000 onTimeout says nothing
+16:58:17.708 › 写入完成
+16:58:19.946 › kuy8bffs8z400000 onTimeout says nothing
+16:58:20.680 › 写入完成
+16:58:23.648 › 写入完成
+16:58:24.977 › kuy8bffs8z400000 onTimeout says nothing
+16:58:26.590 › 写入完成
+16:58:29.604 › 写入完成
+16:58:30.086 › kuy8bffs8z400000 onTimeout says nothing
+16:58:32.662 › 写入完成
+16:58:35.307 › kuy8bffs8z400000 onTimeout says nothing
+16:58:35.582 › 写入完成
+16:58:38.697 › 写入完成
+16:58:40.426 › kuy8bffs8z400000 onTimeout says nothing
+16:58:41.591 › 写入完成
+16:58:44.641 › 写入完成
+16:58:45.547 › kuy8bffs8z400000 onTimeout says nothing
+16:58:47.600 › 写入完成
+16:58:50.664 › kuy8bffs8z400000 onTimeout says nothing
+16:58:50.678 › 写入完成
+16:58:53.650 › 写入完成
+16:58:55.678 › kuy8bffs8z400000 onTimeout says nothing
+16:58:56.602 › 写入完成
+16:58:59.697 › 写入完成
+16:59:00.715 › kuy8bffs8z400000 onTimeout says nothing
+16:59:02.659 › 写入完成
+16:59:05.640 › 写入完成
+16:59:05.830 › kuy8bffs8z400000 onTimeout says nothing
+16:59:08.706 › 写入完成
+16:59:10.949 › kuy8bffs8z400000 onTimeout says nothing
+16:59:11.595 › 写入完成
+16:59:14.611 › 写入完成
+16:59:16.063 › kuy8bffs8z400000 onTimeout says nothing
+16:59:17.594 › 写入完成
+16:59:20.607 › 写入完成
+16:59:21.095 › kuy8bffs8z400000 onTimeout says nothing
+16:59:23.649 › 写入完成
+16:59:26.117 › kuy8bffs8z400000 onTimeout says nothing
+16:59:26.624 › 写入完成
+16:59:29.695 › 写入完成
+16:59:31.219 › kuy8bffs8z400000 onTimeout says nothing
+16:59:32.665 › 写入完成
+16:59:35.634 › 写入完成
+16:59:36.232 › kuy8bffs8z400000 onTimeout says nothing
+16:59:38.607 › 写入完成
+16:59:41.267 › kuy8bffs8z400000 onTimeout says nothing
+16:59:41.590 › 写入完成
+16:59:44.642 › 写入完成
+16:59:46.370 › kuy8bffs8z400000 onTimeout says nothing
+16:59:47.615 › 写入完成
+16:59:50.617 › 写入完成
+16:59:51.490 › kuy8bffs8z400000 onTimeout says nothing
+16:59:53.758 › 写入完成
+16:59:56.603 › 写入完成
+16:59:56.608 › kuy8bffs8z400000 onTimeout says nothing
+16:59:59.601 › 写入完成
+17:00:01.729 › kuy8bffs8z400000 onTimeout says nothing
+17:00:02.669 › 写入完成
+17:00:05.636 › 写入完成
+17:00:06.823 › kuy8bffs8z400000 onTimeout says nothing
+17:00:08.602 › 写入完成
+17:00:11.591 › 写入完成
+17:00:11.850 › kuy8bffs8z400000 onTimeout says nothing
+17:00:14.646 › 写入完成
+17:00:16.879 › kuy8bffs8z400000 onTimeout says nothing
+17:00:17.596 › 写入完成
+17:00:20.692 › 写入完成
+17:00:21.911 › kuy8bffs8z400000 onTimeout says nothing
+17:00:23.665 › 写入完成
+17:00:26.632 › 写入完成
+17:00:26.940 › kuy8bffs8z400000 onTimeout says nothing
+17:00:29.605 › 写入完成
+17:00:32.013 › kuy8bffs8z400000 onTimeout says nothing
+17:00:32.677 › 写入完成
+17:00:35.655 › 写入完成
+17:00:37.173 › kuy8bffs8z400000 onTimeout says nothing
+17:00:38.611 › 写入完成
+17:00:41.679 › 写入完成
+17:00:42.240 › kuy8bffs8z400000 onTimeout says nothing
+17:00:44.605 › 写入完成
+17:00:47.299 › kuy8bffs8z400000 onTimeout says nothing
+17:00:47.591 › 写入完成
+17:00:50.695 › 写入完成
+17:00:52.420 › kuy8bffs8z400000 onTimeout says nothing
+17:00:53.668 › 写入完成
+17:00:56.637 › 写入完成
+17:00:57.499 › kuy8bffs8z400000 onTimeout says nothing
+17:00:59.704 › 写入完成
+17:01:02.533 › kuy8bffs8z400000 onTimeout says nothing
+17:01:02.633 › 写入完成
+17:01:05.648 › 写入完成
+17:01:07.552 › kuy8bffs8z400000 onTimeout says nothing
+17:01:08.621 › 写入完成
+17:01:11.689 › 写入完成
+17:01:12.583 › kuy8bffs8z400000 onTimeout says nothing
+17:01:14.658 › 写入完成
+17:01:17.616 › kuy8bffs8z400000 onTimeout says nothing
+17:01:17.626 › 写入完成
+17:01:20.699 › 写入完成
+17:01:22.641 › kuy8bffs8z400000 onTimeout says nothing
+17:01:23.670 › 写入完成
+17:01:26.606 › 写入完成
+17:01:27.683 › kuy8bffs8z400000 onTimeout says nothing
+17:01:29.611 › 写入完成
+17:01:32.683 › 写入完成
+17:01:32.712 › kuy8bffs8z400000 onTimeout says nothing
+17:01:35.651 › 写入完成
+17:01:37.724 › kuy8bffs8z400000 onTimeout says nothing
+17:01:38.620 › 写入完成
+17:01:41.691 › 写入完成
+17:01:42.754 › kuy8bffs8z400000 onTimeout says nothing
+17:01:44.660 › 写入完成
+17:01:47.630 › 写入完成
+17:01:47.787 › kuy8bffs8z400000 onTimeout says nothing
+17:01:50.603 › 写入完成
+17:01:52.822 › kuy8bffs8z400000 onTimeout says nothing
+17:01:53.671 › 写入完成
+17:01:56.600 › 写入完成
+17:01:57.957 › kuy8bffs8z400000 onTimeout says nothing
+17:01:59.618 › 写入完成
+17:02:02.747 › 写入完成
+17:02:03.077 › kuy8bffs8z400000 onTimeout says nothing
+17:02:05.660 › 写入完成
+17:02:08.200 › kuy8bffs8z400000 onTimeout says nothing
+17:02:08.624 › 写入完成
+17:02:11.705 › 写入完成
+17:02:13.265 › kuy8bffs8z400000 onTimeout says nothing
+17:02:14.593 › 写入完成
+17:02:17.638 › 写入完成
+17:02:18.349 › kuy8bffs8z400000 onTimeout says nothing
+17:02:20.706 › 写入完成
+17:02:23.452 › kuy8bffs8z400000 onTimeout says nothing
+17:02:23.609 › 写入完成
+17:02:26.647 › 写入完成
+17:02:28.490 › kuy8bffs8z400000 onTimeout says nothing
+17:02:29.609 › 写入完成
+17:02:32.686 › 写入完成
+17:02:33.592 › kuy8bffs8z400000 onTimeout says nothing
+17:02:35.698 › 写入完成
+17:02:38.628 › 写入完成
+17:02:38.712 › kuy8bffs8z400000 onTimeout says nothing
+17:02:41.706 › 写入完成
+17:02:43.833 › kuy8bffs8z400000 onTimeout says nothing
+17:02:44.691 › 写入完成
+17:02:47.636 › 写入完成
+17:02:49.057 › kuy8bffs8z400000 onTimeout says nothing
+17:02:50.617 › 写入完成
+17:02:53.698 › 写入完成
+17:02:54.179 › kuy8bffs8z400000 onTimeout says nothing
+17:02:56.677 › 写入完成
+17:02:59.349 › kuy8bffs8z400000 onTimeout says nothing
+17:02:59.618 › 写入完成
+17:03:02.701 › 写入完成
+17:03:04.526 › kuy8bffs8z400000 onTimeout says nothing
+17:03:05.665 › 写入完成
+17:03:08.634 › 写入完成
+17:03:09.644 › kuy8bffs8z400000 onTimeout says nothing
+17:03:11.709 › 写入完成
+17:03:14.674 › 写入完成
+17:03:14.763 › kuy8bffs8z400000 onTimeout says nothing
+17:03:17.647 › 写入完成
+17:03:19.880 › kuy8bffs8z400000 onTimeout says nothing
+17:03:20.626 › 写入完成
+17:03:23.593 › 写入完成
+17:03:24.997 › kuy8bffs8z400000 onTimeout says nothing
+17:03:26.657 › 写入完成
+17:03:29.626 › 写入完成
+17:03:30.119 › kuy8bffs8z400000 onTimeout says nothing
+17:03:32.697 › 写入完成
+17:03:35.245 › kuy8bffs8z400000 onTimeout says nothing
+17:03:35.662 › 写入完成
+17:03:38.606 › 写入完成
+17:03:40.283 › kuy8bffs8z400000 onTimeout says nothing
+17:03:41.705 › 写入完成
+17:03:44.659 › 写入完成
+17:03:45.389 › kuy8bffs8z400000 onTimeout says nothing
+17:03:47.650 › 写入完成
+17:03:50.499 › kuy8bffs8z400000 onTimeout says nothing
+17:03:50.613 › 写入完成
+17:03:53.694 › 写入完成
+17:03:55.523 › kuy8bffs8z400000 onTimeout says nothing
+17:03:56.600 › 写入完成
+17:03:59.630 › 写入完成
+17:04:00.642 › kuy8bffs8z400000 onTimeout says nothing
+17:04:02.702 › 写入完成
+17:04:05.600 › 写入完成
+17:04:05.754 › kuy8bffs8z400000 onTimeout says nothing
+17:04:08.634 › 写入完成
+17:04:10.872 › kuy8bffs8z400000 onTimeout says nothing
+17:04:11.616 › 写入完成
+17:04:14.683 › 写入完成
+17:04:15.913 › kuy8bffs8z400000 onTimeout says nothing
+17:04:17.649 › 写入完成
+17:04:20.632 › 写入完成
+17:04:21.013 › kuy8bffs8z400000 onTimeout says nothing
+17:04:23.593 › 写入完成
+17:04:26.131 › kuy8bffs8z400000 onTimeout says nothing
+17:04:26.615 › 写入完成
+17:04:29.628 › 写入完成
+17:04:31.146 › kuy8bffs8z400000 onTimeout says nothing
+17:04:32.604 › 写入完成
+17:04:35.675 › 写入完成
+17:04:36.181 › kuy8bffs8z400000 onTimeout says nothing
+17:04:38.644 › 写入完成
+17:04:41.226 › kuy8bffs8z400000 onTimeout says nothing
+17:04:41.611 › 写入完成
+17:04:44.685 › 写入完成
+17:04:46.309 › kuy8bffs8z400000 onTimeout says nothing
+17:04:47.660 › 写入完成
+17:04:50.633 › 写入完成
+17:04:51.426 › kuy8bffs8z400000 onTimeout says nothing
+17:04:53.702 › 写入完成
+17:04:56.575 › kuy8bffs8z400000 onTimeout says nothing
+17:04:56.601 › 写入完成
+17:04:59.644 › 写入完成
+17:05:01.626 › kuy8bffs8z400000 onTimeout says nothing
+17:05:02.811 › 写入完成
+17:05:05.676 › 写入完成
+17:05:06.684 › kuy8bffs8z400000 onTimeout says nothing
+17:05:08.644 › 写入完成
+17:05:11.617 › 写入完成
+17:05:11.807 › kuy8bffs8z400000 onTimeout says nothing
+17:05:14.689 › 写入完成
+17:05:16.918 › kuy8bffs8z400000 onTimeout says nothing
+17:05:17.659 › 写入完成
+17:05:20.626 › 写入完成
+17:05:21.959 › kuy8bffs8z400000 onTimeout says nothing
+17:05:23.603 › 写入完成
+17:05:26.607 › 写入完成
+17:05:26.981 › kuy8bffs8z400000 onTimeout says nothing
+17:05:29.637 › 写入完成
+17:05:32.014 › kuy8bffs8z400000 onTimeout says nothing
+17:05:32.708 › 写入完成
+17:05:35.682 › 写入完成
+17:05:37.055 › kuy8bffs8z400000 onTimeout says nothing
+17:05:38.649 › 写入完成
+17:05:41.723 › 写入完成
+17:05:42.092 › kuy8bffs8z400000 onTimeout says nothing
+17:05:44.688 › 写入完成
+17:05:47.132 › kuy8bffs8z400000 onTimeout says nothing
+17:05:47.659 › 写入完成
+17:05:50.630 › 写入完成
+17:05:52.252 › kuy8bffs8z400000 onTimeout says nothing
+17:05:53.704 › 写入完成
+17:05:56.593 › 写入完成
+17:05:57.373 › kuy8bffs8z400000 onTimeout says nothing
+17:05:59.639 › 写入完成
+17:06:02.491 › kuy8bffs8z400000 onTimeout says nothing
+17:06:02.629 › 写入完成
+17:06:05.683 › 写入完成
+17:06:07.521 › kuy8bffs8z400000 onTimeout says nothing
+17:06:08.654 › 写入完成
+17:06:11.611 › 写入完成
+17:06:12.631 › kuy8bffs8z400000 onTimeout says nothing
+17:06:14.693 › 写入完成
+17:06:17.660 › 写入完成
+17:06:17.661 › kuy8bffs8z400000 onTimeout says nothing
+17:06:20.629 › 写入完成
+17:06:22.765 › kuy8bffs8z400000 onTimeout says nothing
+17:06:23.602 › 写入完成
+17:06:26.612 › 写入完成
+17:06:27.843 › kuy8bffs8z400000 onTimeout says nothing
+17:06:29.643 › 写入完成
+17:06:32.615 › 写入完成
+17:06:32.905 › kuy8bffs8z400000 onTimeout says nothing
+17:06:35.683 › 写入完成
+17:06:38.024 › kuy8bffs8z400000 onTimeout says nothing
+17:06:38.653 › 写入完成
+17:06:41.627 › 写入完成
+17:06:43.054 › kuy8bffs8z400000 onTimeout says nothing
+17:06:44.697 › 写入完成
+17:06:47.665 › 写入完成
+17:06:48.159 › kuy8bffs8z400000 onTimeout says nothing
+17:06:50.635 › 写入完成
+17:06:53.284 › kuy8bffs8z400000 onTimeout says nothing
+17:06:53.582 › 写入完成
+17:06:56.606 › 写入完成
+17:06:58.403 › kuy8bffs8z400000 onTimeout says nothing
+17:06:59.650 › 写入完成
+17:07:02.619 › 写入完成
+17:07:03.523 › kuy8bffs8z400000 onTimeout says nothing
+17:07:05.688 › 写入完成
+17:07:08.547 › kuy8bffs8z400000 onTimeout says nothing
+17:07:08.660 › 写入完成
+17:07:11.627 › 写入完成
+17:07:13.574 › kuy8bffs8z400000 onTimeout says nothing
+17:07:14.701 › 写入完成
+17:07:17.666 › 写入完成
+17:07:18.678 › kuy8bffs8z400000 onTimeout says nothing
+17:07:20.636 › 写入完成
+17:07:23.610 › 写入完成
+17:07:23.794 › kuy8bffs8z400000 onTimeout says nothing
+17:07:26.610 › 写入完成
+17:07:28.914 › kuy8bffs8z400000 onTimeout says nothing
+17:07:29.652 › 写入完成
+17:07:32.622 › 写入完成
+17:07:33.934 › kuy8bffs8z400000 onTimeout says nothing
+17:07:35.692 › 写入完成
+17:07:38.660 › 写入完成
+17:07:39.056 › kuy8bffs8z400000 onTimeout says nothing
+17:07:41.630 › 写入完成
+17:07:44.159 › kuy8bffs8z400000 onTimeout says nothing
+17:07:44.602 › 写入完成
+17:07:47.676 › 写入完成
+17:07:49.297 › kuy8bffs8z400000 onTimeout says nothing
+17:07:50.948 › 写入完成
+17:07:53.621 › 写入完成
+17:07:54.315 › kuy8bffs8z400000 onTimeout says nothing
+17:07:56.690 › 写入完成
+17:07:59.430 › kuy8bffs8z400000 onTimeout says nothing
+17:07:59.652 › 写入完成
+17:08:02.621 › 写入完成
+17:08:04.555 › kuy8bffs8z400000 onTimeout says nothing
+17:08:05.705 › 写入完成
+17:08:08.601 › 写入完成
+17:08:09.688 › kuy8bffs8z400000 onTimeout says nothing
+17:08:11.596 › 写入完成
+17:08:14.608 › 写入完成
+17:08:14.793 › kuy8bffs8z400000 onTimeout says nothing
+17:08:17.682 › 写入完成
+17:08:19.926 › kuy8bffs8z400000 onTimeout says nothing
+17:08:20.651 › 写入完成
+17:08:23.619 › 写入完成
+17:08:25.035 › kuy8bffs8z400000 onTimeout says nothing
+17:08:26.699 › 写入完成
+17:08:29.671 › 写入完成
+17:08:30.162 › kuy8bffs8z400000 onTimeout says nothing
+17:08:32.636 › 写入完成
+17:08:35.272 › kuy8bffs8z400000 onTimeout says nothing
+17:08:35.588 › 写入完成
+17:08:38.672 › 写入完成
+17:08:40.389 › kuy8bffs8z400000 onTimeout says nothing
+17:08:41.641 › 写入完成
+17:08:44.778 › 写入完成
+17:08:45.525 › kuy8bffs8z400000 onTimeout says nothing
+17:08:47.698 › 写入完成
+17:08:50.637 › kuy8bffs8z400000 onTimeout says nothing
+17:08:50.646 › 写入完成
+17:08:53.620 › 写入完成
+17:08:55.663 › kuy8bffs8z400000 onTimeout says nothing
+17:08:56.607 › 写入完成
+17:08:59.663 › 写入完成
+17:09:00.768 › kuy8bffs8z400000 onTimeout says nothing
+17:09:02.633 › 写入完成
+17:09:05.704 › 写入完成
+17:09:05.889 › kuy8bffs8z400000 onTimeout says nothing
+17:09:08.671 › 写入完成
+17:09:11.012 › kuy8bffs8z400000 onTimeout says nothing
+17:09:11.641 › 写入完成
+17:09:14.608 › 写入完成
+17:09:16.133 › kuy8bffs8z400000 onTimeout says nothing
+17:09:17.685 › 写入完成
+17:09:20.750 › 写入完成
+17:09:21.254 › kuy8bffs8z400000 onTimeout says nothing
+17:09:23.638 › 写入完成
+17:09:26.367 › kuy8bffs8z400000 onTimeout says nothing
+17:09:26.596 › 写入完成
+17:09:29.660 › 写入完成
+17:09:30.331 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362570328',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:09:30.337 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362570328',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:09:30.486 › 写入完成
+17:09:30.772 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362570328',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:09:31.492 › kuy8bffs8z400000 onTimeout says nothing
+17:09:32.631 › 写入完成
+17:09:35.707 › 写入完成
+17:09:36.610 › kuy8bffs8z400000 onTimeout says nothing
+17:09:38.674 › 写入完成
+17:09:38.815 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362578810',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:09:38.826 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362578810',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:09:38.921 › 写入完成
+17:09:39.202 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362578810',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:09:41.644 › 写入完成
+17:09:41.738 › kuy8bffs8z400000 onTimeout says nothing
+17:09:44.612 › 写入完成
+17:09:46.849 › kuy8bffs8z400000 onTimeout says nothing
+17:09:47.688 › 写入完成
+17:09:50.678 › 写入完成
+17:09:51.952 › kuy8bffs8z400000 onTimeout says nothing
+17:09:53.632 › 写入完成
+17:09:56.604 › 写入完成
+17:09:57.087 › kuy8bffs8z400000 onTimeout says nothing
+17:09:59.665 › 写入完成
+17:10:02.207 › kuy8bffs8z400000 onTimeout says nothing
+17:10:02.638 › 写入完成
+17:10:05.648 › 写入完成
+17:10:07.329 › kuy8bffs8z400000 onTimeout says nothing
+17:10:08.678 › 写入完成
+17:10:11.646 › 写入完成
+17:10:12.476 › kuy8bffs8z400000 onTimeout says nothing
+17:10:14.644 › 写入完成
+17:10:17.573 › kuy8bffs8z400000 onTimeout says nothing
+17:10:17.687 › 写入完成
+17:10:20.657 › 写入完成
+17:10:22.590 › kuy8bffs8z400000 onTimeout says nothing
+17:10:23.628 › 写入完成
+17:10:26.702 › 写入完成
+17:10:27.631 › kuy8bffs8z400000 onTimeout says nothing
+17:10:29.773 › 写入完成
+17:10:32.639 › 写入完成
+17:10:32.726 › kuy8bffs8z400000 onTimeout says nothing
+17:10:35.613 › 写入完成
+17:10:37.846 › kuy8bffs8z400000 onTimeout says nothing
+17:10:38.683 › 写入完成
+17:10:41.653 › 写入完成
+17:10:42.966 › kuy8bffs8z400000 onTimeout says nothing
+17:10:44.627 › 写入完成
+17:10:46.411 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362646408',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:10:46.427 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362646408',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:10:46.439 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362646408',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:10:46.513 › 写入完成
+17:10:47.600 › 写入完成
+17:10:48.088 › kuy8bffs8z400000 onTimeout says nothing
+17:10:50.665 › 写入完成
+17:10:53.207 › kuy8bffs8z400000 onTimeout says nothing
+17:10:53.633 › 写入完成
+17:10:56.610 › 写入完成
+17:10:58.326 › kuy8bffs8z400000 onTimeout says nothing
+17:10:59.674 › 写入完成
+17:11:02.643 › 写入完成
+17:11:03.447 › kuy8bffs8z400000 onTimeout says nothing
+17:11:04.051 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362664049',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:11:04.055 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362664049',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:11:04.156 › 写入完成
+17:11:04.441 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362664049',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:11:05.613 › 写入完成
+17:11:08.569 › kuy8bffs8z400000 onTimeout says nothing
+17:11:08.681 › 写入完成
+17:11:11.653 › 写入完成
+17:11:13.588 › kuy8bffs8z400000 onTimeout says nothing
+17:11:14.627 › 写入完成
+17:11:17.700 › 写入完成
+17:11:18.703 › kuy8bffs8z400000 onTimeout says nothing
+17:11:20.661 › 写入完成
+17:11:21.043 › 2fc208956b4be68429110b8352f9b93b {
+  callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362681041',
+  currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+  href: 'local.m.immomo.com:3091',
+  pathname: '/home.html',
+  protocol: 'http:'
+} mk.bridge.getNetworkType
+17:11:21.051 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'device.getNetworkType',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362681041',
+      currentHref: 'http://local.m.immomo.com:3091/home.html?_bid=0#/',
+      href: 'local.m.immomo.com:3091',
+      pathname: '/home.html',
+      protocol: 'http:'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'request'
+  }
+}
+17:11:21.148 › 写入完成
+17:11:21.418 › 主进程接收到来自webview的devtool消息 {
+  from: 'fdt channel',
+  data: {
+    text: 'undefined.undefined',
+    param: {
+      callback: 'mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1636362681041',
+      result: '[object]'
+    },
+    id: '2fc208956b4be68429110b8352f9b93b',
+    fromFdt: true,
+    type: 'respones'
+  }
+}
+17:11:23.658 › 写入完成
+17:11:23.822 › kuy8bffs8z400000 onTimeout says nothing
+17:11:26.606 › 写入完成
+17:11:28.860 › kuy8bffs8z400000 onTimeout says nothing
+17:11:29.675 › 写入完成
+17:11:32.646 › 写入完成
+17:11:33.990 › kuy8bffs8z400000 onTimeout says nothing
+17:11:35.625 › 写入完成
+17:11:38.689 › 写入完成
+17:11:39.028 › kuy8bffs8z400000 onTimeout says nothing
+17:11:41.656 › 写入完成
+17:11:44.106 › kuy8bffs8z400000 onTimeout says nothing
+17:11:44.628 › 写入完成
+17:11:47.702 › 写入完成
+17:11:49.222 › kuy8bffs8z400000 onTimeout says nothing
+17:11:50.673 › 写入完成
+17:11:53.635 › 写入完成
+17:11:54.440 › kuy8bffs8z400000 onTimeout says nothing
+17:11:56.622 › 写入完成
+17:11:59.560 › kuy8bffs8z400000 onTimeout says nothing
+17:11:59.682 › 写入完成
+17:12:02.650 › 写入完成
+17:12:04.582 › kuy8bffs8z400000 onTimeout says nothing
+17:12:05.629 › 写入完成
+17:12:08.694 › 写入完成
+17:12:09.700 › kuy8bffs8z400000 onTimeout says nothing
+17:12:11.661 › 写入完成
+17:12:14.629 › 写入完成
+17:12:14.817 › kuy8bffs8z400000 onTimeout says nothing
+17:12:17.618 › 写入完成
+17:12:19.909 › kuy8bffs8z400000 onTimeout says nothing
+17:12:20.672 › 写入完成
+17:12:23.640 › 写入完成
+17:12:24.938 › kuy8bffs8z400000 onTimeout says nothing
+17:12:26.610 › 写入完成
+17:12:29.687 › 写入完成
+17:12:29.969 › kuy8bffs8z400000 onTimeout says nothing
+17:12:32.601 › 写入完成
+17:12:35.011 › kuy8bffs8z400000 onTimeout says nothing
+17:12:35.635 › 写入完成
+17:12:38.694 › 写入完成
+17:12:40.066 › kuy8bffs8z400000 onTimeout says nothing
+17:12:41.667 › 写入完成
+17:12:44.648 › 写入完成
+17:12:45.114 › kuy8bffs8z400000 onTimeout says nothing
+17:12:47.607 › 写入完成
+17:12:50.147 › kuy8bffs8z400000 onTimeout says nothing
+17:12:50.674 › 写入完成
+17:12:53.649 › 写入完成
+17:12:55.333 › kuy8bffs8z400000 onTimeout says nothing
+17:12:56.619 › 写入完成
+17:12:59.695 › 写入完成
+17:13:00.389 › kuy8bffs8z400000 onTimeout says nothing
+17:13:02.657 › 写入完成
+17:13:05.517 › kuy8bffs8z400000 onTimeout says nothing
+17:13:05.630 › 写入完成
+17:13:08.707 › 写入完成
+17:13:10.542 › kuy8bffs8z400000 onTimeout says nothing
+17:13:11.672 › 写入完成
+17:13:14.647 › 写入完成
+17:13:15.642 › kuy8bffs8z400000 onTimeout says nothing
+17:13:17.609 › 写入完成
+17:13:20.679 › 写入完成
+17:13:20.765 › kuy8bffs8z400000 onTimeout says nothing
+17:13:23.649 › 写入完成
+17:13:25.794 › kuy8bffs8z400000 onTimeout says nothing
+17:13:26.622 › 写入完成
+17:13:29.694 › 写入完成
+17:13:30.910 › kuy8bffs8z400000 onTimeout says nothing
+17:13:32.663 › 写入完成
+17:13:35.640 › 写入完成
+17:13:36.028 › kuy8bffs8z400000 onTimeout says nothing
+17:13:38.721 › 写入完成
+17:13:41.149 › kuy8bffs8z400000 onTimeout says nothing
+17:13:41.675 › 写入完成
+17:13:44.606 › 写入完成
+17:13:46.170 › kuy8bffs8z400000 onTimeout says nothing
+17:13:47.627 › 写入完成
+17:13:50.686 › 写入完成
+17:13:51.194 › kuy8bffs8z400000 onTimeout says nothing
+17:13:53.656 › 写入完成
+17:13:56.305 › kuy8bffs8z400000 onTimeout says nothing
+17:13:56.595 › 写入完成
+17:13:59.695 › 写入完成
+17:14:01.425 › kuy8bffs8z400000 onTimeout says nothing
+17:14:02.767 › 写入完成
+17:14:05.640 › 写入完成
+17:14:06.549 › kuy8bffs8z400000 onTimeout says nothing
+17:14:08.605 › 写入完成
+17:14:11.666 › kuy8bffs8z400000 onTimeout says nothing
+17:14:11.672 › 写入完成
+17:14:14.648 › 写入完成
+17:14:16.682 › kuy8bffs8z400000 onTimeout says nothing
+17:14:17.622 › 写入完成
+17:14:20.695 › 写入完成
+17:14:21.799 › kuy8bffs8z400000 onTimeout says nothing
+17:14:23.662 › 写入完成
+17:14:26.629 › 写入完成
+17:14:26.921 › kuy8bffs8z400000 onTimeout says nothing
+17:14:29.700 › 写入完成
+17:14:32.042 › kuy8bffs8z400000 onTimeout says nothing
+17:14:32.671 › 写入完成
+17:14:35.640 › 写入完成
+17:14:37.076 › kuy8bffs8z400000 onTimeout says nothing
+17:14:38.610 › 写入完成
+17:14:41.677 › 写入完成
+17:14:42.171 › kuy8bffs8z400000 onTimeout says nothing
+17:14:44.655 › 写入完成
+17:14:47.302 › kuy8bffs8z400000 onTimeout says nothing
+17:14:47.588 › 写入完成
+17:14:50.693 › 写入完成
+17:14:52.416 › kuy8bffs8z400000 onTimeout says nothing
+17:14:53.662 › 写入完成
+17:14:56.738 › 写入完成
+17:14:57.536 › kuy8bffs8z400000 onTimeout says nothing
+17:14:59.704 › 写入完成
+17:15:02.657 › kuy8bffs8z400000 onTimeout says nothing
+17:15:02.669 › 写入完成
+17:15:05.643 › 写入完成
+17:15:07.679 › kuy8bffs8z400000 onTimeout says nothing
+17:15:08.613 › 写入完成
+17:15:11.795 › 写入完成
+17:15:12.795 › kuy8bffs8z400000 onTimeout says nothing
+17:15:14.651 › 写入完成
+17:15:17.616 › 写入完成
+17:15:17.920 › kuy8bffs8z400000 onTimeout says nothing
+17:15:20.700 › 写入完成
+17:15:23.047 › kuy8bffs8z400000 onTimeout says nothing
+17:15:23.665 › 写入完成
+17:15:26.636 › 写入完成
+17:15:28.095 › kuy8bffs8z400000 onTimeout says nothing
+17:15:29.711 › 写入完成
+17:15:32.689 › 写入完成
+17:15:33.170 › kuy8bffs8z400000 onTimeout says nothing
+17:15:35.640 › 写入完成
+17:15:38.293 › kuy8bffs8z400000 onTimeout says nothing
+17:15:38.588 › 写入完成
+17:15:41.688 › 写入完成
+17:15:43.411 › kuy8bffs8z400000 onTimeout says nothing
+17:15:44.657 › 写入完成
+17:15:47.622 › 写入完成
+17:15:48.527 › kuy8bffs8z400000 onTimeout says nothing
+17:15:50.609 › 写入完成
+17:15:53.651 › kuy8bffs8z400000 onTimeout says nothing
+17:15:53.665 › 写入完成
+17:15:56.637 › 写入完成
+17:15:58.666 › kuy8bffs8z400000 onTimeout says nothing
+17:15:59.707 › 写入完成
+17:16:02.593 › 写入完成
+17:16:03.784 › kuy8bffs8z400000 onTimeout says nothing
+17:16:05.647 › 写入完成
+17:16:08.609 › 写入完成
+17:16:08.851 › kuy8bffs8z400000 onTimeout says nothing
+17:16:11.594 › 写入完成
+17:16:13.926 › kuy8bffs8z400000 onTimeout says nothing
+17:16:14.654 › 写入完成
+17:16:17.605 › 写入完成
+17:16:19.043 › kuy8bffs8z400000 onTimeout says nothing
+17:16:20.781 › 写入完成
+17:16:23.668 › 写入完成
+17:16:24.077 › kuy8bffs8z400000 onTimeout says nothing
+17:16:26.638 › 写入完成
+17:16:29.184 › kuy8bffs8z400000 onTimeout says nothing
+17:16:29.612 › 写入完成
+17:16:32.651 › 写入完成
+17:16:34.299 › kuy8bffs8z400000 onTimeout says nothing
+17:16:35.649 › 写入完成
+17:16:38.621 › 写入完成
+17:16:39.421 › kuy8bffs8z400000 onTimeout says nothing
+17:16:41.696 › 写入完成
+17:16:44.544 › kuy8bffs8z400000 onTimeout says nothing
+17:16:44.661 › 写入完成
+17:16:47.628 › 写入完成
+17:16:49.560 › kuy8bffs8z400000 onTimeout says nothing
+17:16:50.707 › 写入完成
+17:16:53.675 › 写入完成
+17:16:54.678 › kuy8bffs8z400000 onTimeout says nothing
+17:16:56.642 › 写入完成
+17:16:59.622 › 写入完成
+17:16:59.802 › kuy8bffs8z400000 onTimeout says nothing
+17:17:02.600 › 写入完成
+17:17:04.923 › kuy8bffs8z400000 onTimeout says nothing
+17:17:05.657 › 写入完成
+17:17:08.626 › 写入完成
+17:17:09.958 › kuy8bffs8z400000 onTimeout says nothing
+17:17:11.697 › 写入完成
+17:17:14.667 › 写入完成
+17:17:15.060 › kuy8bffs8z400000 onTimeout says nothing
+17:17:17.648 › 写入完成
+17:17:20.176 › kuy8bffs8z400000 onTimeout says nothing
+17:17:20.615 › 写入完成
+17:17:23.590 › 写入完成
+17:17:25.264 › kuy8bffs8z400000 onTimeout says nothing
+17:17:26.646 › 写入完成
+17:17:29.727 › 写入完成
+17:17:30.327 › kuy8bffs8z400000 onTimeout says nothing
+17:17:32.711 › 写入完成
+17:17:35.361 › kuy8bffs8z400000 onTimeout says nothing
+17:17:35.604 › 写入完成
+17:17:36.646 › device_manager close
+17:17:36.751 › 写入完成
+17:17:38.636 › 写入完成
+17:17:40.453 › kuy8bffs8z400000 onTimeout says nothing
+17:17:41.695 › 写入完成
+17:17:44.667 › 写入完成
+17:17:45.586 › kuy8bffs8z400000 onTimeout says nothing
+17:17:47.636 › 写入完成
+17:17:50.621 › 写入完成
+17:17:50.631 › kuy8bffs8z400000 onTimeout says nothing
+17:17:53.679 › 写入完成
+17:17:55.729 › kuy8bffs8z400000 onTimeout says nothing
+17:17:56.651 › 写入完成
+17:17:59.619 › 写入完成
+17:18:00.837 › kuy8bffs8z400000 onTimeout says nothing
+17:18:02.689 › 写入完成
+17:18:05.767 › 写入完成
+17:18:05.871 › kuy8bffs8z400000 onTimeout says nothing
+17:18:08.631 › 写入完成
+17:18:10.905 › kuy8bffs8z400000 onTimeout says nothing
+17:18:11.807 › 写入完成
+17:18:14.673 › 写入完成
+17:18:16.097 › kuy8bffs8z400000 onTimeout says nothing
+17:18:17.644 › 写入完成
+17:18:20.622 › 写入完成
+17:18:21.192 › kuy8bffs8z400000 onTimeout says nothing
+17:18:23.588 › 写入完成
+17:18:26.433 › kuy8bffs8z400000 onTimeout says nothing
+17:18:26.652 › 写入完成
+17:18:29.630 › 写入完成
+17:18:31.556 › kuy8bffs8z400000 onTimeout says nothing
+17:18:32.692 › 写入完成
+17:18:35.662 › 写入完成
+17:18:36.669 › kuy8bffs8z400000 onTimeout says nothing
+17:18:38.737 › 写入完成
+17:18:41.586 › 写入完成
+17:18:41.806 › kuy8bffs8z400000 onTimeout says nothing
+17:18:44.679 › 写入完成
+17:18:46.853 › kuy8bffs8z400000 onTimeout says nothing
+17:18:47.658 › 写入完成
+17:18:50.613 › 写入完成
+17:18:51.931 › kuy8bffs8z400000 onTimeout says nothing
+17:18:53.694 › 写入完成
+17:18:56.596 › 写入完成
+17:18:57.010 › kuy8bffs8z400000 onTimeout says nothing
+17:18:59.630 › 写入完成
+17:19:02.172 › kuy8bffs8z400000 onTimeout says nothing
+17:19:02.598 › 写入完成
+17:19:05.673 › 写入完成
+17:19:07.295 › kuy8bffs8z400000 onTimeout says nothing
+17:19:08.638 › 写入完成
+17:19:11.600 › 写入完成
+17:19:12.423 › kuy8bffs8z400000 onTimeout says nothing
+17:19:14.777 › 写入完成
+17:19:17.533 › kuy8bffs8z400000 onTimeout says nothing
+17:19:17.659 › 写入完成
+17:19:20.622 › 写入完成
+17:19:22.563 › kuy8bffs8z400000 onTimeout says nothing
+17:19:23.592 › 写入完成
+17:19:26.631 › 写入完成
+17:19:27.667 › kuy8bffs8z400000 onTimeout says nothing
+17:19:29.634 › 写入完成
+17:19:32.698 › 写入完成
+17:19:32.793 › kuy8bffs8z400000 onTimeout says nothing
+17:19:35.674 › 写入完成
+17:19:37.907 › kuy8bffs8z400000 onTimeout says nothing
+17:19:38.652 › 写入完成
+17:19:41.611 › 写入完成
+17:19:43.065 › kuy8bffs8z400000 onTimeout says nothing
+17:19:44.684 › 写入完成
+17:19:48.145 › kuy8bffs8z400000 onTimeout says nothing
+17:19:48.368 › 写入完成
+17:19:50.624 › 写入完成
+17:19:53.267 › kuy8bffs8z400000 onTimeout says nothing
+17:19:53.595 › 写入完成
+17:19:56.663 › 写入完成
+17:19:58.389 › kuy8bffs8z400000 onTimeout says nothing
+17:19:59.631 › 写入完成
+17:20:02.702 › 写入完成
+17:20:03.517 › kuy8bffs8z400000 onTimeout says nothing
+17:20:05.674 › 写入完成
+17:20:08.531 › kuy8bffs8z400000 onTimeout says nothing
+17:20:08.644 › 写入完成
+17:20:11.613 › 写入完成
+17:20:13.546 › kuy8bffs8z400000 onTimeout says nothing
+17:20:14.691 › 写入完成
+17:20:17.602 › 写入完成
+17:20:18.662 › kuy8bffs8z400000 onTimeout says nothing
+17:20:20.608 › 写入完成
+17:20:23.596 › 写入完成
+17:20:23.701 › kuy8bffs8z400000 onTimeout says nothing
+17:20:26.668 › 写入完成
+17:20:28.803 › kuy8bffs8z400000 onTimeout says nothing
+17:20:29.639 › 写入完成
+17:20:32.708 › 写入完成
+17:20:34.023 › kuy8bffs8z400000 onTimeout says nothing
+17:20:35.597 › 写入完成
+17:20:38.646 › 写入完成
+17:20:39.143 › kuy8bffs8z400000 onTimeout says nothing
+17:20:41.624 › 写入完成
+17:20:44.270 › kuy8bffs8z400000 onTimeout says nothing
+17:20:44.596 › 写入完成
+17:20:47.666 › 写入完成
+17:20:49.388 › kuy8bffs8z400000 onTimeout says nothing
+17:20:50.635 › 写入完成
+17:20:53.702 › 写入完成
+17:20:54.503 › kuy8bffs8z400000 onTimeout says nothing
+17:20:56.653 › 写入完成
+17:20:59.536 › kuy8bffs8z400000 onTimeout says nothing
+17:20:59.638 › 写入完成
+17:21:02.609 › 写入完成
+17:21:04.560 › kuy8bffs8z400000 onTimeout says nothing
+17:21:05.683 › 写入完成
+17:21:08.653 › 写入完成
+17:21:09.657 › kuy8bffs8z400000 onTimeout says nothing
+17:21:11.592 › 写入完成
+17:21:14.689 › kuy8bffs8z400000 onTimeout says nothing
+17:21:14.692 › 写入完成
+17:21:17.662 › 写入完成
+17:21:19.711 › kuy8bffs8z400000 onTimeout says nothing
+17:21:20.630 › 写入完成
+17:21:23.605 › 写入完成
+17:21:24.814 › kuy8bffs8z400000 onTimeout says nothing
+17:21:26.674 › 写入完成
+17:21:29.644 › 写入完成
+17:21:29.856 › kuy8bffs8z400000 onTimeout says nothing
+17:21:32.623 › 写入完成
+17:21:34.890 › kuy8bffs8z400000 onTimeout says nothing
+17:21:35.683 › 写入完成
+17:21:38.657 › 写入完成
+17:21:39.969 › kuy8bffs8z400000 onTimeout says nothing
+17:21:41.644 › 写入完成
+17:21:44.697 › 写入完成
+17:21:45.003 › kuy8bffs8z400000 onTimeout says nothing
+17:21:47.669 › 写入完成
+17:21:50.035 › kuy8bffs8z400000 onTimeout says nothing
+17:21:50.638 › 写入完成
+17:21:53.740 › 写入完成
+17:21:55.125 › kuy8bffs8z400000 onTimeout says nothing
+17:21:56.808 › 写入完成
+17:21:59.646 › 写入完成
+17:22:00.254 › kuy8bffs8z400000 onTimeout says nothing
+17:22:02.644 › 写入完成
+17:22:05.372 › kuy8bffs8z400000 onTimeout says nothing
+17:22:05.690 › 写入完成
+17:22:08.673 › 写入完成
+17:22:10.586 › kuy8bffs8z400000 onTimeout says nothing
+17:22:11.630 › 写入完成
+17:22:14.696 › 写入完成
+17:22:15.623 › kuy8bffs8z400000 onTimeout says nothing
+17:22:17.668 › 写入完成
+17:22:20.636 › 写入完成
+17:22:20.726 › kuy8bffs8z400000 onTimeout says nothing
+17:22:23.611 › 写入完成
+17:22:25.862 › kuy8bffs8z400000 onTimeout says nothing
+17:22:26.681 › 写入完成
+17:22:29.648 › 写入完成
+17:22:30.892 › kuy8bffs8z400000 onTimeout says nothing
+17:22:32.623 › 写入完成
+17:22:35.690 › 写入完成
+17:22:35.983 › kuy8bffs8z400000 onTimeout says nothing
+17:22:38.660 › 写入完成
+17:22:41.104 › kuy8bffs8z400000 onTimeout says nothing
+17:22:41.630 › 写入完成
+17:22:44.704 › 写入完成
+17:22:46.222 › kuy8bffs8z400000 onTimeout says nothing
+17:22:47.669 › 写入完成
+17:22:50.585 › 写入完成
+17:22:51.342 › kuy8bffs8z400000 onTimeout says nothing
+17:22:53.620 › 写入完成
+17:22:56.462 › kuy8bffs8z400000 onTimeout says nothing
+17:22:56.687 › 写入完成
+17:22:59.655 › 写入完成
+17:23:01.583 › kuy8bffs8z400000 onTimeout says nothing
+17:23:02.621 › 写入完成
+17:23:05.693 › 写入完成
+17:23:06.711 › kuy8bffs8z400000 onTimeout says nothing
+17:23:08.663 › 写入完成
+17:23:11.636 › 写入完成
+17:23:11.825 › kuy8bffs8z400000 onTimeout says nothing
+17:23:14.706 › 写入完成
+17:23:16.849 › kuy8bffs8z400000 onTimeout says nothing
+17:23:17.673 › 写入完成
+17:23:20.648 › 写入完成
+17:23:21.893 › kuy8bffs8z400000 onTimeout says nothing
+17:23:23.614 › 写入完成
+17:23:26.691 › 写入完成
+17:23:26.928 › kuy8bffs8z400000 onTimeout says nothing
+17:23:29.604 › 写入完成
+17:23:31.960 › kuy8bffs8z400000 onTimeout says nothing
+17:23:32.630 › 写入完成
+17:23:35.696 › 写入完成
+17:23:36.989 › kuy8bffs8z400000 onTimeout says nothing
+17:23:38.675 › 写入完成
+17:23:41.640 › 写入完成
+17:23:42.020 › kuy8bffs8z400000 onTimeout says nothing
+17:23:44.594 › 写入完成
+17:23:47.101 › kuy8bffs8z400000 onTimeout says nothing
+17:23:47.677 › 写入完成
+17:23:50.669 › 写入完成
+17:23:52.170 › kuy8bffs8z400000 onTimeout says nothing
+17:23:53.622 › 写入完成
+17:23:56.691 › 写入完成
+17:23:57.305 › kuy8bffs8z400000 onTimeout says nothing
+17:23:59.648 › 写入完成
+17:24:02.411 › kuy8bffs8z400000 onTimeout says nothing
+17:24:02.630 › 写入完成
+17:24:05.697 › 写入完成
+17:24:07.536 › kuy8bffs8z400000 onTimeout says nothing
+17:24:08.671 › 写入完成
+17:24:11.645 › 写入完成
+17:24:12.650 › kuy8bffs8z400000 onTimeout says nothing
+17:24:14.617 › 写入完成
+17:24:17.682 › 写入完成
+17:24:17.780 › kuy8bffs8z400000 onTimeout says nothing
+17:24:20.652 › 写入完成
+17:24:22.890 › kuy8bffs8z400000 onTimeout says nothing
+17:24:23.621 › 写入完成
+17:24:26.695 › 写入完成
+17:24:28.006 › kuy8bffs8z400000 onTimeout says nothing
+17:24:29.661 › 写入完成
+17:24:32.637 › 写入完成
+17:24:33.055 › kuy8bffs8z400000 onTimeout says nothing
+17:24:35.616 › 写入完成
+17:24:38.146 › kuy8bffs8z400000 onTimeout says nothing
+17:24:38.673 › 写入完成
+17:24:41.644 › 写入完成
+17:24:43.268 › kuy8bffs8z400000 onTimeout says nothing
+17:24:44.619 › 写入完成
+17:24:47.688 › 写入完成
+17:24:48.390 › kuy8bffs8z400000 onTimeout says nothing
+17:24:50.659 › 写入完成
+17:24:53.507 › kuy8bffs8z400000 onTimeout says nothing
+17:24:53.624 › 写入完成
+17:24:56.697 › 写入完成
+17:24:58.523 › kuy8bffs8z400000 onTimeout says nothing
+17:24:59.670 › 写入完成
+17:25:02.636 › 写入完成
+17:25:03.648 › kuy8bffs8z400000 onTimeout says nothing
+17:25:05.612 › 写入完成
+17:25:08.663 › kuy8bffs8z400000 onTimeout says nothing
+17:25:08.677 › 写入完成
+17:25:11.644 › 写入完成
+17:25:13.682 › kuy8bffs8z400000 onTimeout says nothing
+17:25:14.620 › 写入完成
+17:25:17.603 › 写入完成
+17:25:18.796 › kuy8bffs8z400000 onTimeout says nothing
+17:25:20.657 › 写入完成
+17:25:23.631 › 写入完成
+17:25:23.936 › kuy8bffs8z400000 onTimeout says nothing
+17:25:26.703 › 写入完成
+17:25:29.053 › kuy8bffs8z400000 onTimeout says nothing
+17:25:29.672 › 写入完成
+17:25:32.609 › 写入完成
+17:25:34.088 › kuy8bffs8z400000 onTimeout says nothing
+17:25:35.614 › 写入完成
+17:25:38.681 › 写入完成
+17:25:39.139 › kuy8bffs8z400000 onTimeout says nothing
+17:25:41.651 › 写入完成
+17:25:44.187 › kuy8bffs8z400000 onTimeout says nothing
+17:25:44.625 › 写入完成
+17:25:47.666 › 写入完成
+17:25:49.315 › kuy8bffs8z400000 onTimeout says nothing
+17:25:50.663 › 写入完成
+17:25:53.630 › 写入完成
+17:25:54.345 › kuy8bffs8z400000 onTimeout says nothing
+17:25:56.704 › 写入完成
+17:25:59.455 › kuy8bffs8z400000 onTimeout says nothing
+17:25:59.674 › 写入完成
+17:26:02.645 › 写入完成
+17:26:04.572 › kuy8bffs8z400000 onTimeout says nothing
+17:26:05.614 › 写入完成
+17:26:08.684 › 写入完成
+17:26:09.690 › kuy8bffs8z400000 onTimeout says nothing
+17:26:11.654 › 写入完成
+17:26:14.628 › 写入完成
+17:26:14.811 › kuy8bffs8z400000 onTimeout says nothing
+17:26:17.697 › 写入完成
+17:26:19.923 › kuy8bffs8z400000 onTimeout says nothing
+17:26:20.670 › 写入完成
+17:26:23.636 › 写入完成
+17:26:24.963 › kuy8bffs8z400000 onTimeout says nothing
+17:26:26.605 › 写入完成
+17:26:29.641 › 写入完成
+17:26:29.999 › kuy8bffs8z400000 onTimeout says nothing
+17:26:32.648 › 写入完成
+17:26:35.078 › kuy8bffs8z400000 onTimeout says nothing
+17:26:35.619 › 写入完成
+17:26:38.686 › 写入完成
+17:26:40.208 › kuy8bffs8z400000 onTimeout says nothing
+17:26:41.604 › 写入完成
+17:26:44.630 › 写入完成
+17:26:45.246 › kuy8bffs8z400000 onTimeout says nothing
+17:26:47.704 › 写入完成
+17:26:50.346 › kuy8bffs8z400000 onTimeout says nothing
+17:26:50.585 › 写入完成
+17:26:53.634 › 写入完成
+17:26:55.471 › kuy8bffs8z400000 onTimeout says nothing
+17:26:56.614 › 写入完成
+17:26:59.678 › 写入完成
+17:27:00.588 › kuy8bffs8z400000 onTimeout says nothing
+17:27:02.652 › 写入完成
+17:27:05.620 › 写入完成
+17:27:05.705 › kuy8bffs8z400000 onTimeout says nothing
+17:27:08.691 › 写入完成
+17:27:10.823 › kuy8bffs8z400000 onTimeout says nothing
+17:27:11.663 › 写入完成
+17:27:14.586 › 写入完成
+17:27:15.946 › kuy8bffs8z400000 onTimeout says nothing
+17:27:17.704 › 写入完成
+17:27:20.671 › 写入完成
+17:27:21.069 › kuy8bffs8z400000 onTimeout says nothing
+17:27:23.659 › 写入完成
+17:27:26.089 › kuy8bffs8z400000 onTimeout says nothing
+17:27:26.613 › 写入完成
+17:27:29.607 › 写入完成
+17:27:31.206 › kuy8bffs8z400000 onTimeout says nothing
+17:27:32.622 › 写入完成
+17:27:35.625 › 写入完成
+17:27:36.325 › kuy8bffs8z400000 onTimeout says nothing
+17:27:38.616 › 写入完成
+17:27:41.447 › kuy8bffs8z400000 onTimeout says nothing
+17:27:41.664 › 写入完成
+17:27:44.638 › 写入完成
+17:27:46.565 › kuy8bffs8z400000 onTimeout says nothing
+17:27:47.607 › 写入完成
+17:27:50.676 › 写入完成
+17:27:51.697 › kuy8bffs8z400000 onTimeout says nothing
+17:27:53.607 › 写入完成
+17:27:56.617 › 写入完成
+17:27:56.707 › kuy8bffs8z400000 onTimeout says nothing
+17:27:59.684 › 写入完成
+17:28:01.730 › kuy8bffs8z400000 onTimeout says nothing
+17:28:02.671 › 写入完成
+17:28:05.630 › 写入完成
+17:28:06.836 › kuy8bffs8z400000 onTimeout says nothing
+17:28:08.697 › 写入完成
+17:28:11.668 › 写入完成
+17:28:11.871 › kuy8bffs8z400000 onTimeout says nothing
+17:28:14.646 › 写入完成
+17:28:16.904 › kuy8bffs8z400000 onTimeout says nothing
+17:28:17.811 › 写入完成
+17:28:20.679 › 写入完成
+17:28:21.997 › kuy8bffs8z400000 onTimeout says nothing
+17:28:23.660 › 写入完成
+17:28:26.621 › 写入完成
+17:28:27.222 › kuy8bffs8z400000 onTimeout says nothing
+17:28:29.688 › 写入完成
+17:28:32.338 › kuy8bffs8z400000 onTimeout says nothing
+17:28:32.597 › 写入完成
+17:28:35.625 › 写入完成
+17:28:37.459 › kuy8bffs8z400000 onTimeout says nothing
+17:28:38.699 › 写入完成
+17:28:41.583 › 写入完成
+17:28:42.578 › kuy8bffs8z400000 onTimeout says nothing
+17:28:44.635 › 写入完成
+17:28:47.611 › 写入完成
+17:28:47.696 › kuy8bffs8z400000 onTimeout says nothing
+17:28:50.681 › 写入完成
+17:28:52.815 › kuy8bffs8z400000 onTimeout says nothing
+17:28:53.650 › 写入完成
+17:28:56.727 › 写入完成
+17:28:57.939 › kuy8bffs8z400000 onTimeout says nothing
+17:28:59.695 › 写入完成
+17:29:02.662 › 写入完成
+17:29:03.060 › kuy8bffs8z400000 onTimeout says nothing
+17:29:05.636 › 写入完成
+17:29:08.090 › kuy8bffs8z400000 onTimeout says nothing
+17:29:08.707 › 写入完成
+17:29:11.676 › 写入完成
+17:29:13.190 › kuy8bffs8z400000 onTimeout says nothing
+17:29:14.647 › 写入完成
+17:29:17.617 › 写入完成
+17:29:18.230 › kuy8bffs8z400000 onTimeout says nothing
+17:29:20.684 › 写入完成
+17:29:23.336 › kuy8bffs8z400000 onTimeout says nothing
+17:29:23.590 › 写入完成
+17:29:26.627 › 写入完成
+17:29:28.453 › kuy8bffs8z400000 onTimeout says nothing
+17:29:29.690 › 写入完成
+17:29:32.618 › 写入完成
+17:29:33.571 › kuy8bffs8z400000 onTimeout says nothing
+17:29:35.641 › 写入完成
+17:29:38.613 › 写入完成
+17:29:38.695 › kuy8bffs8z400000 onTimeout says nothing
+17:29:41.678 › 写入完成
+17:29:43.809 › kuy8bffs8z400000 onTimeout says nothing
+17:29:44.645 › 写入完成
+17:29:47.614 › 写入完成
+17:29:48.943 › kuy8bffs8z400000 onTimeout says nothing
+17:29:50.687 › 写入完成
+17:29:53.657 › 写入完成
+17:29:54.051 › kuy8bffs8z400000 onTimeout says nothing
+17:29:56.587 › 写入完成
+17:29:59.170 › kuy8bffs8z400000 onTimeout says nothing
+17:29:59.585 › 写入完成
+17:30:02.609 › 写入完成
+17:30:04.291 › kuy8bffs8z400000 onTimeout says nothing
+17:30:05.609 › 写入完成
+17:30:08.609 › 写入完成
+17:30:09.435 › kuy8bffs8z400000 onTimeout says nothing
+17:30:11.609 › 写入完成
+17:30:14.533 › kuy8bffs8z400000 onTimeout says nothing
+17:30:14.634 › 写入完成
+17:30:17.627 › 写入完成
+17:30:19.555 › kuy8bffs8z400000 onTimeout says nothing
+17:30:20.684 › 写入完成
+17:30:23.665 › 写入完成
+17:30:24.672 › kuy8bffs8z400000 onTimeout says nothing
+17:30:26.631 › 写入完成
+17:30:29.705 › 写入完成
+17:30:29.789 › kuy8bffs8z400000 onTimeout says nothing
+17:30:32.677 › 写入完成
+17:30:34.806 › kuy8bffs8z400000 onTimeout says nothing
+17:30:35.643 › 写入完成
+17:30:38.615 › 写入完成
+17:30:39.929 › kuy8bffs8z400000 onTimeout says nothing
+17:30:41.605 › 写入完成
+17:30:44.652 › 写入完成
+17:30:45.053 › kuy8bffs8z400000 onTimeout says nothing
+17:30:47.623 › 写入完成
+17:30:50.170 › kuy8bffs8z400000 onTimeout says nothing
+17:30:50.598 › 写入完成
+17:30:53.670 › 写入完成
+17:30:55.293 › kuy8bffs8z400000 onTimeout says nothing
+17:30:56.640 › 写入完成
+17:30:59.745 › 写入完成
+17:31:00.410 › kuy8bffs8z400000 onTimeout says nothing
+17:31:02.697 › 写入完成
+17:31:05.536 › kuy8bffs8z400000 onTimeout says nothing
+17:31:05.646 › 写入完成
+17:31:08.606 › 写入完成
+17:31:10.549 › kuy8bffs8z400000 onTimeout says nothing
+17:31:11.584 › 写入完成
+17:31:14.656 › 写入完成
+17:31:15.668 › kuy8bffs8z400000 onTimeout says nothing
+17:31:17.635 › 写入完成
+17:31:20.697 › 写入完成
+17:31:20.787 › kuy8bffs8z400000 onTimeout says nothing
+17:31:23.600 › 写入完成
+17:31:25.802 › kuy8bffs8z400000 onTimeout says nothing
+17:31:26.642 › 写入完成
+17:31:29.609 › 写入完成
+17:31:30.920 › kuy8bffs8z400000 onTimeout says nothing
+17:31:32.664 › 写入完成
+17:31:35.649 › 写入完成
+17:31:36.030 › kuy8bffs8z400000 onTimeout says nothing
+17:31:38.629 › 写入完成
+17:31:41.069 › kuy8bffs8z400000 onTimeout says nothing
+17:31:41.601 › 写入完成
+17:31:44.663 › 写入完成
+17:31:46.102 › kuy8bffs8z400000 onTimeout says nothing
+17:31:47.631 › 写入完成
+17:31:50.705 › 写入完成
+17:31:51.130 › kuy8bffs8z400000 onTimeout says nothing
+17:31:53.672 › 写入完成
+17:31:56.158 › kuy8bffs8z400000 onTimeout says nothing
+17:31:56.644 › 写入完成
+17:31:59.615 › 写入完成
+17:32:01.193 › kuy8bffs8z400000 onTimeout says nothing
+17:32:02.682 › 写入完成
+17:32:05.651 › 写入完成
+17:32:06.226 › kuy8bffs8z400000 onTimeout says nothing
+17:32:08.627 › 写入完成
+17:32:11.261 › kuy8bffs8z400000 onTimeout says nothing
+17:32:11.583 › 写入完成
+17:32:14.664 › 写入完成
+17:32:16.291 › kuy8bffs8z400000 onTimeout says nothing
+17:32:17.637 › 写入完成
+17:32:20.708 › 写入完成
+17:32:21.333 › kuy8bffs8z400000 onTimeout says nothing
+17:32:23.677 › 写入完成
+17:32:26.371 › kuy8bffs8z400000 onTimeout says nothing
+17:32:26.590 › 写入完成
+17:32:29.615 › 写入完成
+17:32:31.389 › kuy8bffs8z400000 onTimeout says nothing
+17:32:32.691 › 写入完成
+17:32:35.659 › 写入完成
+17:32:36.460 › kuy8bffs8z400000 onTimeout says nothing
+17:32:38.627 › 写入完成
+17:32:41.581 › kuy8bffs8z400000 onTimeout says nothing
+17:32:41.610 › 写入完成
+17:32:44.669 › 写入完成
+17:32:46.599 › kuy8bffs8z400000 onTimeout says nothing
+17:32:47.638 › 写入完成
+17:32:50.610 › 写入完成
+17:32:51.716 › kuy8bffs8z400000 onTimeout says nothing
+17:32:53.680 › 写入完成
+17:32:56.651 › 写入完成
+17:32:56.839 › kuy8bffs8z400000 onTimeout says nothing
+17:32:59.621 › 写入完成
+17:33:01.878 › kuy8bffs8z400000 onTimeout says nothing
+17:33:02.693 › 写入完成
+17:33:05.659 › 写入完成
+17:33:06.973 › kuy8bffs8z400000 onTimeout says nothing
+17:33:08.731 › 写入完成
+17:33:11.595 › 写入完成
+17:33:12.008 › kuy8bffs8z400000 onTimeout says nothing
+17:33:14.674 › 写入完成
+17:33:17.113 › kuy8bffs8z400000 onTimeout says nothing
+17:33:17.644 › 写入完成
+17:33:20.621 › 写入完成
+17:33:22.233 › kuy8bffs8z400000 onTimeout says nothing
+17:33:23.584 › 写入完成
+17:33:26.607 › 写入完成
+17:33:27.264 › kuy8bffs8z400000 onTimeout says nothing
+17:33:29.625 › 写入完成
+17:33:32.369 › kuy8bffs8z400000 onTimeout says nothing
+17:33:32.603 › 写入完成
+17:33:35.664 › 写入完成
+17:33:37.489 › kuy8bffs8z400000 onTimeout says nothing
+17:33:38.631 › 写入完成
+17:33:41.598 › 写入完成
+17:33:42.614 › kuy8bffs8z400000 onTimeout says nothing
+17:33:44.676 › 写入完成
+17:33:45.612 › 写入完成
+17:33:47.641 › 写入完成
+17:33:48.614 › 写入完成
+17:33:48.869 › 写入完成
+17:33:50.211 › 写入完成
+17:33:50.575 › 写入完成
+17:33:50.863 › 写入完成
+17:33:51.146 › 写入完成
+17:33:51.403 › 写入完成
+17:33:54.819 › 写入完成
+17:33:56.764 › 写入完成
+17:33:57.004 › 写入完成
+17:33:57.364 › 写入完成
+17:33:57.718 › 写入完成
+17:33:57.830 › 写入完成
+17:33:59.569 › 写入完成
+17:33:59.982 › 写入完成
+17:34:00.536 › 写入完成
+17:34:01.259 › 写入完成
+17:34:01.623 › 写入完成
+17:34:02.617 › 写入完成
+17:34:03.209 › 写入完成
+17:34:05.610 › 写入完成
+17:34:08.615 › 写入完成
+17:34:11.712 › 写入完成
+17:34:14.607 › 写入完成
+17:34:17.610 › 写入完成
+17:34:20.723 › 写入完成
+17:34:23.601 › 写入完成
+17:34:26.659 › 写入完成
+17:34:29.631 › 写入完成
+17:34:32.677 › 写入完成
+17:34:35.675 › 写入完成
+17:34:38.643 › 写入完成
+17:34:41.607 › 写入完成
+17:34:44.678 › 写入完成
+17:34:47.657 › 写入完成
+17:34:50.618 › 写入完成
+17:34:53.600 › 写入完成
+17:34:56.604 › 写入完成
+17:34:59.627 › 写入完成
+17:35:02.601 › 写入完成
+17:35:05.604 › 写入完成
+17:35:08.643 › 写入完成
+17:35:11.614 › 写入完成
+17:35:14.687 › 写入完成
+17:35:17.655 › 写入完成
+17:35:20.637 › 写入完成
+17:35:23.594 › 写入完成
+17:35:26.669 › 写入完成
+17:35:29.637 › 写入完成
+17:35:32.608 › 写入完成
+17:35:35.679 › 写入完成
+17:35:38.648 › 写入完成
+17:35:41.619 › 写入完成
+17:35:44.689 › 写入完成
+17:35:47.662 › 写入完成
+17:35:50.589 › 写入完成
+17:35:53.701 › 写入完成
+17:35:56.672 › 写入完成
+17:35:59.641 › 写入完成
+17:36:02.610 › 写入完成
+17:36:05.605 › 写入完成
+17:36:08.651 › 写入完成
+17:36:11.627 › 写入完成
+17:36:14.695 › 写入完成
+17:36:17.664 › 写入完成
+17:36:20.613 › 写入完成
+17:36:23.602 › 写入完成
+17:36:26.673 › 写入完成
+17:36:29.646 › 写入完成
+17:36:32.617 › 写入完成
+17:36:35.684 › 写入完成
+17:36:38.650 › 写入完成
+17:36:41.625 › 写入完成
+17:36:44.696 › 写入完成
+17:36:47.770 › 写入完成
+17:36:50.650 › 写入完成
+17:36:53.607 › 写入完成
+17:36:56.684 › 写入完成
+17:36:59.652 › 写入完成
+17:37:02.617 › 写入完成
+17:37:05.714 › 写入完成
+17:37:08.702 › 写入完成
+17:37:11.629 › 写入完成
+17:37:14.814 › 写入完成
+17:37:17.685 › 写入完成
+17:37:20.647 › 写入完成
+17:37:23.611 › 写入完成
+17:37:26.690 › 写入完成
+17:37:29.655 › 写入完成
+17:37:32.621 › 写入完成
+17:37:35.697 › 写入完成
+17:37:38.661 › 写入完成
+17:37:41.634 › 写入完成
+17:37:44.808 › 写入完成
+17:37:47.604 › 写入完成
+17:37:50.592 › 写入完成
+17:37:53.610 › 写入完成
+17:37:56.690 › 写入完成
+17:37:59.648 › 写入完成
+17:38:02.632 › 写入完成
+17:38:05.694 › 写入完成
+17:38:08.673 › 写入完成
+17:38:11.629 › 写入完成
+17:38:14.704 › 写入完成
+17:38:17.678 › 写入完成
+17:38:20.646 › 写入完成
+17:38:23.617 › 写入完成
+17:38:26.687 › 写入完成
+17:38:29.660 › 写入完成
+17:38:32.625 › 写入完成
+17:38:35.703 › 写入完成
+17:38:38.669 › 写入完成
+17:38:41.744 › 写入完成
+17:38:44.608 › 写入完成
+17:38:47.612 › 写入完成
+17:38:50.652 › 写入完成
+17:38:53.617 › 写入完成
+17:38:56.608 › 写入完成
+17:38:59.601 › 写入完成
+17:39:02.633 › 写入完成
+17:39:05.701 › 写入完成
+17:39:08.605 › 写入完成
+17:39:11.643 › 写入完成
+17:39:14.609 › 写入完成
+17:39:17.608 › 写入完成
+17:39:20.654 › 写入完成
+17:39:23.622 › 写入完成
+17:39:26.693 › 写入完成
+17:39:29.666 › 写入完成
+17:39:32.633 › 写入完成
+17:39:35.605 › 写入完成
+17:39:38.676 › 写入完成
+17:39:41.641 › 写入完成
+17:39:44.617 › 写入完成
+17:39:47.688 › 写入完成
+17:39:50.657 › 写入完成
+17:39:53.610 › 写入完成
+17:39:56.695 › 写入完成
+17:39:59.669 › 写入完成
+17:40:02.603 › 写入完成
+17:40:05.600 › 写入完成
+17:40:08.680 › 写入完成
+17:40:11.645 › 写入完成
+17:40:14.737 › 写入完成
+17:40:15.076 › 写入完成
+17:40:15.433 › 写入完成
+17:40:17.641 › 写入完成
+17:40:20.658 › 写入完成
+17:40:22.608 › 写入完成
+17:40:27.506 › 19419hwx12qo00000 onTimeout says nothing
+17:50:22.679 › 写入完成
+17:52:18.734 › this.processStats { start: { status: true, cid: 5592 } }
+17:52:18.794 › child_process 5592 has been closed
+17:52:18.897 › 写入完成
+17:52:24.552 › --closeManagerWin--- {}

@@ -1,0 +1,659 @@
+14:02:05.238 › start http://localhost:9222
+14:02:05.274 › listenDevtoolMsg 已经创建监听事件
+14:02:05.432 › initStats true
+14:02:07.487 › 当前本机Node版本：v14.17.0
+14:02:07.488 › apiServer started on 9001
+14:02:07.489 › wsServer started on 127.0.0.1:9002
+14:02:07.499 › install `vue-devtools` success
+
+14:02:07.615 › 写入完成
+14:02:07.631 › referer null
+14:02:07.631 › configRoot /fdt/httprequest/log/vue.config.js
+14:02:07.631 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+    'Fdt-Token': 'CAAB5D0F-293A-3697-8699-B77B512510C1',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+14:02:07.696 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1627279327,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Mon, 26 Jul 2021 06:02:07 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/8.31.4_dev_64 Android/7011 (MI 9; Android 9; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': '93f2f2ac1509bbbaf9be758788544943',
+      'Fdt-Token': 'CAAB5D0F-293A-3697-8699-B77B512510C1',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+14:02:07.702 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+14:02:07.844 › 写入完成
+14:02:08.431 › 写入完成
+14:02:08.465 › did-finish-load
+14:02:12.581 › lkembgjnex800000 onTimeout says nothing
+14:02:12.582 › y3lx6xoungg00000 onTimeout says nothing
+14:02:20.068 › 授权登录成功
+14:02:20.092 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+14:02:20.241 › 写入完成
+14:02:20.415 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+14:02:20.416 › stdout 安装/更新准备就绪..
+14:02:20.425 › checkInnerNetwork 10.92.120.187
+14:02:20.431 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+14:02:20.444 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+14:02:20.445 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+14:02:20.495 › on:update.ready null
+14:02:20.499 › Checking for update
+14:02:20.503 › requestCookie {}
+14:02:20.503 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+14:02:20.532 › requestCookie {}
+14:02:20.533 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+14:02:20.537 › requestCookie {}
+14:02:20.537 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+14:02:20.541 › requestCookie {}
+14:02:20.541 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+14:02:20.648 › 写入完成
+14:02:20.737 › did-finish-load
+14:02:20.804 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+14:02:20.805 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+14:02:20.910 › 写入完成
+14:02:21.715 › 写入完成
+14:02:25.457 › z4kru720d4g00000 onTimeout says nothing
+14:02:25.458 › k52yrh7srn400000 onTimeout says nothing
+14:02:33.980 › device_manager create
+14:02:34.095 › 写入完成
+14:02:34.587 › 写入完成
+14:02:34.718 › did-finish-load
+14:02:34.752 › 写入完成
+14:02:51.507 › 写入完成
+14:02:52.413 › 写入完成
+14:02:54.321 › 写入完成
+14:02:55.866 › 写入完成
+14:02:56.124 › 写入完成
+14:02:56.150 › u0vb5h1nlfk00000 onTimeout says nothing
+14:02:57.050 › 写入完成
+14:02:57.337 › 写入完成
+14:02:57.815 › 写入完成
+14:02:59.164 › 写入完成
+14:02:59.229 › 真机bridges面板 又读取了文件
+14:02:59.544 › did-finish-load
+14:02:59.545 › did-finish-load
+14:02:59.546 › DevtoolsWin-opts.title ‎
+14:02:59.689 › 写入完成
+14:03:00.313 › 写入完成
+14:03:00.809 › 写入完成
+14:03:03.366 › 写入完成
+14:03:04.086 › 写入完成
+14:03:04.318 › yqdm52cci5c00000 onTimeout says nothing
+14:03:06.287 › 写入完成
+14:03:09.288 › 写入完成
+14:03:12.289 › 写入完成
+14:03:15.350 › 写入完成
+14:03:18.319 › 写入完成
+14:03:21.314 › 写入完成
+14:03:24.358 › 写入完成
+14:03:27.334 › 写入完成
+14:03:30.294 › 写入完成
+14:03:33.371 › 写入完成
+14:03:34.591 › z4kru720d4g00000 onTimeout says nothing
+14:03:36.342 › 写入完成
+14:03:39.310 › 写入完成
+14:03:39.734 › z4kru720d4g00000 onTimeout says nothing
+14:03:42.383 › 写入完成
+14:03:44.755 › z4kru720d4g00000 onTimeout says nothing
+14:03:45.346 › 写入完成
+14:03:48.145 › 写入完成
+14:03:48.288 › 写入完成
+14:03:48.516 › 写入完成
+14:03:48.748 › 写入完成
+14:03:51.303 › 写入完成
+14:03:54.358 › 写入完成
+14:03:54.857 › z4kru720d4g00000 onTimeout says nothing
+14:03:57.341 › 写入完成
+14:03:59.976 › z4kru720d4g00000 onTimeout says nothing
+14:04:00.323 › 写入完成
+14:04:03.376 › 写入完成
+14:04:05.015 › z4kru720d4g00000 onTimeout says nothing
+14:04:06.355 › 写入完成
+14:04:09.537 › 写入完成
+14:04:10.089 › z4kru720d4g00000 onTimeout says nothing
+14:04:12.389 › 写入完成
+14:04:15.185 › z4kru720d4g00000 onTimeout says nothing
+14:04:15.353 › 写入完成
+14:04:18.324 › 写入完成
+14:04:20.260 › z4kru720d4g00000 onTimeout says nothing
+14:04:21.316 › 写入完成
+14:04:24.305 › 写入完成
+14:04:25.285 › z4kru720d4g00000 onTimeout says nothing
+14:04:27.345 › 写入完成
+14:04:30.294 › 写入完成
+14:04:30.494 › z4kru720d4g00000 onTimeout says nothing
+14:04:33.371 › 写入完成
+14:04:35.540 › z4kru720d4g00000 onTimeout says nothing
+14:04:36.297 › 写入完成
+14:04:39.311 › 写入完成
+14:04:40.599 › z4kru720d4g00000 onTimeout says nothing
+14:04:42.300 › 写入完成
+14:04:45.358 › 写入完成
+14:04:45.636 › z4kru720d4g00000 onTimeout says nothing
+14:04:48.333 › 写入完成
+14:04:50.771 › z4kru720d4g00000 onTimeout says nothing
+14:04:51.287 › 写入完成
+14:04:54.314 › 写入完成
+14:04:55.884 › z4kru720d4g00000 onTimeout says nothing
+14:04:56.735 › 写入完成
+14:04:56.870 › 写入完成
+14:04:57.290 › 写入完成
+14:04:57.432 › 写入完成
+14:05:00.285 › 写入完成
+14:05:03.378 › 写入完成
+14:05:06.102 › z4kru720d4g00000 onTimeout says nothing
+14:05:06.304 › 写入完成
+14:05:09.430 › 写入完成
+14:05:11.145 › z4kru720d4g00000 onTimeout says nothing
+14:05:12.389 › 写入完成
+14:05:15.359 › 写入完成
+14:05:16.274 › z4kru720d4g00000 onTimeout says nothing
+14:05:18.301 › 写入完成
+14:05:21.290 › 写入完成
+14:05:21.306 › z4kru720d4g00000 onTimeout says nothing
+14:05:24.368 › 写入完成
+14:05:26.350 › z4kru720d4g00000 onTimeout says nothing
+14:05:27.343 › 写入完成
+14:05:30.296 › 写入完成
+14:05:31.576 › z4kru720d4g00000 onTimeout says nothing
+14:05:32.998 › 写入完成
+14:05:33.180 › 写入完成
+14:05:33.295 › 写入完成
+14:05:33.554 › 写入完成
+14:05:36.371 › 写入完成
+14:05:39.321 › 写入完成
+14:05:41.765 › z4kru720d4g00000 onTimeout says nothing
+14:05:42.392 › 写入完成
+14:05:45.366 › 写入完成
+14:05:46.884 › z4kru720d4g00000 onTimeout says nothing
+14:05:48.336 › 写入完成
+14:05:51.301 › 写入完成
+14:05:51.916 › z4kru720d4g00000 onTimeout says nothing
+14:05:54.313 › 写入完成
+14:05:56.947 › z4kru720d4g00000 onTimeout says nothing
+14:05:57.289 › 写入完成
+14:06:00.293 › 写入完成
+14:06:02.038 › z4kru720d4g00000 onTimeout says nothing
+14:06:03.386 › 写入完成
+14:06:06.461 › 写入完成
+14:06:07.157 › z4kru720d4g00000 onTimeout says nothing
+14:06:09.331 › 写入完成
+14:06:11.086 › 写入完成
+14:06:11.395 › 写入完成
+14:06:12.398 › 写入完成
+14:06:15.373 › 写入完成
+14:06:17.299 › z4kru720d4g00000 onTimeout says nothing
+14:06:18.334 › 写入完成
+14:06:20.205 › 写入完成
+14:06:20.382 › 写入完成
+14:06:20.736 › 写入完成
+14:06:21.304 › 写入完成
+14:06:24.374 › 写入完成
+14:06:27.350 › 写入完成
+14:06:27.434 › z4kru720d4g00000 onTimeout says nothing
+14:06:30.293 › 写入完成
+14:06:32.551 › z4kru720d4g00000 onTimeout says nothing
+14:06:33.393 › 写入完成
+14:06:36.358 › 写入完成
+14:06:37.582 › z4kru720d4g00000 onTimeout says nothing
+14:06:39.342 › 写入完成
+14:06:42.293 › 写入完成
+14:06:42.693 › z4kru720d4g00000 onTimeout says nothing
+14:06:45.319 › 写入完成
+14:06:47.732 › z4kru720d4g00000 onTimeout says nothing
+14:06:48.340 › 写入完成
+14:06:51.295 › 写入完成
+14:06:52.763 › z4kru720d4g00000 onTimeout says nothing
+14:06:54.316 › 写入完成
+14:06:57.306 › 写入完成
+14:06:57.841 › z4kru720d4g00000 onTimeout says nothing
+14:07:00.293 › 写入完成
+14:07:02.892 › z4kru720d4g00000 onTimeout says nothing
+14:07:03.393 › 写入完成
+14:07:06.364 › 写入完成
+14:07:07.986 › z4kru720d4g00000 onTimeout says nothing
+14:07:09.336 › 写入完成
+14:07:12.302 › 写入完成
+14:07:13.107 › z4kru720d4g00000 onTimeout says nothing
+14:07:15.474 › 写入完成
+14:07:18.226 › z4kru720d4g00000 onTimeout says nothing
+14:07:18.455 › 写入完成
+14:07:21.311 › 写入完成
+14:07:23.379 › z4kru720d4g00000 onTimeout says nothing
+14:07:24.315 › 写入完成
+14:07:27.308 › 写入完成
+14:07:28.476 › z4kru720d4g00000 onTimeout says nothing
+14:07:30.300 › 写入完成
+14:07:33.300 › 写入完成
+14:07:33.535 › z4kru720d4g00000 onTimeout says nothing
+14:07:36.317 › 写入完成
+14:07:38.602 › z4kru720d4g00000 onTimeout says nothing
+14:07:39.359 › 写入完成
+14:07:42.407 › 写入完成
+14:07:43.644 › z4kru720d4g00000 onTimeout says nothing
+14:07:45.336 › 写入完成
+14:07:48.345 › 写入完成
+14:07:48.745 › z4kru720d4g00000 onTimeout says nothing
+14:07:51.296 › 写入完成
+14:07:53.759 › z4kru720d4g00000 onTimeout says nothing
+14:07:54.299 › 写入完成
+14:07:57.310 › 写入完成
+14:07:58.882 › z4kru720d4g00000 onTimeout says nothing
+14:08:00.291 › 写入完成
+14:08:03.397 › 写入完成
+14:08:04.005 › z4kru720d4g00000 onTimeout says nothing
+14:08:06.370 › 写入完成
+14:08:09.034 › z4kru720d4g00000 onTimeout says nothing
+14:08:09.285 › 写入完成
+14:08:12.307 › 写入完成
+14:08:14.069 › z4kru720d4g00000 onTimeout says nothing
+14:08:15.429 › 写入完成
+14:08:15.846 › 写入完成
+14:08:18.348 › 写入完成
+14:08:21.316 › 写入完成
+14:08:23.277 › 写入完成
+14:08:23.588 › 写入完成
+14:08:23.912 › 写入完成
+14:08:24.394 › 写入完成
+14:08:27.070 › 写入完成
+14:08:27.290 › 写入完成
+14:08:27.668 › 写入完成
+14:08:30.332 › 写入完成
+14:08:33.299 › 写入完成
+14:08:34.415 › z4kru720d4g00000 onTimeout says nothing
+14:08:36.373 › 写入完成
+14:08:39.343 › 写入完成
+14:08:39.449 › z4kru720d4g00000 onTimeout says nothing
+14:08:42.317 › 写入完成
+14:08:44.467 › z4kru720d4g00000 onTimeout says nothing
+14:08:45.306 › 写入完成
+14:08:48.356 › 写入完成
+14:08:49.563 › z4kru720d4g00000 onTimeout says nothing
+14:08:51.292 › 写入完成
+14:08:54.397 › 写入完成
+14:08:54.588 › z4kru720d4g00000 onTimeout says nothing
+14:08:57.467 › 写入完成
+14:08:59.712 › z4kru720d4g00000 onTimeout says nothing
+14:09:00.291 › 写入完成
+14:09:03.408 › 写入完成
+14:09:04.729 › z4kru720d4g00000 onTimeout says nothing
+14:09:06.373 › 写入完成
+14:09:09.348 › 写入完成
+14:09:09.845 › z4kru720d4g00000 onTimeout says nothing
+14:09:12.294 › 写入完成
+14:09:14.864 › z4kru720d4g00000 onTimeout says nothing
+14:09:15.383 › 写入完成
+14:09:18.353 › 写入完成
+14:09:19.978 › z4kru720d4g00000 onTimeout says nothing
+14:09:21.317 › 写入完成
+14:09:24.397 › 写入完成
+14:09:24.999 › z4kru720d4g00000 onTimeout says nothing
+14:09:27.365 › 写入完成
+14:09:30.116 › z4kru720d4g00000 onTimeout says nothing
+14:09:30.297 › 写入完成
+14:09:33.409 › 写入完成
+14:09:35.134 › z4kru720d4g00000 onTimeout says nothing
+14:09:36.485 › 写入完成
+14:09:39.352 › 写入完成
+14:09:40.252 › z4kru720d4g00000 onTimeout says nothing
+14:09:42.317 › 写入完成
+14:09:45.268 › z4kru720d4g00000 onTimeout says nothing
+14:09:45.393 › 写入完成
+14:09:48.359 › 写入完成
+14:09:50.290 › z4kru720d4g00000 onTimeout says nothing
+14:09:51.290 › 写入完成
+14:09:54.401 › 写入完成
+14:09:55.313 › z4kru720d4g00000 onTimeout says nothing
+14:09:57.369 › 写入完成
+14:10:00.284 › 写入完成
+14:10:00.432 › z4kru720d4g00000 onTimeout says nothing
+14:10:03.318 › 写入完成
+14:10:05.449 › z4kru720d4g00000 onTimeout says nothing
+14:10:06.383 › 写入完成
+14:10:09.348 › 写入完成
+14:10:10.565 › z4kru720d4g00000 onTimeout says nothing
+14:10:12.350 › 写入完成
+14:10:15.396 › 写入完成
+14:10:15.671 › z4kru720d4g00000 onTimeout says nothing
+14:10:18.363 › 写入完成
+14:10:20.700 › z4kru720d4g00000 onTimeout says nothing
+14:10:21.353 › 写入完成
+14:10:24.415 › 写入完成
+14:10:25.813 › z4kru720d4g00000 onTimeout says nothing
+14:10:27.375 › 写入完成
+14:10:30.290 › 写入完成
+14:10:30.982 › z4kru720d4g00000 onTimeout says nothing
+14:10:33.353 › 写入完成
+14:10:36.107 › z4kru720d4g00000 onTimeout says nothing
+14:10:36.292 › 写入完成
+14:10:39.354 › 写入完成
+14:10:41.182 › z4kru720d4g00000 onTimeout says nothing
+14:10:42.433 › 写入完成
+14:10:42.740 › 写入完成
+14:10:42.950 › 写入完成
+14:10:43.498 › 写入完成
+14:10:45.396 › 写入完成
+14:10:48.368 › 写入完成
+14:10:51.288 › 写入完成
+14:10:51.419 › z4kru720d4g00000 onTimeout says nothing
+14:10:54.320 › 写入完成
+14:10:56.545 › z4kru720d4g00000 onTimeout says nothing
+14:10:57.309 › 写入完成
+14:11:00.296 › 写入完成
+14:11:01.660 › z4kru720d4g00000 onTimeout says nothing
+14:11:03.314 › 写入完成
+14:11:06.393 › 写入完成
+14:11:06.782 › z4kru720d4g00000 onTimeout says nothing
+14:11:09.364 › 写入完成
+14:11:11.904 › z4kru720d4g00000 onTimeout says nothing
+14:11:12.334 › 写入完成
+14:11:15.400 › 写入完成
+14:11:18.366 › 写入完成
+14:11:21.302 › 写入完成
+14:11:22.041 › z4kru720d4g00000 onTimeout says nothing
+14:11:24.315 › 写入完成
+14:11:27.294 › 写入完成
+14:11:30.297 › 写入完成
+14:11:32.109 › z4kru720d4g00000 onTimeout says nothing
+14:11:33.328 › 写入完成
+14:11:36.394 › 写入完成
+14:11:37.194 › z4kru720d4g00000 onTimeout says nothing
+14:11:39.364 › 写入完成
+14:11:42.317 › z4kru720d4g00000 onTimeout says nothing
+14:11:42.333 › 写入完成
+14:11:45.404 › 写入完成
+14:11:47.336 › z4kru720d4g00000 onTimeout says nothing
+14:11:48.479 › 写入完成
+14:11:51.344 › 写入完成
+14:11:52.454 › z4kru720d4g00000 onTimeout says nothing
+14:11:54.312 › 写入完成
+14:11:57.323 › 写入完成
+14:11:57.584 › z4kru720d4g00000 onTimeout says nothing
+14:12:00.285 › 写入完成
+14:12:02.684 › z4kru720d4g00000 onTimeout says nothing
+14:12:03.333 › 写入完成
+14:12:06.395 › 写入完成
+14:12:07.816 › z4kru720d4g00000 onTimeout says nothing
+14:12:09.368 › 写入完成
+14:12:12.343 › 写入完成
+14:12:12.912 › z4kru720d4g00000 onTimeout says nothing
+14:12:15.301 › 写入完成
+14:12:18.058 › z4kru720d4g00000 onTimeout says nothing
+14:12:18.295 › 写入完成
+14:12:21.310 › 写入完成
+14:12:23.173 › z4kru720d4g00000 onTimeout says nothing
+14:12:24.320 › 写入完成
+14:12:27.388 › 写入完成
+14:12:28.245 › z4kru720d4g00000 onTimeout says nothing
+14:12:30.290 › 写入完成
+14:12:33.275 › z4kru720d4g00000 onTimeout says nothing
+14:12:33.330 › 写入完成
+14:12:36.402 › 写入完成
+14:12:38.295 › z4kru720d4g00000 onTimeout says nothing
+14:12:39.308 › 写入完成
+14:12:42.346 › 写入完成
+14:12:43.345 › z4kru720d4g00000 onTimeout says nothing
+14:12:45.412 › 写入完成
+14:12:48.383 › 写入完成
+14:12:48.464 › z4kru720d4g00000 onTimeout says nothing
+14:12:51.289 › 写入完成
+14:12:53.587 › z4kru720d4g00000 onTimeout says nothing
+14:12:54.321 › 写入完成
+14:12:57.295 › 写入完成
+14:12:58.708 › z4kru720d4g00000 onTimeout says nothing
+14:13:00.297 › 写入完成
+14:13:03.433 › 写入完成
+14:13:03.827 › z4kru720d4g00000 onTimeout says nothing
+14:13:06.404 › 写入完成
+14:13:08.951 › z4kru720d4g00000 onTimeout says nothing
+14:13:09.297 › 写入完成
+14:13:12.344 › 写入完成
+14:13:14.009 › z4kru720d4g00000 onTimeout says nothing
+14:13:15.309 › 写入完成
+14:13:18.385 › 写入完成
+14:13:19.082 › z4kru720d4g00000 onTimeout says nothing
+14:13:21.303 › 写入完成
+14:13:24.119 › z4kru720d4g00000 onTimeout says nothing
+14:13:24.326 › 写入完成
+14:13:27.394 › 写入完成
+14:13:29.219 › z4kru720d4g00000 onTimeout says nothing
+14:13:30.285 › 写入完成
+14:13:33.339 › 写入完成
+14:13:34.344 › z4kru720d4g00000 onTimeout says nothing
+14:13:36.300 › 写入完成
+14:13:39.372 › 写入完成
+14:13:39.462 › z4kru720d4g00000 onTimeout says nothing
+14:13:42.345 › 写入完成
+14:13:44.581 › z4kru720d4g00000 onTimeout says nothing
+14:13:45.418 › 写入完成
+14:13:48.388 › 写入完成
+14:13:49.698 › z4kru720d4g00000 onTimeout says nothing
+14:13:51.294 › 写入完成
+14:13:54.328 › 写入完成
+14:13:54.824 › z4kru720d4g00000 onTimeout says nothing
+14:13:57.307 › 写入完成
+14:13:59.944 › z4kru720d4g00000 onTimeout says nothing
+14:14:00.283 › 写入完成
+14:14:03.345 › 写入完成
+14:14:04.965 › z4kru720d4g00000 onTimeout says nothing
+14:14:06.412 › 写入完成
+14:14:09.380 › 写入完成
+14:14:10.078 › z4kru720d4g00000 onTimeout says nothing
+14:14:12.345 › 写入完成
+14:14:15.094 › z4kru720d4g00000 onTimeout says nothing
+14:14:15.316 › 写入完成
+14:14:18.490 › 写入完成
+14:14:20.219 › z4kru720d4g00000 onTimeout says nothing
+14:14:21.307 › 写入完成
+14:14:24.339 › 写入完成
+14:14:25.241 › z4kru720d4g00000 onTimeout says nothing
+14:14:27.403 › 写入完成
+14:14:30.289 › 写入完成
+14:14:30.353 › z4kru720d4g00000 onTimeout says nothing
+14:14:33.345 › 写入完成
+14:14:35.379 › z4kru720d4g00000 onTimeout says nothing
+14:14:36.310 › 写入完成
+14:14:39.385 › 写入完成
+14:14:40.493 › z4kru720d4g00000 onTimeout says nothing
+14:14:42.351 › 写入完成
+14:14:45.330 › 写入完成
+14:14:48.394 › 写入完成
+14:14:50.632 › z4kru720d4g00000 onTimeout says nothing
+14:14:51.296 › 写入完成
+14:14:54.335 › 写入完成
+14:14:55.653 › z4kru720d4g00000 onTimeout says nothing
+14:14:57.403 › 写入完成
+14:15:00.292 › 写入完成
+14:15:00.768 › z4kru720d4g00000 onTimeout says nothing
+14:15:03.353 › 写入完成
+14:15:05.889 › z4kru720d4g00000 onTimeout says nothing
+14:15:06.316 › 写入完成
+14:15:09.339 › 写入完成
+14:15:10.927 › z4kru720d4g00000 onTimeout says nothing
+14:15:12.352 › 写入完成
+14:15:15.329 › 写入完成
+14:15:16.028 › z4kru720d4g00000 onTimeout says nothing
+14:15:18.394 › 写入完成
+14:15:21.060 › z4kru720d4g00000 onTimeout says nothing
+14:15:21.294 › 写入完成
+14:15:24.339 › 写入完成
+14:15:26.082 › z4kru720d4g00000 onTimeout says nothing
+14:15:27.290 › 写入完成
+14:15:30.298 › 写入完成
+14:15:31.182 › z4kru720d4g00000 onTimeout says nothing
+14:15:33.344 › 写入完成
+14:15:36.202 › z4kru720d4g00000 onTimeout says nothing
+14:15:36.333 › 写入完成
+14:15:39.389 › 写入完成
+14:15:41.219 › z4kru720d4g00000 onTimeout says nothing
+14:15:42.356 › 写入完成
+14:15:45.327 › 写入完成
+14:15:46.336 › z4kru720d4g00000 onTimeout says nothing
+14:15:48.400 › 写入完成
+14:15:51.294 › 写入完成
+14:15:51.453 › z4kru720d4g00000 onTimeout says nothing
+14:15:54.341 › 写入完成
+14:15:56.582 › z4kru720d4g00000 onTimeout says nothing
+14:15:57.316 › 写入完成
+14:16:00.286 › 写入完成
+14:16:01.696 › z4kru720d4g00000 onTimeout says nothing
+14:16:03.346 › 写入完成
+14:16:06.335 › 写入完成
+14:16:06.813 › z4kru720d4g00000 onTimeout says nothing
+14:16:09.305 › 写入完成
+14:16:11.851 › z4kru720d4g00000 onTimeout says nothing
+14:16:12.365 › 写入完成
+14:16:15.331 › 写入完成
+14:16:17.061 › 写入完成
+14:16:18.296 › 写入完成
+14:16:20.444 › 写入完成
+14:16:21.316 › 写入完成
+14:16:21.972 › z4kru720d4g00000 onTimeout says nothing
+14:16:24.345 › 写入完成
+14:16:24.591 › 写入完成
+14:16:26.254 › 写入完成
+14:16:27.300 › 写入完成
+14:16:29.264 › 写入完成
+14:16:30.282 › 写入完成
+14:16:33.349 › 写入完成
+14:16:36.332 › 写入完成
+14:16:39.395 › 写入完成
+14:16:42.373 › 写入完成
+14:16:43.794 › 写入完成
+14:16:44.928 › 写入完成
+14:16:45.297 › 写入完成
+14:16:46.112 › 写入完成
+14:16:46.251 › 写入完成
+14:16:46.488 › 写入完成
+14:16:47.283 › 写入完成
+14:16:47.433 › 写入完成
+14:16:47.893 › 写入完成
+14:16:48.408 › 写入完成
+14:16:51.288 › 写入完成
+14:16:54.350 › 写入完成
+14:16:55.968 › 写入完成
+14:16:57.319 › 写入完成
+14:16:57.806 › device_manager close
+14:17:00.290 › 写入完成
+14:17:03.358 › 写入完成
+14:17:06.338 › 写入完成
+14:17:07.607 › --closeManagerWin--- {}

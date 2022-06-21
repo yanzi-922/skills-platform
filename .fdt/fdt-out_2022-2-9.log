@@ -1,0 +1,290 @@
+16:51:52.751 › start http://localhost:9222
+16:51:52.772 › listenDevtoolMsg 已经创建监听事件
+16:51:52.964 › initStats true
+16:51:54.866 › 当前本机Node版本：v14.17.0
+16:51:54.867 › apiServer started on 9001
+16:51:54.868 › wsServer started on 127.0.0.1:9002
+16:51:54.878 › install `vue-devtools` success
+
+16:51:54.983 › referer null
+16:51:54.983 › configRoot /fdt/httprequest/log/vue.config.js
+16:51:54.984 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.1.3 ios/3988 (iPhone SE 2G; iOS 13.4.1; zh_CN; iPhone12,8; S1)',
+    'Fdt-Uid': 'ae80e87a449fa397ce731faf2f16143d',
+    'Fdt-Token': 'F8D905CC-B696-7E16-7465-6647E7CCAF8E',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+16:51:55.000 › 写入完成
+16:51:55.081 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1644396715,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Wed, 09 Feb 2022 08:51:55 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.1.3 ios/3988 (iPhone SE 2G; iOS 13.4.1; zh_CN; iPhone12,8; S1)',
+      'Fdt-Uid': 'ae80e87a449fa397ce731faf2f16143d',
+      'Fdt-Token': 'F8D905CC-B696-7E16-7465-6647E7CCAF8E',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+16:51:55.087 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252128
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+16:51:55.319 › 写入完成
+16:51:56.049 › did-finish-load
+16:51:56.077 › 写入完成
+16:51:59.931 › b6wn1fkdtfs00000 onTimeout says nothing
+16:51:59.971 › 50489x7fz4s00000 onTimeout says nothing
+16:52:57.132 › 写入完成
+16:53:02.040 › gt8styl5nps00000 onTimeout says nothing
+16:53:57.837 › 写入完成
+16:54:02.739 › 7k0bcaa59o000000 onTimeout says nothing
+16:55:52.173 › 写入完成
+16:55:57.073 › hbwbl2dchfk00000 onTimeout says nothing
+16:56:52.840 › 写入完成
+16:56:57.732 › xubkoi59n8w00000 onTimeout says nothing
+16:58:35.004 › 写入完成
+16:58:39.907 › 9mgs8iadlw400000 onTimeout says nothing
+16:59:43.825 › 写入完成
+16:59:48.725 › 162jojc91fwg00000 onTimeout says nothing
+17:01:33.495 › 写入完成
+17:01:38.396 › 7nu6sr4ap3k00000 onTimeout says nothing
+17:03:17.176 › 写入完成
+17:03:22.080 › yf270tyf0rk00000 onTimeout says nothing
+17:04:17.756 › 写入完成
+17:04:22.657 › 14cg3xfb9ybg00000 onTimeout says nothing
+17:05:54.986 › 写入完成
+17:05:59.887 › xnobxrzupc000000 onTimeout says nothing
+17:06:55.837 › 写入完成
+17:07:00.736 › 2uehhpgwaai00000 onTimeout says nothing
+17:08:27.166 › 写入完成
+17:08:32.068 › go34ecjckm800000 onTimeout says nothing
+17:09:27.813 › 写入完成
+17:09:32.748 › hreay0g6bnk00000 onTimeout says nothing
+17:11:10.603 › 写入完成
+17:11:15.508 › 10dpg037lxz400000 onTimeout says nothing
+17:12:51.168 › 写入完成
+17:12:56.069 › 16x50fb63iww00000 onTimeout says nothing
+17:13:51.784 › 写入完成
+17:13:56.686 › b9nmwth4vb40000 onTimeout says nothing
+17:15:36.514 › 写入完成
+17:15:41.411 › vqacpebs02o00000 onTimeout says nothing
+17:17:17.079 › 写入完成
+17:17:21.976 › eewoz0gw1ps00000 onTimeout says nothing
+17:18:28.808 › 写入完成
+17:18:33.710 › 92n17drppoo00000 onTimeout says nothing
+17:20:10.509 › 写入完成
+17:20:15.406 › o77vs8zbidc00000 onTimeout says nothing
+17:21:56.550 › 写入完成
+17:22:01.527 › thmu2vj05bk00000 onTimeout says nothing
+17:23:51.166 › 写入完成
+17:23:56.072 › 107hsmne9e4000000 onTimeout says nothing
+17:24:51.615 › 写入完成
+17:24:56.514 › guv5eoyejcw00000 onTimeout says nothing
+17:26:41.161 › 写入完成
+17:26:46.059 › 17ugymm1g1k000000 onTimeout says nothing
+17:27:41.930 › 写入完成
+17:27:46.834 › 9qtldgb5ln800000 onTimeout says nothing
+17:29:38.173 › 写入完成
+17:29:43.078 › sjzfbaj3j0g00000 onTimeout says nothing
+17:30:38.815 › 写入完成
+17:30:43.717 › 6i79fdqb4oo00000 onTimeout says nothing
+17:32:39.170 › 写入完成
+17:32:44.064 › uhz9by62t3k00000 onTimeout says nothing
+17:33:39.792 › 写入完成
+17:33:44.694 › rysd3huuub400000 onTimeout says nothing
+17:35:38.164 › 写入完成
+17:35:43.067 › sb4hmnfj53k00000 onTimeout says nothing
+17:36:38.878 › 写入完成
+17:36:43.780 › 6dfvz2ocmo400000 onTimeout says nothing
+17:38:18.510 › 写入完成
+17:38:23.414 › zq5yybjysuo00000 onTimeout says nothing
+17:40:14.171 › 写入完成
+17:40:19.073 › 7j5gczhusdw00000 onTimeout says nothing
+17:41:14.820 › 写入完成
+17:41:19.722 › 8zx5r8dgs4000000 onTimeout says nothing
+17:42:56.684 › 写入完成
+17:43:01.584 › 16kpqe44nxs000000 onTimeout says nothing
+17:44:54.102 › 写入完成
+17:44:59.005 › yx136eopzc000000 onTimeout says nothing
+17:45:57.770 › 写入完成
+17:46:02.668 › 12qh3n5fi5ww00000 onTimeout says nothing
+17:47:54.518 › 写入完成
+17:47:59.419 › 5s7uutz0fx400000 onTimeout says nothing
+17:49:53.118 › 写入完成
+17:49:58.022 › 105azub0xto000000 onTimeout says nothing
+17:50:53.884 › 写入完成
+17:50:58.783 › dxvfe929bew0000 onTimeout says nothing
+17:52:39.854 › 写入完成
+17:52:44.754 › whxweg0uvww00000 onTimeout says nothing
+17:53:55.502 › 写入完成
+17:54:00.405 › 18dvay44uc3k00000 onTimeout says nothing
+17:55:41.650 › 写入完成
+17:55:46.551 › pktdkeax5c000000 onTimeout says nothing
+17:57:23.125 › 写入完成
+17:57:28.027 › vcpuyh2fxlc00000 onTimeout says nothing
+17:58:23.515 › 写入完成
+17:58:28.412 › hhdvnli351k00000 onTimeout says nothing
+18:00:15.114 › 写入完成
+18:00:20.016 › 5xy0hn67zxs00000 onTimeout says nothing
+18:01:16.724 › 写入完成
+18:01:21.627 › 1pi6wo8hg4sg0000 onTimeout says nothing
+18:03:11.104 › 写入完成
+18:03:16.033 › kc7n483c9i800000 onTimeout says nothing
+18:04:11.830 › 写入完成
+18:04:16.729 › pck7skk57k000000 onTimeout says nothing
+18:05:48.515 › 写入完成
+18:05:53.415 › cbod580eyz400000 onTimeout says nothing
+18:07:27.227 › 写入完成
+18:07:32.132 › lkuseaatfsg00000 onTimeout says nothing
+18:08:27.831 › 写入完成
+18:08:32.733 › 12fh2t16seq800000 onTimeout says nothing
+18:10:13.981 › 写入完成
+18:10:18.887 › acrxm6qhzb400000 onTimeout says nothing
+18:11:16.861 › 写入完成
+18:11:21.760 › h4z0xkh38d400000 onTimeout says nothing
+18:13:04.205 › 写入完成
+18:13:09.104 › 10rclkx8kse800000 onTimeout says nothing
+18:14:04.841 › 写入完成
+18:14:09.739 › wxm0eidxzsw00000 onTimeout says nothing
+18:15:38.116 › 写入完成
+18:15:43.015 › 68ekz76o5k000000 onTimeout says nothing
+18:16:40.816 › 写入完成
+18:16:45.716 › 101rcdjkq21s00000 onTimeout says nothing
+18:18:40.213 › 写入完成
+18:18:45.113 › aswxk7kxoa800000 onTimeout says nothing
+18:19:40.807 › 写入完成
+18:19:45.710 › xhdlf3kwkcg00000 onTimeout says nothing
+18:21:27.201 › 写入完成
+18:21:32.154 › 15h3glsiixs000000 onTimeout says nothing
+18:22:27.843 › 写入完成
+18:22:32.761 › fg933ol23bc00000 onTimeout says nothing
+18:24:22.148 › 写入完成
+18:24:27.055 › 6m5nf3q4io000000 onTimeout says nothing
+18:25:23.831 › 写入完成
+18:25:28.727 › 1091lexfrr3400000 onTimeout says nothing
+18:27:04.174 › 写入完成
+18:27:09.073 › 1x42hrvmw1gg0000 onTimeout says nothing
+18:28:04.816 › 写入完成
+18:28:09.715 › za15plwc9qo00000 onTimeout says nothing
+18:29:53.144 › 写入完成
+18:29:58.044 › 11lqenuhvi8000000 onTimeout says nothing
+18:30:55.837 › 写入完成
+18:31:00.738 › p6ebnf3ztdc00000 onTimeout says nothing
+18:32:40.134 › 写入完成
+18:32:45.039 › zah08yoeto000000 onTimeout says nothing
+18:33:43.510 › 写入完成
+18:33:48.409 › 9gnpxyz46ns00000 onTimeout says nothing
+18:35:29.135 › 写入完成
+18:35:34.036 › 17sidd2qn72800000 onTimeout says nothing
+18:36:31.586 › 写入完成
+18:36:36.488 › 142qb4pdqk8000000 onTimeout says nothing
+18:38:19.172 › 写入完成
+18:38:24.073 › 1925f93jcidc00000 onTimeout says nothing
+18:39:19.883 › 写入完成
+18:39:24.784 › 10gsq4zymw5c00000 onTimeout says nothing
+18:41:06.181 › 写入完成
+18:41:11.082 › ota7b925pls00000 onTimeout says nothing
+18:42:07.000 › 写入完成
+18:42:11.908 › i2zrkz3bmgg00000 onTimeout says nothing
+18:43:07.839 › 写入完成
+18:43:12.741 › 6ox7h9dy2mo00000 onTimeout says nothing
+18:44:44.168 › 写入完成
+18:44:49.071 › 3sh0c9rkcao00000 onTimeout says nothing
+18:45:44.841 › 写入完成
+18:45:49.741 › u9m0ch4klsg00000 onTimeout says nothing
+18:47:20.830 › 写入完成
+18:47:25.728 › 5o4citqpllw00000 onTimeout says nothing
+18:49:08.508 › 写入完成
+18:49:13.425 › 17hjdl9zxvuo00000 onTimeout says nothing
+18:50:51.967 › 写入完成
+18:50:56.864 › cfg0gbs28lc00000 onTimeout says nothing
+18:52:06.269 › 写入完成
+18:52:11.172 › 13shyij1j82o00000 onTimeout says nothing
+18:53:07.009 › 写入完成
+18:53:11.908 › rd0g6zcv5og00000 onTimeout says nothing
+18:54:07.839 › 写入完成
+18:54:12.739 › knc2iarvks000000 onTimeout says nothing
+18:55:40.986 › 写入完成
+18:55:45.889 › wzn7phsx4ds00000 onTimeout says nothing
+18:56:41.512 › 写入完成
+18:56:46.410 › 1747npni0o6800000 onTimeout says nothing
+18:58:30.198 › 写入完成
+18:58:35.103 › 6sie9c6nzgw00000 onTimeout says nothing
+18:59:30.781 › 写入完成
+18:59:35.685 › b0yewegztb400000 onTimeout says nothing
+19:01:10.153 › 写入完成
+19:01:15.057 › g16r7h6fops00000 onTimeout says nothing
+19:02:11.002 › 写入完成
+19:02:15.904 › xtsn985g7uo00000 onTimeout says nothing
+19:03:11.847 › 写入完成
+19:03:16.744 › 547rt1p4b5c00000 onTimeout says nothing
+19:04:56.997 › 写入完成
+19:05:01.900 › mzhbyj1hcuo00000 onTimeout says nothing
+19:06:13.809 › 写入完成
+19:06:18.711 › qege1rx3wds00000 onTimeout says nothing
+19:07:53.102 › 写入完成
+19:07:58.017 › k1t466kltsw00000 onTimeout says nothing
+19:08:56.813 › 写入完成
+19:09:01.712 › rbzzug6aueo00000 onTimeout says nothing
+19:10:51.135 › 写入完成
+19:10:56.039 › b4lrdpk79mg00000 onTimeout says nothing
+19:11:54.504 › 写入完成
+19:11:55.495 › --closeManagerWin--- {}

@@ -1,0 +1,466 @@
+11:41:17.256 › start http://localhost:9222
+11:41:17.291 › listenDevtoolMsg 已经创建监听事件
+11:41:17.429 › initStats true
+11:41:19.232 › 当前本机Node版本：v14.17.0
+11:41:19.232 › apiServer started on 9001
+11:41:19.233 › wsServer started on 127.0.0.1:9002
+11:41:19.245 › install `vue-devtools` success
+
+11:41:19.366 › 写入完成
+11:41:19.383 › referer null
+11:41:19.383 › configRoot /fdt/httprequest/log/vue.config.js
+11:41:19.383 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.1.3_im_refactor_25063_64 Android/8008 (Mi 10; Android 10; Gapps 1; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+    'Fdt-Token': '46432A79-BA90-E955-74C1-F275A3977520',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+11:41:19.487 › 写入完成
+11:41:19.514 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1640662879,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Tue, 28 Dec 2021 03:41:19 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.1.3_im_refactor_25063_64 Android/8008 (Mi 10; Android 10; Gapps 1; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+      'Fdt-Token': '46432A79-BA90-E955-74C1-F275A3977520',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+11:41:19.525 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+11:41:19.668 › 写入完成
+11:41:20.265 › did-finish-load
+11:41:20.280 › 写入完成
+11:41:24.335 › 6bh4zpsun5c00000 onTimeout says nothing
+11:41:24.336 › 6yf9jwqdifw0000 onTimeout says nothing
+11:41:29.800 › 授权登录成功
+11:41:29.822 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+11:41:29.965 › 写入完成
+11:41:30.156 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+11:41:30.156 › stdout 安装/更新准备就绪..
+11:41:30.166 › checkInnerNetwork 10.92.120.187
+11:41:30.174 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+11:41:30.199 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+11:41:30.201 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+11:41:30.268 › on:update.ready null
+11:41:30.272 › Checking for update
+11:41:30.276 › requestCookie {}
+11:41:30.276 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+11:41:30.303 › requestCookie {}
+11:41:30.303 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+11:41:30.308 › requestCookie {}
+11:41:30.308 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+11:41:30.312 › requestCookie {}
+11:41:30.313 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+11:41:30.414 › 写入完成
+11:41:30.559 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+11:41:30.560 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+11:41:30.597 › did-finish-load
+11:41:30.662 › 写入完成
+11:41:31.898 › 写入完成
+11:41:35.352 › 2var7d73vg800000 onTimeout says nothing
+11:41:35.355 › gx7e5ieu9c000000 onTimeout says nothing
+11:41:36.833 › device_manager create
+11:41:36.938 › 写入完成
+11:41:37.445 › 写入完成
+11:41:37.598 › 写入完成
+11:41:37.676 › did-finish-load
+11:41:42.736 › 写入完成
+11:41:42.987 › 写入完成
+11:41:43.729 › 写入完成
+11:41:44.162 › 写入完成
+11:41:45.762 › 写入完成
+11:41:45.878 › 写入完成
+11:41:47.794 › 14xi3g1khekg00000 onTimeout says nothing
+11:41:48.738 › 写入完成
+11:41:51.809 › 写入完成
+11:41:54.711 › 写入完成
+11:41:57.769 › 写入完成
+11:41:58.019 › 写入完成
+11:41:58.733 › 写入完成
+11:41:59.011 › 写入完成
+11:41:59.641 › 写入完成
+11:42:00.804 › 写入完成
+11:42:02.563 › 写入完成
+11:42:04.021 › 写入完成
+11:42:06.964 › 写入完成
+11:42:09.095 › 写入完成
+11:42:09.259 › 写入完成
+11:42:09.524 › 写入完成
+11:42:09.823 › 写入完成
+11:42:10.169 › 写入完成
+11:42:10.919 › 写入完成
+11:42:11.142 › 写入完成
+11:42:11.338 › 写入完成
+11:42:12.739 › 写入完成
+11:42:14.313 › 写入完成
+11:42:15.889 › 写入完成
+11:42:16.190 › 写入完成
+11:42:16.847 › 写入完成
+11:42:18.790 › 写入完成
+11:42:19.740 › 真机bridges面板 又读取了文件
+11:42:19.834 › 写入完成
+11:42:20.005 › 写入完成
+11:42:20.157 › did-finish-load
+11:42:20.158 › did-finish-load
+11:42:20.158 › DevtoolsWin-opts.title ‎
+11:42:20.267 › 写入完成
+11:42:20.758 › 写入完成
+11:42:20.870 › 写入完成
+11:42:21.790 › 写入完成
+11:42:22.296 › 写入完成
+11:42:24.797 › 写入完成
+11:42:25.707 › 16d11sxbjk7400000 onTimeout says nothing
+11:42:26.023 › 写入完成
+11:42:27.175 › 写入完成
+11:42:27.863 › 写入完成
+11:42:28.051 › 写入完成
+11:42:28.403 › 写入完成
+11:42:28.635 › 写入完成
+11:42:28.832 › 写入完成
+11:42:28.997 › 写入完成
+11:42:30.806 › 写入完成
+11:42:33.872 › 写入完成
+11:42:36.807 › 写入完成
+11:42:39.294 › 写入完成
+11:42:39.799 › 写入完成
+11:42:40.206 › 写入完成
+11:42:40.414 › 写入完成
+11:42:41.028 › 写入完成
+11:42:41.909 › 写入完成
+11:42:42.286 › 写入完成
+11:42:43.548 › 写入完成
+11:42:43.692 › 写入完成
+11:42:45.376 › 写入完成
+11:42:45.979 › 96fp096grrk00000 onTimeout says nothing
+11:42:46.702 › 写入完成
+11:43:02.052 › 写入完成
+11:43:03.056 › 写入完成
+11:43:03.206 › 写入完成
+11:43:04.813 › 写入完成
+11:43:06.625 › 156lgu3dsyxs00000 onTimeout says nothing
+11:43:06.754 › 写入完成
+11:43:07.542 › 写入完成
+11:43:07.755 › 写入完成
+11:43:07.891 › 写入完成
+11:43:08.315 › 写入完成
+11:43:08.486 › 真机bridges面板 又读取了文件
+11:43:08.684 › 写入完成
+11:43:08.909 › did-finish-load
+11:43:08.909 › did-finish-load
+11:43:08.910 › DevtoolsWin-opts.title ‎
+11:43:09.014 › 写入完成
+11:43:09.750 › 写入完成
+11:43:10.053 › 写入完成
+11:43:10.770 › 写入完成
+11:43:11.633 › 写入完成
+11:43:13.830 › 写入完成
+11:43:14.649 › 4fe1h86a10800000 onTimeout says nothing
+11:43:16.768 › 写入完成
+11:43:19.784 › 96fp096grrk00000 onTimeout says nothing
+11:43:19.842 › 写入完成
+11:43:22.820 › 写入完成
+11:43:24.141 › 写入完成
+11:43:25.133 › 写入完成
+11:43:25.823 › 写入完成
+11:43:26.700 › 写入完成
+11:43:28.782 › 写入完成
+11:43:31.853 › 写入完成
+11:43:34.827 › 写入完成
+11:43:35.746 › 写入完成
+11:43:37.798 › 写入完成
+11:43:40.864 › 写入完成
+11:43:43.833 › 写入完成
+11:43:45.431 › 96fp096grrk00000 onTimeout says nothing
+11:43:46.750 › 写入完成
+11:43:49.758 › 写入完成
+11:43:50.455 › 96fp096grrk00000 onTimeout says nothing
+11:43:52.769 › 写入完成
+11:43:54.047 › 写入完成
+11:43:54.182 › 写入完成
+11:43:55.816 › 写入完成
+11:43:56.458 › 写入完成
+11:43:58.785 › 写入完成
+11:43:58.984 › 写入完成
+11:44:01.766 › 写入完成
+11:44:03.423 › 写入完成
+11:44:04.824 › 写入完成
+11:44:07.777 › 写入完成
+11:44:10.751 › 写入完成
+11:44:10.859 › 96fp096grrk00000 onTimeout says nothing
+11:44:13.836 › 写入完成
+11:44:15.973 › 96fp096grrk00000 onTimeout says nothing
+11:44:16.773 › 写入完成
+11:44:19.879 › 写入完成
+11:44:21.197 › 96fp096grrk00000 onTimeout says nothing
+11:44:22.850 › 写入完成
+11:44:25.802 › 写入完成
+11:44:26.421 › 96fp096grrk00000 onTimeout says nothing
+11:44:28.856 › 写入完成
+11:44:31.620 › 96fp096grrk00000 onTimeout says nothing
+11:44:31.933 › 写入完成
+11:44:34.920 › 写入完成
+11:44:36.827 › 96fp096grrk00000 onTimeout says nothing
+11:44:37.848 › 写入完成
+11:44:40.871 › 写入完成
+11:44:42.785 › 96fp096grrk00000 onTimeout says nothing
+11:44:43.849 › 写入完成
+11:44:46.932 › 写入完成
+11:44:48.025 › 96fp096grrk00000 onTimeout says nothing
+11:44:50.015 › 写入完成
+11:44:52.783 › 写入完成
+11:44:53.145 › 96fp096grrk00000 onTimeout says nothing
+11:44:55.843 › 写入完成
+11:44:58.230 › 96fp096grrk00000 onTimeout says nothing
+11:44:58.895 › 写入完成
+11:45:01.921 › 写入完成
+11:45:03.449 › 96fp096grrk00000 onTimeout says nothing
+11:45:04.832 › 写入完成
+11:45:07.944 › 写入完成
+11:45:08.860 › 96fp096grrk00000 onTimeout says nothing
+11:45:10.808 › 写入完成
+11:45:13.943 › 写入完成
+11:45:14.110 › 96fp096grrk00000 onTimeout says nothing
+11:45:16.857 › 写入完成
+11:45:19.429 › 96fp096grrk00000 onTimeout says nothing
+11:45:19.859 › 写入完成
+11:45:22.852 › 写入完成
+11:45:25.452 › 96fp096grrk00000 onTimeout says nothing
+11:45:25.804 › 写入完成
+11:45:28.865 › 写入完成
+11:45:30.671 › 96fp096grrk00000 onTimeout says nothing
+11:45:31.948 › 写入完成
+11:45:34.841 › 写入完成
+11:45:35.869 › 96fp096grrk00000 onTimeout says nothing
+11:45:37.816 › 写入完成
+11:45:40.888 › 写入完成
+11:45:41.204 › 96fp096grrk00000 onTimeout says nothing
+11:45:43.830 › 写入完成
+11:45:46.415 › 96fp096grrk00000 onTimeout says nothing
+11:45:46.817 › 写入完成
+11:45:49.749 › 写入完成
+11:45:51.472 › 96fp096grrk00000 onTimeout says nothing
+11:45:52.794 › 写入完成
+11:45:54.273 › 写入完成
+11:45:54.468 › 写入完成
+11:45:55.080 › 写入完成
+11:45:55.217 › 写入完成
+11:45:55.838 › 写入完成
+11:45:58.802 › 写入完成
+11:46:00.067 › 写入完成
+11:46:00.750 › 写入完成
+11:46:01.767 › 写入完成
+11:46:04.840 › 写入完成
+11:46:06.731 › 96fp096grrk00000 onTimeout says nothing
+11:46:07.973 › 写入完成
+11:46:08.201 › 写入完成
+11:46:09.554 › 写入完成
+11:46:10.750 › 写入完成
+11:46:11.302 › 写入完成
+11:46:12.237 › 写入完成
+11:46:12.481 › did-finish-load
+11:46:12.482 › did-finish-load
+11:46:12.482 › DevtoolsWin-opts.title ‎
+11:46:12.596 › 写入完成
+11:46:13.476 › 写入完成
+11:46:13.763 › 写入完成
+11:46:14.810 › 写入完成
+11:46:15.571 › 写入完成
+11:46:16.113 › jn8w9490z1400000 onTimeout says nothing
+11:46:16.752 › 写入完成
+11:46:19.796 › 写入完成
+11:46:22.862 › 写入完成
+11:46:24.694 › 写入完成
+11:46:25.775 › 写入完成
+11:46:28.811 › 写入完成
+11:46:31.239 › 4fe1h86a10800000 onTimeout says nothing
+11:46:31.772 › 写入完成
+11:46:34.845 › 写入完成
+11:46:36.279 › 4fe1h86a10800000 onTimeout says nothing
+11:46:37.768 › 写入完成
+11:46:40.785 › 写入完成
+11:46:41.380 › 4fe1h86a10800000 onTimeout says nothing
+11:46:43.853 › 写入完成
+11:46:46.588 › 4fe1h86a10800000 onTimeout says nothing
+11:46:46.838 › 写入完成
+11:46:49.804 › 写入完成
+11:46:51.742 › 4fe1h86a10800000 onTimeout says nothing
+11:46:52.881 › 写入完成
+11:46:55.796 › 写入完成
+11:46:56.855 › 4fe1h86a10800000 onTimeout says nothing
+11:46:58.843 › 写入完成
+11:47:01.817 › 写入完成
+11:47:02.078 › 4fe1h86a10800000 onTimeout says nothing
+11:47:04.810 › 写入完成
+11:47:07.359 › 4fe1h86a10800000 onTimeout says nothing
+11:47:07.817 › 写入完成
+11:47:10.778 › 写入完成
+11:47:12.657 › 4fe1h86a10800000 onTimeout says nothing
+11:47:13.855 › 写入完成
+11:47:16.838 › 写入完成
+11:47:17.730 › 4fe1h86a10800000 onTimeout says nothing
+11:47:19.894 › 写入完成
+11:47:22.870 › 4fe1h86a10800000 onTimeout says nothing
+11:47:22.936 › 写入完成
+11:47:25.914 › 写入完成
+11:47:27.969 › 4fe1h86a10800000 onTimeout says nothing
+11:47:28.842 › 写入完成
+11:47:31.954 › 写入完成
+11:47:33.136 › 4fe1h86a10800000 onTimeout says nothing
+11:47:34.872 › 写入完成
+11:47:37.830 › 写入完成
+11:47:38.314 › 4fe1h86a10800000 onTimeout says nothing
+11:47:40.956 › 写入完成
+11:47:43.478 › 4fe1h86a10800000 onTimeout says nothing
+11:47:43.776 › 写入完成
+11:47:46.891 › 写入完成
+11:47:48.674 › 4fe1h86a10800000 onTimeout says nothing
+11:47:49.853 › 写入完成
+11:47:52.919 › 写入完成
+11:47:53.812 › 4fe1h86a10800000 onTimeout says nothing
+11:47:55.896 › 写入完成
+11:47:58.889 › 写入完成
+11:47:59.043 › 4fe1h86a10800000 onTimeout says nothing
+11:48:01.837 › 写入完成
+11:48:04.651 › 4fe1h86a10800000 onTimeout says nothing
+11:48:04.919 › 写入完成
+11:48:08.010 › 写入完成
+11:48:09.817 › 4fe1h86a10800000 onTimeout says nothing
+11:48:10.821 › 写入完成
+11:48:14.023 › 写入完成
+11:48:16.836 › 写入完成
+11:48:19.803 › 写入完成
+11:48:20.432 › 4fe1h86a10800000 onTimeout says nothing
+11:48:23.062 › 写入完成
+11:48:25.630 › 4fe1h86a10800000 onTimeout says nothing
+11:48:25.847 › 写入完成
+11:48:25.979 › 写入完成
+11:48:26.847 › 写入完成
+11:48:27.549 › 写入完成
+11:48:27.957 › 写入完成
+11:48:28.862 › 写入完成
+11:48:29.848 › 写入完成
+11:48:30.414 › 写入完成
+11:48:31.379 › device_manager close
+11:48:31.780 › 写入完成
+11:48:34.756 › 写入完成
+11:48:35.064 › 写入完成
+11:48:37.785 › 写入完成
+11:48:38.033 › 写入完成
+11:48:38.618 › 写入完成
+11:48:39.591 › 写入完成
+19:20:30.518 › --closeManagerWin--- {}

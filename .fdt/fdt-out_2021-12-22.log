@@ -1,0 +1,492 @@
+20:53:28.020 › start http://localhost:9222
+20:53:28.038 › listenDevtoolMsg 已经创建监听事件
+20:53:28.206 › initStats true
+20:53:29.819 › 当前本机Node版本：v14.17.0
+20:53:29.820 › apiServer started on 9001
+20:53:29.821 › wsServer started on 127.0.0.1:9002
+20:53:29.830 › install `vue-devtools` success
+
+20:53:29.918 › referer null
+20:53:29.919 › configRoot /fdt/httprequest/log/vue.config.js
+20:53:29.919 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': '',
+    'Fdt-Uid': '',
+    'Fdt-Token': '',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+20:53:29.926 › 写入完成
+20:53:30.018 › 写入完成
+20:53:30.056 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1640177609,
+    data: {}
+  },
+  headers: {
+    date: 'Wed, 22 Dec 2021 12:53:30 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': '',
+      'Fdt-Uid': '',
+      'Fdt-Token': '',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+20:53:30.063 › Error: [bridge]http.request请求失败，请检查网络环境是否正确。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252082
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+20:53:30.186 › 写入完成
+20:53:30.517 › did-finish-load
+20:53:30.603 › 写入完成
+20:53:34.869 › zyxxai92vyo00000 onTimeout says nothing
+20:53:34.870 › hw81rjxn1uw00000 onTimeout says nothing
+20:53:36.483 › 授权登录成功
+20:53:36.502 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+20:53:36.636 › 写入完成
+20:53:36.825 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+20:53:36.826 › stdout 安装/更新准备就绪..
+20:53:36.833 › checkInnerNetwork 10.92.120.187
+20:53:36.842 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+20:53:36.856 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+20:53:36.858 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+20:53:36.969 › 写入完成
+20:53:37.054 › on:update.ready null
+20:53:37.058 › Checking for update
+20:53:37.062 › requestCookie {}
+20:53:37.062 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+20:53:37.094 › requestCookie {}
+20:53:37.094 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+20:53:37.099 › requestCookie {}
+20:53:37.100 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+20:53:37.104 › requestCookie {}
+20:53:37.105 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+20:53:37.267 › did-finish-load
+20:53:37.270 › 写入完成
+20:53:37.303 › Update for version 2.1.0 is not available (latest version: 2.1.0, downgrade is disallowed).
+20:53:37.304 › updateResult {
+  versionInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  },
+  updateInfo: {
+    version: '2.1.0',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.1.0-mac.zip',
+    sha512: 'd+pu/6fQLGoLsXOXv2iKvkDxQUa59enPNlXIPAzEZm76co7OA3DXB8odfRCuOulDbPB4B5BoiJq2JSJXPCGrIw==',
+    releaseNotes: '',
+    releaseDate: '2020-12-29T03:12:59.580Z'
+  }
+}
+20:53:37.413 › 写入完成
+20:53:38.241 › 写入完成
+20:53:39.260 › device_manager create
+20:53:39.363 › 写入完成
+20:53:39.728 › 写入完成
+20:53:39.796 › did-finish-load
+20:53:39.857 › 写入完成
+20:53:41.864 › 166dpwhpbutc0000 onTimeout says nothing
+20:53:41.865 › x7kjrr4vf6o00000 onTimeout says nothing
+20:53:45.452 › 写入完成
+20:53:46.049 › 写入完成
+20:53:46.411 › 写入完成
+20:53:46.791 › 写入完成
+20:53:48.394 › 写入完成
+20:53:48.596 › 写入完成
+20:53:48.718 › 写入完成
+20:53:49.686 › 写入完成
+20:53:49.863 › 写入完成
+20:53:50.208 › 2vwzn6vvfmg00000 onTimeout says nothing
+20:53:50.502 › 写入完成
+20:53:51.167 › 写入完成
+20:53:51.586 › 写入完成
+20:53:51.702 › 写入完成
+20:53:52.144 › 写入完成
+20:53:52.692 › 写入完成
+20:53:53.102 › 写入完成
+20:53:53.328 › 写入完成
+20:53:53.766 › 写入完成
+20:53:54.072 › 写入完成
+20:53:54.527 › 写入完成
+20:53:55.036 › 写入完成
+20:53:57.359 › 写入完成
+20:53:57.952 › 写入完成
+20:53:58.640 › 写入完成
+20:53:59.508 › 写入完成
+20:54:00.374 › 写入完成
+20:54:00.988 › 写入完成
+20:54:02.735 › 写入完成
+20:54:03.446 › 写入完成
+20:54:04.879 › 写入完成
+20:54:06.052 › 写入完成
+20:54:06.419 › 写入完成
+20:54:06.775 › 写入完成
+20:54:07.884 › 写入完成
+20:54:08.769 › 写入完成
+20:54:09.095 › 写入完成
+20:54:09.412 › 写入完成
+20:54:11.027 › 写入完成
+20:54:11.435 › 写入完成
+20:54:11.571 › 写入完成
+20:54:12.348 › 写入完成
+20:54:15.345 › 写入完成
+20:54:18.395 › 写入完成
+20:54:21.343 › 写入完成
+20:54:24.356 › 写入完成
+20:54:27.367 › 写入完成
+20:54:30.375 › 写入完成
+20:54:33.368 › 写入完成
+20:54:36.421 › 写入完成
+20:54:39.334 › 写入完成
+20:54:42.345 › 写入完成
+20:54:45.349 › 写入完成
+20:54:48.361 › 写入完成
+20:54:51.342 › 写入完成
+20:54:54.343 › 写入完成
+20:54:57.360 › 写入完成
+20:54:59.491 › 写入完成
+20:55:00.340 › 写入完成
+20:55:00.904 › 写入完成
+20:55:01.478 › 写入完成
+20:55:01.586 › 写入完成
+20:55:02.012 › 写入完成
+20:55:03.046 › 写入完成
+20:55:03.341 › 写入完成
+20:55:04.405 › 写入完成
+20:55:06.343 › 写入完成
+20:55:06.783 › 写入完成
+20:55:07.551 › 写入完成
+20:55:08.266 › 写入完成
+20:55:09.393 › 写入完成
+20:55:10.585 › 写入完成
+20:55:12.359 › 写入完成
+20:55:13.696 › 写入完成
+20:55:15.435 › 写入完成
+20:55:18.401 › 写入完成
+20:55:21.375 › 写入完成
+20:55:24.364 › 写入完成
+20:55:27.415 › 写入完成
+20:55:30.365 › 写入完成
+20:55:33.458 › 写入完成
+20:55:36.430 › 写入完成
+20:55:39.396 › 写入完成
+20:55:42.362 › 写入完成
+20:55:45.435 › 写入完成
+20:55:48.407 › 写入完成
+20:55:51.378 › 写入完成
+20:55:54.447 › 写入完成
+20:55:57.360 › 写入完成
+20:56:00.365 › 写入完成
+20:56:03.343 › 写入完成
+20:56:03.570 › 写入完成
+20:56:03.836 › 写入完成
+20:56:04.894 › 写入完成
+20:56:05.307 › 写入完成
+20:56:05.505 › 写入完成
+20:56:06.432 › 写入完成
+20:56:08.581 › 写入完成
+20:56:08.744 › 写入完成
+20:56:09.181 › 写入完成
+20:56:09.831 › 写入完成
+20:56:10.309 › 写入完成
+20:56:12.341 › 写入完成
+20:56:12.796 › 写入完成
+20:56:12.974 › 写入完成
+20:56:14.730 › 写入完成
+20:56:15.340 › 写入完成
+20:56:15.655 › 写入完成
+20:56:17.618 › 写入完成
+20:56:18.027 › 写入完成
+20:56:18.412 › 写入完成
+20:56:18.557 › 写入完成
+20:56:20.041 › 写入完成
+20:56:20.565 › 写入完成
+20:56:21.344 › 写入完成
+20:56:22.611 › 写入完成
+20:56:24.456 › 写入完成
+20:56:24.665 › 写入完成
+20:56:25.309 › 写入完成
+20:56:26.482 › 写入完成
+20:56:26.809 › 写入完成
+20:56:27.115 › 写入完成
+20:56:27.342 › 写入完成
+20:56:27.741 › 写入完成
+20:56:28.109 › 写入完成
+20:56:28.340 › 写入完成
+20:56:30.364 › 写入完成
+20:56:31.911 › 写入完成
+20:56:32.073 › 写入完成
+20:56:33.377 › 写入完成
+20:56:34.019 › 写入完成
+20:56:34.558 › 写入完成
+20:56:34.775 › 写入完成
+20:56:35.044 › 写入完成
+20:56:36.016 › 写入完成
+20:56:36.341 › 写入完成
+20:56:37.145 › 写入完成
+20:56:37.507 › 写入完成
+20:56:37.696 › 写入完成
+20:56:38.170 › 写入完成
+20:56:39.344 › 写入完成
+20:56:41.667 › 写入完成
+20:56:42.359 › 写入完成
+20:56:42.683 › 写入完成
+20:56:44.055 › 写入完成
+20:56:44.834 › 写入完成
+20:56:45.508 › 写入完成
+20:56:48.416 › 写入完成
+20:56:49.646 › 写入完成
+20:56:49.954 › 写入完成
+20:56:50.453 › 写入完成
+20:56:51.386 › 写入完成
+20:56:51.727 › 写入完成
+20:56:51.998 › 写入完成
+20:56:54.459 › 写入完成
+20:56:57.364 › 写入完成
+20:57:00.399 › 写入完成
+20:57:03.366 › 写入完成
+20:57:06.360 › 写入完成
+20:57:09.148 › 写入完成
+20:57:09.459 › 写入完成
+20:57:10.703 › 写入完成
+20:57:10.974 › 写入完成
+20:57:11.102 › 写入完成
+20:57:11.356 › 写入完成
+20:57:11.474 › 写入完成
+20:57:12.040 › 写入完成
+20:57:12.341 › 写入完成
+20:57:13.007 › 写入完成
+20:57:14.317 › 写入完成
+20:57:14.677 › 写入完成
+20:57:14.922 › 写入完成
+20:57:15.343 › 写入完成
+20:57:16.177 › 写入完成
+20:57:16.769 › 写入完成
+20:57:17.431 › 写入完成
+20:57:18.421 › 写入完成
+20:57:18.734 › 写入完成
+20:57:19.036 › 写入完成
+20:57:20.510 › 写入完成
+20:57:21.432 › 写入完成
+20:57:21.988 › 写入完成
+20:57:22.372 › 写入完成
+20:57:22.570 › 写入完成
+20:57:24.341 › 写入完成
+20:57:27.429 › 写入完成
+20:57:30.369 › 写入完成
+20:57:33.428 › 写入完成
+20:57:36.435 › 写入完成
+20:57:39.407 › 写入完成
+20:57:42.358 › 写入完成
+20:57:45.426 › 写入完成
+20:57:48.420 › 写入完成
+20:57:51.345 › 写入完成
+20:57:54.464 › 写入完成
+20:57:57.362 › 写入完成
+20:58:00.403 › 写入完成
+20:58:03.382 › 写入完成
+20:58:06.442 › 写入完成
+20:58:09.415 › 写入完成
+20:58:12.382 › 写入完成
+20:58:15.379 › 写入完成
+20:58:18.425 › 写入完成
+20:58:21.395 › 写入完成
+20:58:24.413 › 写入完成
+20:58:27.357 › 写入完成
+20:58:30.410 › 写入完成
+20:58:33.373 › 写入完成
+20:58:36.366 › 写入完成
+20:58:39.360 › 写入完成
+20:58:42.368 › 写入完成
+20:58:45.357 › 写入完成
+20:58:48.369 › 写入完成
+20:58:51.396 › 写入完成
+20:58:54.367 › 写入完成
+20:58:57.440 › 写入完成
+20:59:00.413 › 写入完成
+20:59:03.360 › 写入完成
+20:59:06.450 › 写入完成
+20:59:09.422 › 写入完成
+20:59:12.387 › 写入完成
+20:59:15.463 › 写入完成
+20:59:18.358 › 写入完成
+20:59:21.366 › 写入完成
+20:59:24.373 › 写入完成
+20:59:27.445 › 写入完成
+20:59:30.419 › 写入完成
+20:59:33.385 › 写入完成
+20:59:36.369 › 写入完成
+20:59:39.424 › 写入完成
+20:59:40.879 › 写入完成
+20:59:41.237 › 写入完成
+20:59:41.868 › 写入完成
+20:59:42.495 › 写入完成
+20:59:43.734 › 写入完成
+20:59:44.266 › 写入完成
+20:59:44.412 › 写入完成
+20:59:44.554 › 写入完成
+20:59:45.403 › 写入完成
+20:59:45.977 › 写入完成
+20:59:46.669 › 写入完成
+20:59:48.437 › 写入完成
+20:59:48.633 › 写入完成
+20:59:49.459 › 写入完成
+20:59:49.811 › 写入完成
+20:59:50.175 › 写入完成
+20:59:51.406 › 写入完成
+20:59:54.360 › 写入完成
+20:59:57.452 › 写入完成
+21:00:00.413 › 写入完成
+21:00:03.362 › 写入完成
+21:00:06.347 › 写入完成
+21:00:09.422 › 写入完成
+21:00:12.400 › 写入完成
+21:00:15.375 › 写入完成
+21:00:18.365 › 写入完成
+21:00:21.408 › 写入完成
+21:00:24.381 › 写入完成
+21:00:27.363 › 写入完成
+21:00:30.419 › 写入完成
+21:00:33.361 › 写入完成
+21:00:36.463 › 写入完成
+21:00:39.364 › 写入完成
+21:00:42.401 › 写入完成
+21:00:45.374 › 写入完成
+21:00:48.369 › 写入完成
+21:00:51.512 › 写入完成
+21:00:54.383 › 写入完成
+21:00:57.455 › 写入完成
+21:01:00.362 › 写入完成
+21:01:03.370 › 写入完成
+21:01:06.366 › 写入完成
+21:01:09.431 › 写入完成
+21:01:12.405 › 写入完成
+21:01:15.372 › 写入完成
+21:01:18.364 › 写入完成
+21:01:21.415 › 写入完成
+21:01:24.386 › 写入完成
+21:01:27.456 › 写入完成
+21:01:30.364 › 写入完成
+21:01:33.366 › 写入完成
+21:01:36.365 › 写入完成
+21:01:39.438 › 写入完成
+21:01:42.408 › 写入完成
+21:01:45.375 › 写入完成
+21:01:48.366 › 写入完成
+21:01:51.358 › 写入完成
+21:01:54.372 › 写入完成
+21:01:57.363 › 写入完成
+21:02:00.426 › 写入完成
+21:02:03.370 › 写入完成
+21:02:06.369 › 写入完成
+21:02:09.400 › 写入完成
+21:02:12.410 › 写入完成
+21:02:15.382 › 写入完成
+21:02:18.370 › 写入完成
+21:02:21.490 › 写入完成
+21:02:24.388 › 写入完成
+21:02:27.365 › 写入完成
+21:02:30.437 › 写入完成
+21:02:33.377 › 写入完成
+21:02:36.375 › 写入完成
+21:02:39.450 › 写入完成
+21:02:42.410 › 写入完成
+21:02:45.345 › 写入完成
+21:02:48.382 › 写入完成
+21:02:51.362 › 写入完成
+21:03:44.531 › x7kjrr4vf6o00000 onTimeout says nothing
+21:03:49.816 › 写入完成
+21:03:56.752 › device_manager close
+21:03:56.758 › --closeManagerWin--- {}
