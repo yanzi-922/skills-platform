@@ -1,0 +1,228 @@
+11:51:01.822 › (electron) The default value of app.allowRendererProcessReuse is deprecated, it is currently "false".  It will change to be "true" in Electron 9.  For more information please check https://github.com/electron/electron/issues/18397
+11:51:03.805 › notifyNetstat null
+11:51:03.807 › notifyNetstat null
+11:51:03.840 › Something went wrong: Error: spawn adb ENOENT
+    at Process.ChildProcess._handle.onexit (internal/child_process.js:264:19)
+    at onErrorNT (internal/child_process.js:456:16)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21)
+11:51:04.687 › notifyNetstat null
+11:51:11.663 › notifyNetstat null
+11:51:12.012 › notifyNetstat null
+11:51:12.014 › notifyNetstat null
+11:51:12.050 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at t.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:292209)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293611)
+    at r (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155322)
+    at Generator._invoke (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:156392)
+    at Generator.forEach.e.<computed> [as next] (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155502)
+    at i (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16764)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16910
+    at new Promise (<anonymous>)
+    at new t (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:11530)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16698)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293788)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284452)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284759)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:153778
+    at EventEmitter.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:169331)
+    at EventEmitter.emit (events.js:210:5)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:168995
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+11:51:12.079 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at t.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:292209)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293611)
+    at r (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155322)
+    at Generator._invoke (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:156392)
+    at Generator.forEach.e.<computed> [as next] (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155502)
+    at i (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16764)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16910
+    at new Promise (<anonymous>)
+    at new t (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:11530)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16698)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293788)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284550)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284791)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:153778
+    at EventEmitter.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:169331)
+    at EventEmitter.emit (events.js:210:5)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:168995
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+11:51:12.083 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at t.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:292209)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293611)
+    at r (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155322)
+    at Generator._invoke (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:156392)
+    at Generator.forEach.e.<computed> [as next] (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155502)
+    at i (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16764)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16910
+    at new Promise (<anonymous>)
+    at new t (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:11530)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16698)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293788)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284648)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284823)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:153778
+    at EventEmitter.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:169331)
+    at EventEmitter.emit (events.js:210:5)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:168995
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+11:51:12.088 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:297648)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:298371
+    at processTicksAndRejections (internal/process/task_queues.js:93:5)
+    at async Promise.all (index 0)
+11:51:12.319 › fetch components mk 数据出错 StatusCodeError: 401 - "unlogin"
+    at new StatusCodeError (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/errors.js:32:15)
+    at Request.plumbing.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:104:33)
+    at Request.RP$callback [as _callback] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:46:31)
+    at Request.self.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:185:22)
+    at Request.emit (events.js:210:5)
+    at Request.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1154:10)
+    at Request.emit (events.js:210:5)
+    at IncomingMessage.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1076:12)
+    at Object.onceWrapper (events.js:299:28)
+    at IncomingMessage.emit (events.js:215:7)
+    at endReadableNT (_stream_readable.js:1183:12)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21)
+11:51:12.320 › fetch templates mk 数据出错 StatusCodeError: 401 - "unlogin"
+    at new StatusCodeError (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/errors.js:32:15)
+    at Request.plumbing.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:104:33)
+    at Request.RP$callback [as _callback] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:46:31)
+    at Request.self.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:185:22)
+    at Request.emit (events.js:210:5)
+    at Request.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1154:10)
+    at Request.emit (events.js:210:5)
+    at IncomingMessage.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1076:12)
+    at Object.onceWrapper (events.js:299:28)
+    at IncomingMessage.emit (events.js:215:7)
+    at endReadableNT (_stream_readable.js:1183:12)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21)
+11:51:23.294 › notifyNetstat null
+11:51:23.381 › notifyNetstat null
+11:51:23.387 › notifyNetstat Error: This socket has been ended by the other party
+    at Socket.writeAfterFIN [as write] (net.js:441:14)
+    at Socket.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:97906)
+    at Socket.emit (events.js:210:5)
+    at addChunk (_stream_readable.js:308:12)
+    at readableAddChunk (_stream_readable.js:289:11)
+    at Socket.Readable.push (_stream_readable.js:223:10)
+    at TCP.onStreamRead (internal/stream_base_commons.js:182:23)
+11:51:46.448 › notifyNetstat null
+11:52:21.668 › notifyNetstat null
+11:52:21.838 › notifyNetstat null
+15:45:43.415 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+15:45:43.433 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+15:45:43.436 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58256)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.440 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:58257)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.448 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:58258)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.449 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58259)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.451 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58260)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.452 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:58261)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.453 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:58262)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:43.454 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58263)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+15:45:44.634 › notifyNetstat null
+15:45:44.636 › notifyNetstat null
+17:40:41.643 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+17:40:41.646 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+17:40:41.650 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:56992)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.652 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:56993)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.665 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:56994)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.666 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:56995)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.668 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:56996)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.669 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:56997)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.670 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:56998)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:40:41.671 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:56999)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+18:01:01.875 › notifyNetstat null
+18:01:01.879 › notifyNetstat null

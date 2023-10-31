@@ -1,0 +1,197 @@
+19:24:03.381 › start http://localhost:9222
+19:24:03.414 › listenDevtoolMsg 已经创建监听事件
+19:24:03.596 › WinManager initStats true
+19:24:03.601 › init ServerManager
+19:24:05.158 › 当前本机Node版本：v14.17.0
+19:24:05.179 › apiServer started on 9001
+19:24:05.181 › wsServer started on 127.0.0.1:9002
+19:24:05.190 › install `vue-devtools` success
+
+19:24:05.234 › TcpServer connect host=10.92.119.183, port=9006
+19:24:05.236 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:24:05.237 › TcpServer connect host=10.92.119.183, port=9005
+19:24:05.238 › TcpServer send to:9006 {"type":"io","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:24:05.290 › referer null
+19:24:05.290 › configRoot /fdt/httprequest/log/vue.config.js
+19:24:05.290 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.8.9_64 Android/10495 (Mi 10; Android 11; Gapps 0; zh_CN; 23; Xiaomi)',
+    'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+    'Fdt-Token': '509A2ECD-2F9D-8260-1F3A-405EEFB43F7E',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+19:24:05.298 › 写入完成
+19:24:05.384 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1690457045,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Thu, 27 Jul 2023 11:24:05 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.8.9_64 Android/10495 (Mi 10; Android 11; Gapps 0; zh_CN; 23; Xiaomi)',
+      'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+      'Fdt-Token': '509A2ECD-2F9D-8260-1F3A-405EEFB43F7E',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+19:24:05.390 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:249891
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+19:24:05.518 › 写入完成
+19:24:05.899 › TcpServer connect host=10.92.119.183, port=9006
+19:24:05.901 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:24:05.960 › did-finish-load
+19:24:06.064 › 写入完成
+19:24:10.243 › zjv8yjlvmi800000 onTimeout says nothing
+19:24:10.907 › 148dq3lkzef400000 onTimeout says nothing
+19:25:02.907 › 授权登录成功
+19:25:02.925 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+19:25:03.013 › TcpServer connect host=10.92.119.183, port=9006
+19:25:03.016 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:25:03.131 › 写入完成
+19:25:03.395 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+19:25:03.396 › stdout 安装/更新准备就绪..
+19:25:03.406 › checkInnerNetwork 10.92.120.187
+19:25:03.412 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+19:25:03.463 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+19:25:03.464 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+19:25:03.556 › on:update.ready null
+19:25:03.562 › Checking for update
+19:25:03.565 › requestCookie {}
+19:25:03.566 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+19:25:03.600 › requestCookie {}
+19:25:03.600 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+19:25:03.604 › requestCookie {}
+19:25:03.604 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+19:25:03.610 › requestCookie {}
+19:25:03.610 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+19:25:03.655 › TcpServer connect host=10.92.119.183, port=9006
+19:25:03.657 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:25:03.657 › TcpServer connect host=10.92.119.183, port=9005
+19:25:03.658 › TcpServer send to:9006 {"type":"io","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:25:03.681 › 写入完成
+19:25:03.712 › 写入完成
+19:25:03.896 › Update for version 2.4.1 is not available (latest version: 2.4.1, downgrade is disallowed).
+19:25:03.897 › updateResult {
+  versionInfo: {
+    version: '2.4.1',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.4.1-mac.zip',
+    sha512: '/vtL8/EGbGE4Tx1gMvKl2Dpd8gKw9OQrSU1Evn9Ke43peD5WNkxc1DvNXAIVXZP61sKT0Al1e2YspCFAv8fd6A==',
+    releaseNotes: '1、支持多APP多设备同时接入调试\n2、增加系统托盘菜单\n3、优化了一些设备与端上网络交互的体验问题\n4、修复Bug，优化UI',
+    releaseDate: '2023-03-24T03:54:39.775Z'
+  },
+  updateInfo: {
+    version: '2.4.1',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.4.1-mac.zip',
+    sha512: '/vtL8/EGbGE4Tx1gMvKl2Dpd8gKw9OQrSU1Evn9Ke43peD5WNkxc1DvNXAIVXZP61sKT0Al1e2YspCFAv8fd6A==',
+    releaseNotes: '1、支持多APP多设备同时接入调试\n2、增加系统托盘菜单\n3、优化了一些设备与端上网络交互的体验问题\n4、修复Bug，优化UI',
+    releaseDate: '2023-03-24T03:54:39.775Z'
+  }
+}
+19:25:03.903 › did-finish-load
+19:25:04.000 › 写入完成
+19:25:08.661 › keif5d3xavk00000 onTimeout says nothing
+19:25:08.662 › tzbwufb3sk000000 onTimeout says nothing
+19:25:25.177 › ipcAcountEventsCallback { success: true, message: 'success', type: 'logout' } { source: 'qr' }
+19:25:25.180 › --closeManagerWin--- {}
+19:25:25.296 › 写入完成
+19:25:25.491 › TcpServer connect host=10.92.119.183, port=9006
+19:25:25.493 › TcpServer send to:9006 {"type":"ws","momoid":"","nickname":"","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+19:25:25.508 › did-finish-load
+19:25:25.614 › 写入完成
+19:25:30.496 › ggsuzdtc73400000 onTimeout says nothing
+19:25:37.461 › --closeManagerWin--- {}

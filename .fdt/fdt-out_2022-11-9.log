@@ -1,0 +1,97 @@
+15:35:54.127 › start http://localhost:9222
+15:35:54.170 › listenDevtoolMsg 已经创建监听事件
+15:35:54.436 › initStats true
+15:35:56.349 › 当前本机Node版本：v14.17.0
+15:35:56.350 › apiServer started on 9001
+15:35:56.351 › wsServer started on 127.0.0.1:9002
+15:35:56.363 › install `vue-devtools` success
+
+15:35:56.468 › 写入完成
+15:35:56.521 › 写入完成
+15:35:56.538 › referer null
+15:35:56.539 › configRoot /fdt/httprequest/log/vue.config.js
+15:35:56.539 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.5.5_feature_universe_emotional_active_beta2_29275_64 Android/9442 (Mi 10; Android 11; Gapps 0; zh_CN; 1; Xiaomi)',
+    'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+    'Fdt-Token': 'F530F9F8-8B3E-1AB0-C3A0-ABAF7FE3A915',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+15:35:56.639 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1667979356,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Wed, 09 Nov 2022 07:35:56 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.5.5_feature_universe_emotional_active_beta2_29275_64 Android/9442 (Mi 10; Android 11; Gapps 0; zh_CN; 1; Xiaomi)',
+      'Fdt-Uid': 'e9f38f6b676a296a0b89abdb822b145f',
+      'Fdt-Token': 'F530F9F8-8B3E-1AB0-C3A0-ABAF7FE3A915',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+15:35:56.647 › 写入完成
+15:35:56.650 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252128
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+15:35:56.788 › 写入完成
+15:35:57.488 › did-finish-load
+15:35:57.557 › 写入完成
+15:36:01.475 › pp39gr2vcyo00000 onTimeout says nothing
+15:36:01.476 › akr9k3xo57400000 onTimeout says nothing
+15:36:09.603 › --closeManagerWin--- {}

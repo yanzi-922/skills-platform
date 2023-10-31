@@ -1,0 +1,841 @@
+14:12:45.611 › (electron) The default value of app.allowRendererProcessReuse is deprecated, it is currently "false".  It will change to be "true" in Electron 9.  For more information please check https://github.com/electron/electron/issues/18397
+14:12:47.339 › notifyNetstat null
+14:12:47.341 › notifyNetstat null
+14:12:48.022 › notifyNetstat null
+14:12:48.024 › notifyNetstat null
+14:12:48.201 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at t.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:292209)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293611)
+    at r (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155322)
+    at Generator._invoke (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:156392)
+    at Generator.forEach.e.<computed> [as next] (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155502)
+    at i (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16764)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16910
+    at new Promise (<anonymous>)
+    at new t (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:11530)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16698)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293788)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284452)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284759)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:153778
+    at EventEmitter.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:169331)
+    at EventEmitter.emit (events.js:210:5)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:168995
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:12:48.246 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at t.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:292209)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293611)
+    at r (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155322)
+    at Generator._invoke (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:156392)
+    at Generator.forEach.e.<computed> [as next] (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155502)
+    at i (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16764)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16910
+    at new Promise (<anonymous>)
+    at new t (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:11530)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16698)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293788)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284550)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284791)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:153778
+    at EventEmitter.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:169331)
+    at EventEmitter.emit (events.js:210:5)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:168995
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:12:48.254 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at t.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:292209)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293611)
+    at r (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155322)
+    at Generator._invoke (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:156392)
+    at Generator.forEach.e.<computed> [as next] (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:155502)
+    at i (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16764)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16910
+    at new Promise (<anonymous>)
+    at new t (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:11530)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:16698)
+    at t.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:293788)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284648)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:284823)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:153778
+    at EventEmitter.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:169331)
+    at EventEmitter.emit (events.js:210:5)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:168995
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:12:48.259 › authOptions get cookit from cli .xxxrc file error Error: ENOENT: no such file or directory, open '/Users/momo/.feprc-fdt'
+    at Object.openSync (fs.js:440:3)
+    at Object.func [as openSync] (electron/js2c/asar.js:140:31)
+    at Object.readFileSync (fs.js:342:35)
+    at Object.fs.readFileSync (electron/js2c/asar.js:542:40)
+    at _ (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35120)
+    at y (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:1:35576)
+    at e.value (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:297648)
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:298371
+    at processTicksAndRejections (internal/process/task_queues.js:93:5)
+    at async Promise.all (index 0)
+14:12:48.382 › fetch components mk 数据出错 StatusCodeError: 401 - "unlogin"
+    at new StatusCodeError (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/errors.js:32:15)
+    at Request.plumbing.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:104:33)
+    at Request.RP$callback [as _callback] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:46:31)
+    at Request.self.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:185:22)
+    at Request.emit (events.js:210:5)
+    at Request.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1154:10)
+    at Request.emit (events.js:210:5)
+    at IncomingMessage.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1076:12)
+    at Object.onceWrapper (events.js:299:28)
+    at IncomingMessage.emit (events.js:215:7)
+    at endReadableNT (_stream_readable.js:1183:12)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21)
+14:12:48.383 › fetch templates mk 数据出错 StatusCodeError: 401 - "unlogin"
+    at new StatusCodeError (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/errors.js:32:15)
+    at Request.plumbing.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:104:33)
+    at Request.RP$callback [as _callback] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request-promise-core/lib/plumbing.js:46:31)
+    at Request.self.callback (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:185:22)
+    at Request.emit (events.js:210:5)
+    at Request.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1154:10)
+    at Request.emit (events.js:210:5)
+    at IncomingMessage.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/request/request.js:1076:12)
+    at Object.onceWrapper (events.js:299:28)
+    at IncomingMessage.emit (events.js:215:7)
+    at endReadableNT (_stream_readable.js:1183:12)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21)
+14:13:00.137 › notifyNetstat null
+14:13:00.455 › notifyNetstat null
+14:13:15.174 › notifyNetstat null
+14:16:18.806 › notifyNetstat null
+14:21:23.803 › notifyNetstat null
+14:21:23.925 › notifyNetstat null
+14:21:35.705 › notifyNetstat null
+15:26:54.771 › notifyNetstat Error: This socket has been ended by the other party
+    at Socket.writeAfterFIN [as write] (net.js:441:14)
+    at Socket.<anonymous> (/Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:97906)
+    at Socket.emit (events.js:210:5)
+    at addChunk (_stream_readable.js:308:12)
+    at readableAddChunk (_stream_readable.js:289:11)
+    at Socket.Readable.push (_stream_readable.js:223:10)
+    at TCP.onStreamRead (internal/stream_base_commons.js:182:23)
+16:14:21.209 › notifyNetstat null
+16:14:29.957 › notifyNetstat null
+16:14:30.349 › notifyNetstat null
+16:14:30.351 › notifyNetstat null
+16:14:38.204 › notifyNetstat null
+16:14:47.335 › notifyNetstat null
+17:31:25.143 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9005
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.149 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9006
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.153 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9005
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.154 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9006
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.159 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9006
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.160 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9005
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.164 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9005
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+17:31:25.165 › notifyNetstat Error: connect ECONNREFUSED 10.92.119.183:9006
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1128:14)
+19:32:04.143 › notifyNetstat null
+19:32:04.145 › notifyNetstat null
+14:26:37.416 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+14:26:37.422 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+14:26:37.428 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:64822)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.435 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:64823)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.449 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:64824)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.453 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:64825)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.455 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:64826)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.456 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:64827)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.459 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:64828)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:37.462 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:64829)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:26:39.759 › notifyNetstat null
+14:26:39.761 › notifyNetstat null
+14:32:58.188 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+14:32:58.189 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+14:32:58.191 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:49418)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.192 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:49419)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.193 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:49420)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.195 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:49421)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.197 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:49422)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.198 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:49423)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.199 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9005 - Local (0.0.0.0:49424)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:32:58.200 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:49425)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+14:33:00.210 › notifyNetstat null
+14:33:00.212 › notifyNetstat null
+15:35:10.719 › notifyNetstat null
+15:36:11.495 › notifyNetstat null
+15:38:07.851 › notifyNetstat null
+15:39:08.344 › notifyNetstat null
+15:40:58.284 › notifyNetstat null
+15:42:14.190 › notifyNetstat null
+15:44:00.703 › notifyNetstat null
+15:45:05.544 › notifyNetstat null
+15:46:54.854 › notifyNetstat null
+15:47:55.558 › notifyNetstat null
+15:49:55.866 › notifyNetstat null
+15:50:56.549 › notifyNetstat null
+15:52:32.004 › notifyNetstat null
+15:53:32.525 › notifyNetstat null
+15:55:21.278 › notifyNetstat null
+16:00:05.758 › notifyNetstat null
+16:01:06.096 › notifyNetstat null
+16:02:42.104 › notifyNetstat null
+16:04:35.767 › notifyNetstat null
+16:05:36.434 › notifyNetstat null
+16:08:01.525 › notifyNetstat null
+16:09:02.169 › notifyNetstat null
+16:10:47.534 › notifyNetstat null
+16:11:48.231 › notifyNetstat null
+16:12:49.197 › notifyNetstat null
+16:14:48.535 › notifyNetstat null
+16:15:48.884 › notifyNetstat null
+16:17:32.580 › notifyNetstat null
+16:18:33.276 › notifyNetstat null
+16:20:07.675 › notifyNetstat null
+16:21:08.231 › notifyNetstat null
+16:23:04.181 › notifyNetstat null
+16:24:56.564 › notifyNetstat null
+16:25:57.260 › notifyNetstat null
+16:27:13.565 › notifyNetstat null
+16:28:14.202 › notifyNetstat null
+16:30:13.548 › notifyNetstat null
+16:32:58.104 › notifyNetstat null
+16:34:27.350 › notifyNetstat null
+16:35:28.098 › notifyNetstat null
+16:37:19.408 › notifyNetstat null
+16:38:20.102 › notifyNetstat null
+16:40:08.272 › notifyNetstat null
+16:41:11.104 › notifyNetstat null
+16:43:02.851 › notifyNetstat null
+16:44:50.423 › notifyNetstat null
+16:45:51.090 › notifyNetstat null
+16:47:50.393 › notifyNetstat null
+16:54:48.473 › notifyNetstat null
+16:55:49.405 › notifyNetstat null
+16:57:47.596 › notifyNetstat null
+16:59:37.255 › notifyNetstat null
+17:00:38.038 › notifyNetstat null
+17:02:11.203 › notifyNetstat null
+17:03:11.908 › notifyNetstat null
+17:05:00.254 › notifyNetstat null
+17:06:00.895 › notifyNetstat null
+17:07:36.350 › notifyNetstat null
+17:08:36.915 › notifyNetstat null
+17:10:21.295 › notifyNetstat null
+17:11:21.902 › notifyNetstat null
+17:13:15.845 › notifyNetstat null
+17:14:01.509 › notifyNetstat null
+17:15:40.837 › notifyNetstat null
+17:16:41.553 › notifyNetstat null
+17:18:20.865 › notifyNetstat null
+17:19:21.523 › notifyNetstat null
+17:20:57.968 › notifyNetstat null
+17:21:58.688 › notifyNetstat null
+17:22:59.497 › notifyNetstat null
+17:24:30.946 › notifyNetstat null
+17:25:31.495 › notifyNetstat null
+17:27:11.877 › notifyNetstat null
+17:28:12.490 › notifyNetstat null
+17:30:10.861 › notifyNetstat null
+17:31:11.529 › notifyNetstat null
+17:32:53.862 › notifyNetstat null
+17:33:54.498 › notifyNetstat null
+17:35:51.198 › notifyNetstat null
+17:37:45.380 › notifyNetstat null
+17:39:35.964 › notifyNetstat null
+17:40:36.555 › notifyNetstat null
+17:41:55.886 › notifyNetstat null
+17:43:54.469 › notifyNetstat Error: read EADDRNOTAVAIL
+    at TCP.onStreamRead (internal/stream_base_commons.js:201:27)
+17:43:54.477 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58562)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:43:54.479 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58563)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:43:54.481 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58564)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:43:54.485 › notifyNetstat Error: connect ENETUNREACH 10.92.119.183:9006 - Local (0.0.0.0:58565)
+    at internalConnect (net.js:907:16)
+    at defaultTriggerAsyncIdScope (internal/async_hooks.js:301:12)
+    at net.js:998:9
+    at processTicksAndRejections (internal/process/task_queues.js:75:11)
+17:51:50.352 › notifyNetstat null
+17:53:37.854 › notifyNetstat null
+17:54:39.761 › notifyNetstat null
+17:56:06.107 › notifyNetstat null
+17:57:06.613 › notifyNetstat null
+17:58:42.021 › notifyNetstat null
+17:59:42.695 › notifyNetstat null
+18:01:24.397 › notifyNetstat null
+18:03:13.863 › notifyNetstat null
+18:04:18.718 › notifyNetstat null
+18:06:06.037 › notifyNetstat null
+18:07:06.606 › notifyNetstat null
+18:08:48.855 › notifyNetstat null
+18:09:51.742 › notifyNetstat null
+18:11:16.043 › notifyNetstat null
+18:12:16.717 › notifyNetstat null
+18:13:26.013 › notifyNetstat null
+18:14:26.659 › notifyNetstat null
+18:16:25.024 › notifyNetstat null
+18:17:25.670 › notifyNetstat null
+18:19:13.028 › notifyNetstat null
+18:20:13.565 › notifyNetstat null
+18:22:07.370 › notifyNetstat null
+18:23:49.984 › notifyNetstat null
+18:24:55.670 › notifyNetstat null
+18:26:43.371 › notifyNetstat null
+18:28:29.983 › notifyNetstat null
+18:29:47.726 › notifyNetstat null
+18:31:29.045 › notifyNetstat null
+18:32:29.725 › notifyNetstat null
+18:34:06.060 › notifyNetstat null
+18:35:06.880 › notifyNetstat null
+18:36:07.697 › notifyNetstat null
+18:38:01.026 › notifyNetstat null
+18:39:01.680 › notifyNetstat null
+18:40:45.025 › notifyNetstat null
+18:41:45.686 › notifyNetstat null
+18:43:46.086 › notifyNetstat null
+18:44:46.683 › notifyNetstat null
+18:46:42.037 › notifyNetstat null
+18:47:42.690 › notifyNetstat null
+18:49:22.147 › notifyNetstat null
+18:50:22.389 › notifyNetstat null
+18:52:05.042 › notifyNetstat null
+18:53:05.697 › notifyNetstat null
+18:54:48.031 › notifyNetstat null
+18:55:48.871 › notifyNetstat null
+18:56:49.672 › notifyNetstat null
+18:58:39.872 › notifyNetstat null
+18:59:45.629 › notifyNetstat null
+19:01:20.875 › notifyNetstat null
+19:02:28.742 › notifyNetstat null
+19:04:04.844 › notifyNetstat null
+19:05:32.025 › notifyNetstat null
+19:06:33.380 › notifyNetstat null
+19:08:12.415 › notifyNetstat null
+19:09:59.035 › notifyNetstat null
+19:10:59.674 › notifyNetstat null
+19:12:33.074 › notifyNetstat null
+19:13:33.701 › notifyNetstat null
+19:15:07.381 › notifyNetstat null
+19:16:39.376 › notifyNetstat null
+19:18:25.074 › notifyNetstat null
+19:19:25.501 › notifyNetstat null
+19:21:10.881 › notifyNetstat null
+19:22:11.696 › notifyNetstat null
+19:24:02.034 › notifyNetstat null
+19:25:02.658 › notifyNetstat null
+19:26:55.031 › notifyNetstat null
+19:27:55.718 › notifyNetstat null
+19:29:32.021 › notifyNetstat null
+19:30:32.708 › notifyNetstat null
+19:32:30.026 › notifyNetstat null
+19:33:30.694 › notifyNetstat null
+19:35:24.052 › notifyNetstat null
+19:36:25.416 › notifyNetstat null
+19:42:01.630 › notifyNetstat null
+19:48:14.729 › notifyNetstat null
+19:50:07.290 › notifyNetstat null
+19:51:07.857 › notifyNetstat null
+19:53:01.404 › notifyNetstat null
+19:54:01.940 › notifyNetstat null
+19:56:00.280 › notifyNetstat null
+19:57:01.127 › notifyNetstat null
+19:58:02.144 › notifyNetstat null
+19:59:02.939 › notifyNetstat null
+20:00:35.297 › notifyNetstat null
+20:01:35.714 › notifyNetstat null
+20:03:21.221 › notifyNetstat null
+20:04:33.946 › notifyNetstat null
+20:06:23.306 › notifyNetstat null
+20:07:23.619 › notifyNetstat null
+20:09:10.274 › notifyNetstat null
+20:10:10.966 › notifyNetstat null
+20:12:08.268 › notifyNetstat null
+20:13:09.120 › notifyNetstat null
+20:14:09.920 › notifyNetstat null
+20:16:08.295 › notifyNetstat null
+20:17:08.958 › notifyNetstat null
+20:19:05.357 › notifyNetstat null
+20:20:53.247 › notifyNetstat null
+22:34:00.485 › notifyNetstat null
+22:35:58.829 › notifyNetstat null
+22:56:58.976 › notifyNetstat null
+08:21:32.340 › notifyNetstat null
+10:00:36.219 › notifyNetstat null
+10:02:30.568 › notifyNetstat null
+10:03:35.372 › notifyNetstat null
+10:05:25.606 › notifyNetstat null
+10:06:26.258 › notifyNetstat null
+10:08:22.445 › notifyNetstat null
+10:09:27.211 › notifyNetstat null
+10:11:25.445 › notifyNetstat null
+10:12:34.249 › notifyNetstat null
+10:14:26.522 › notifyNetstat null
+10:15:28.115 › notifyNetstat null
+10:17:26.606 › notifyNetstat null
+10:18:27.290 › notifyNetstat null
+10:20:23.571 › notifyNetstat null
+10:21:29.335 › notifyNetstat null
+10:22:30.281 › notifyNetstat null
+10:24:29.621 › notifyNetstat null
+10:25:30.304 › notifyNetstat null
+10:26:31.259 › notifyNetstat null
+10:28:29.600 › notifyNetstat null
+10:29:30.262 › notifyNetstat null
+10:31:19.713 › notifyNetstat null
+10:32:19.962 › notifyNetstat null
+10:34:12.613 › notifyNetstat null
+10:35:13.290 › notifyNetstat null
+10:36:54.603 › notifyNetstat null
+10:37:55.329 › notifyNetstat null
+10:39:33.631 › notifyNetstat null
+10:40:34.305 › notifyNetstat null
+10:41:57.633 › notifyNetstat null
+10:42:58.263 › notifyNetstat null
+10:44:51.066 › notifyNetstat null
+10:46:41.608 › notifyNetstat null
+10:47:42.260 › notifyNetstat null
+10:49:35.607 › notifyNetstat null
+10:50:36.264 › notifyNetstat null
+10:52:25.613 › notifyNetstat null
+10:53:26.213 › notifyNetstat null
+10:55:05.440 › notifyNetstat null
+10:56:07.439 › notifyNetstat null
+10:57:08.009 › notifyNetstat null
+10:59:05.611 › notifyNetstat null
+11:00:06.197 › notifyNetstat null
+11:01:49.616 › notifyNetstat null
+11:02:50.012 › notifyNetstat null
+11:04:41.432 › notifyNetstat null
+11:05:47.498 › notifyNetstat null
+11:06:48.187 › notifyNetstat null
+11:08:30.608 › notifyNetstat null
+11:09:31.274 › notifyNetstat null
+11:11:21.586 › notifyNetstat null
+11:12:22.198 › notifyNetstat null
+11:14:12.935 › notifyNetstat null
+11:16:03.947 › notifyNetstat null
+11:17:56.434 › notifyNetstat null
+11:18:59.278 › notifyNetstat null
+11:20:34.589 › notifyNetstat null
+11:21:35.439 › notifyNetstat null
+11:22:36.241 › notifyNetstat null
+11:24:19.349 › notifyNetstat null
+11:25:56.942 › notifyNetstat null
+11:27:39.940 › notifyNetstat null
+11:29:28.443 › notifyNetstat null
+11:30:32.240 › notifyNetstat null
+11:32:15.953 › notifyNetstat null
+11:34:02.172 › notifyNetstat null
+11:35:55.560 › notifyNetstat null
+11:36:56.263 › notifyNetstat null
+11:38:39.936 › notifyNetstat null
+11:40:24.553 › notifyNetstat null
+11:41:39.267 › notifyNetstat null
+11:43:27.430 › notifyNetstat null
+11:44:31.273 › notifyNetstat null
+11:46:07.628 › notifyNetstat null
+11:47:07.970 › notifyNetstat null
+11:48:54.928 › notifyNetstat null
+11:50:37.083 › notifyNetstat null
+11:52:22.539 › notifyNetstat null
+11:53:57.226 › notifyNetstat null
+11:55:40.326 › notifyNetstat null
+11:57:18.532 › notifyNetstat null
+11:58:22.187 › notifyNetstat null
+12:00:06.635 › notifyNetstat null
+12:01:07.437 › notifyNetstat null
+12:02:07.941 › notifyNetstat null
+12:03:59.703 › notifyNetstat null
+12:05:00.264 › notifyNetstat null
+12:06:49.589 › notifyNetstat null
+12:07:50.312 › notifyNetstat null
+12:09:43.591 › notifyNetstat null
+12:10:44.274 › notifyNetstat null
+12:12:41.240 › notifyNetstat null
+12:14:41.605 › notifyNetstat null
+12:15:42.279 › notifyNetstat null
+12:17:32.611 › notifyNetstat null
+12:18:33.270 › notifyNetstat null
+12:20:33.594 › notifyNetstat null
+12:21:34.265 › notifyNetstat null
+12:23:30.616 › notifyNetstat null
+12:24:31.272 › notifyNetstat null
+12:26:11.257 › notifyNetstat null
+12:28:10.606 › notifyNetstat null
+12:29:11.284 › notifyNetstat null
+12:30:59.539 › notifyNetstat null
+12:32:59.627 › notifyNetstat null
+12:34:00.283 › notifyNetstat null
+12:35:55.612 › notifyNetstat null
+12:36:56.282 › notifyNetstat null
+12:38:53.626 › notifyNetstat null
+12:39:54.275 › notifyNetstat null
+12:41:51.612 › notifyNetstat null
+12:42:52.281 › notifyNetstat null
+12:44:47.633 › notifyNetstat null
+12:45:48.248 › notifyNetstat null
+12:47:43.615 › notifyNetstat null
+12:48:44.257 › notifyNetstat null
+12:50:42.565 › notifyNetstat null
+12:51:46.260 › notifyNetstat null
+12:53:42.606 › notifyNetstat null
+12:54:43.290 › notifyNetstat null
+12:56:29.613 › notifyNetstat null
+12:57:30.310 › notifyNetstat null
+12:59:30.616 › notifyNetstat null
+13:00:31.305 › notifyNetstat null
+13:02:25.628 › notifyNetstat null
+13:03:26.310 › notifyNetstat null
+13:05:06.636 › notifyNetstat null
+13:06:07.285 › notifyNetstat null
+13:08:07.608 › notifyNetstat null
+13:09:08.263 › notifyNetstat null
+13:11:05.667 › notifyNetstat null
+13:12:06.281 › notifyNetstat null
+13:14:06.608 › notifyNetstat null
+13:15:07.211 › notifyNetstat null
+13:17:05.586 › notifyNetstat null
+13:18:06.211 › notifyNetstat null
+13:20:04.664 › notifyNetstat null
+13:21:05.293 › notifyNetstat null
+13:22:57.658 › notifyNetstat null
+13:23:58.097 › notifyNetstat null
+13:25:57.650 › notifyNetstat null
+13:26:58.271 › notifyNetstat null
+13:28:54.566 › notifyNetstat null
+13:29:57.276 › notifyNetstat null
+13:31:54.617 › notifyNetstat null
+13:32:55.269 › notifyNetstat null
+13:34:51.577 › notifyNetstat null
+13:35:56.318 › notifyNetstat null
+13:37:42.617 › notifyNetstat null
+13:38:43.370 › notifyNetstat null
+13:40:40.505 › notifyNetstat null
+13:41:47.195 › notifyNetstat null
+13:43:45.623 › notifyNetstat null
+13:44:46.265 › notifyNetstat null
+13:46:42.459 › notifyNetstat null
+13:48:04.321 › notifyNetstat null
+13:49:47.663 › notifyNetstat null
+13:50:48.282 › notifyNetstat null
+13:52:37.761 › notifyNetstat null
+13:53:38.272 › notifyNetstat null
+13:55:33.963 › notifyNetstat null
+13:57:28.675 › notifyNetstat null
+13:58:29.329 › notifyNetstat null
+13:59:30.283 › notifyNetstat null
+14:01:16.661 › notifyNetstat null
+14:02:17.301 › notifyNetstat null
+14:03:48.643 › notifyNetstat null
+14:04:49.278 › notifyNetstat null
+14:06:35.713 › notifyNetstat null
+14:09:36.249 › notifyNetstat null
+14:11:25.711 › notifyNetstat null
+14:12:27.515 › notifyNetstat null
+14:14:13.223 › notifyNetstat null
+14:15:57.216 › notifyNetstat null
+14:17:52.961 › notifyNetstat null
+14:19:11.483 › notifyNetstat null
+14:25:42.570 › notifyNetstat null
+14:26:42.973 › notifyNetstat null
+14:28:29.428 › notifyNetstat null
+14:29:37.280 › notifyNetstat null
+14:31:22.610 › notifyNetstat null
+14:32:23.448 › notifyNetstat null
+14:33:24.282 › notifyNetstat null
+14:34:52.599 › notifyNetstat null
+14:35:53.255 › notifyNetstat null
+14:37:31.495 › notifyNetstat null
+14:38:32.297 › notifyNetstat null
+14:39:50.585 › notifyNetstat null
+14:40:51.236 › notifyNetstat null
+14:42:40.602 › notifyNetstat null
+14:43:41.128 › notifyNetstat null
+14:45:28.690 › notifyNetstat null
+14:46:29.252 › notifyNetstat null
+14:48:21.934 › notifyNetstat null
+14:50:05.448 › notifyNetstat null
+14:51:08.190 › notifyNetstat null
+14:52:54.606 › notifyNetstat null
+14:53:55.152 › notifyNetstat null
+14:55:50.641 › notifyNetstat null
+14:56:51.236 › notifyNetstat null
+14:58:33.450 › notifyNetstat null
+14:59:41.260 › notifyNetstat null
+15:01:30.946 › notifyNetstat null
+15:03:27.954 › notifyNetstat null
+15:05:19.628 › notifyNetstat null
+15:06:20.270 › notifyNetstat null
+15:10:37.949 › notifyNetstat null
+15:11:47.435 › notifyNetstat null
+15:13:31.090 › notifyNetstat null
+15:14:31.687 › notifyNetstat null
+15:16:17.098 › notifyNetstat null
+15:17:17.436 › notifyNetstat null
+15:19:07.215 › notifyNetstat null
+15:20:07.755 › notifyNetstat null
+15:22:00.150 › notifyNetstat null
+15:23:00.815 › notifyNetstat null
+15:24:45.111 › notifyNetstat null
+15:25:45.821 › notifyNetstat null
+15:27:23.443 › notifyNetstat null
+15:29:05.439 › notifyNetstat null
+15:30:51.641 › notifyNetstat null
+15:32:53.882 › notifyNetstat null
+15:33:54.534 › notifyNetstat null
+15:35:30.854 › notifyNetstat null
+15:36:33.522 › notifyNetstat null
+15:38:17.229 › notifyNetstat null
+15:40:05.881 › notifyNetstat null
+15:41:06.571 › notifyNetstat null
+15:42:28.877 › notifyNetstat null
+15:43:29.532 › notifyNetstat null
+15:45:24.883 › notifyNetstat null
+15:46:25.581 › notifyNetstat null
+15:48:04.980 › notifyNetstat null
+15:49:05.572 › notifyNetstat null
+15:50:43.884 › notifyNetstat null
+15:51:44.556 › notifyNetstat null
+15:53:41.888 › notifyNetstat null
+15:54:42.264 › notifyNetstat null
+15:56:30.908 › notifyNetstat null
+15:57:31.558 › notifyNetstat null
+15:59:26.886 › notifyNetstat null
+16:00:27.615 › notifyNetstat null
+16:01:48.550 › notifyNetstat null
+16:03:38.245 › notifyNetstat null
+16:05:23.970 › notifyNetstat null
+16:06:24.553 › notifyNetstat null
+16:08:18.906 › notifyNetstat null
+16:09:19.241 › notifyNetstat null
+16:11:13.903 › notifyNetstat null
+16:12:14.557 › notifyNetstat null
+16:14:04.242 › notifyNetstat null
+16:15:55.285 › notifyNetstat null
+16:17:43.917 › notifyNetstat null
+16:18:44.566 › notifyNetstat null
+16:20:39.920 › notifyNetstat null
+16:21:40.600 › notifyNetstat null
+16:23:31.900 › notifyNetstat null
+16:24:33.607 › notifyNetstat null
+16:26:10.768 › notifyNetstat null
+16:27:19.569 › notifyNetstat null
+16:29:51.021 › notifyNetstat null
+16:31:39.601 › notifyNetstat null
+16:32:47.290 › notifyNetstat null
+16:34:40.731 › notifyNetstat null
+16:35:41.338 › notifyNetstat null
+16:36:42.992 › notifyNetstat null
+16:38:37.640 › notifyNetstat null
+16:39:38.331 › notifyNetstat null
+16:41:14.587 › notifyNetstat null
+16:42:27.295 › notifyNetstat null
+16:44:23.690 › notifyNetstat null
+16:46:16.732 › notifyNetstat null
+16:48:12.072 › notifyNetstat null
+16:49:12.772 › notifyNetstat null
+16:51:11.070 › notifyNetstat null
+16:52:11.759 › notifyNetstat null
+16:53:12.864 › notifyNetstat null
+16:55:13.064 › notifyNetstat null
+16:56:13.410 › notifyNetstat null
+16:58:11.066 › notifyNetstat null
+16:59:11.744 › notifyNetstat null
+17:01:11.076 › notifyNetstat null
+17:02:11.726 › notifyNetstat null
+17:05:49.066 › notifyNetstat null
+17:06:49.711 › notifyNetstat null
+17:10:22.986 › notifyNetstat null
+17:11:23.718 › notifyNetstat null
+17:13:10.991 › notifyNetstat null
+17:14:11.568 › notifyNetstat null
+17:15:56.071 › notifyNetstat null
+17:16:56.658 › notifyNetstat null
+17:19:28.464 › notifyNetstat null
+17:20:28.992 › notifyNetstat null
+17:23:32.836 › notifyNetstat null
+17:24:33.186 › notifyNetstat null
+17:26:23.825 › notifyNetstat null
+17:27:24.537 › notifyNetstat null
+17:28:36.859 › notifyNetstat null
+17:29:37.497 › notifyNetstat null
+17:31:25.845 › notifyNetstat null
+17:32:26.488 › notifyNetstat null
+17:34:15.854 › notifyNetstat null
+17:35:16.437 › notifyNetstat null
+17:37:07.192 › notifyNetstat null
+17:38:43.249 › notifyNetstat null
+17:40:30.959 › notifyNetstat null
+17:41:31.435 › notifyNetstat null
+17:43:20.880 › notifyNetstat null
+17:44:21.588 › notifyNetstat null
+17:45:39.888 › notifyNetstat null
+17:46:40.537 › notifyNetstat null
+17:48:17.692 › notifyNetstat null
+17:49:56.698 › notifyNetstat null
+17:50:57.184 › notifyNetstat null
+17:52:46.862 › notifyNetstat null
+17:53:47.200 › notifyNetstat null
+17:55:33.821 › notifyNetstat null
+17:56:43.532 › notifyNetstat null
+17:58:35.070 › notifyNetstat null
+17:59:35.558 › notifyNetstat null
+18:01:18.703 › notifyNetstat null
+18:02:19.221 › notifyNetstat null
+18:04:12.874 › notifyNetstat null
+18:05:13.502 › notifyNetstat null
+18:08:47.918 › notifyNetstat null
+18:09:48.302 › notifyNetstat null
+18:11:33.048 › notifyNetstat null
+18:12:33.607 › notifyNetstat null
+18:14:27.025 › notifyNetstat null
+18:15:27.770 › notifyNetstat null
+18:16:28.594 › notifyNetstat null
+18:18:13.902 › notifyNetstat null
+18:19:20.559 › notifyNetstat null
+18:21:08.314 › notifyNetstat null
+18:23:00.926 › notifyNetstat null
+18:24:01.315 › notifyNetstat null
+18:25:45.965 › notifyNetstat null
+18:26:46.712 › notifyNetstat null
+18:28:17.304 › notifyNetstat null
+18:30:00.805 › notifyNetstat null
+18:31:07.650 › notifyNetstat null
+18:32:48.310 › notifyNetstat null
+18:34:28.965 › notifyNetstat null
+18:35:29.676 › notifyNetstat null
+18:36:30.610 › notifyNetstat null
+18:38:28.982 › notifyNetstat null
+18:39:29.626 › notifyNetstat null
+18:42:17.443 › notifyNetstat null
+18:43:56.034 › notifyNetstat null
+18:44:58.649 › notifyNetstat null
+18:46:50.009 › notifyNetstat null
+18:48:00.776 › notifyNetstat null
+18:58:30.277 › notifyNetstat null
+19:00:05.702 › notifyNetstat null
+19:01:08.404 › notifyNetstat null
+19:02:49.095 › notifyNetstat null
+19:04:37.199 › notifyNetstat null
+19:06:29.596 › notifyNetstat null
+19:07:30.591 › notifyNetstat null
+19:08:31.428 › notifyNetstat null
+19:10:06.751 › notifyNetstat null
+19:11:07.443 › notifyNetstat null
+19:12:45.703 › notifyNetstat null
+19:13:54.105 › notifyNetstat null
+19:15:44.752 › notifyNetstat null
+19:16:45.436 › notifyNetstat null
+19:18:29.760 › notifyNetstat null
+19:19:30.419 › notifyNetstat null
+19:21:24.850 › notifyNetstat null
+19:22:25.493 › notifyNetstat null
+19:24:11.789 › notifyNetstat null
+19:25:12.428 › notifyNetstat null
+19:27:05.788 › notifyNetstat null
+19:28:06.436 › notifyNetstat null
+19:30:02.774 › notifyNetstat null
+19:31:03.439 › notifyNetstat null
+19:32:37.793 › notifyNetstat null
+19:33:38.437 › notifyNetstat null
+19:34:48.792 › notifyNetstat null
+19:35:49.438 › notifyNetstat null
+19:37:11.803 › notifyNetstat null
+19:38:12.445 › notifyNetstat null
+19:39:13.435 › notifyNetstat null

@@ -1,0 +1,113 @@
+18:23:33.308 › start http://localhost:9222
+18:23:33.357 › listenDevtoolMsg 已经创建监听事件
+18:23:33.631 › WinManager initStats true
+18:23:33.637 › init ServerManager
+18:23:35.462 › 当前本机Node版本：v14.17.0
+18:23:35.486 › apiServer started on 9001
+18:23:35.488 › wsServer started on 127.0.0.1:9002
+18:23:35.497 › install `vue-devtools` success
+
+18:23:35.546 › TcpServer connect host=10.92.119.183, port=9006
+18:23:35.548 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+18:23:35.548 › TcpServer connect host=10.92.119.183, port=9005
+18:23:35.550 › TcpServer send to:9006 {"type":"io","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+18:23:35.582 › 写入完成
+18:23:35.598 › referer null
+18:23:35.598 › configRoot /fdt/httprequest/log/vue.config.js
+18:23:35.598 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.7.10 ios/5461 (iPhone 6S; iOS 15.7.1; zh_CN; iPhone8,1; S3)',
+    'Fdt-Uid': '45a69d24fc59d15ac9e7993b3705c677',
+    'Fdt-Token': '4B79AAA8-E072-DD5D-853E-E7B7C54241CA',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+18:23:35.696 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1686911015,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Fri, 16 Jun 2023 10:23:35 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.7.10 ios/5461 (iPhone 6S; iOS 15.7.1; zh_CN; iPhone8,1; S3)',
+      'Fdt-Uid': '45a69d24fc59d15ac9e7993b3705c677',
+      'Fdt-Token': '4B79AAA8-E072-DD5D-853E-E7B7C54241CA',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+18:23:35.703 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:249891
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+18:23:35.844 › 写入完成
+18:23:36.205 › TcpServer connect host=10.92.119.183, port=9006
+18:23:36.207 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+18:23:36.260 › did-finish-load
+18:23:36.345 › 写入完成
+18:23:40.551 › ojwnmzc1rio00000 onTimeout says nothing
+18:23:41.211 › 13kc3fge5k7400000 onTimeout says nothing
+18:24:36.237 › TcpServer connect host=10.92.119.183, port=9006
+18:24:36.249 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+18:24:36.333 › 写入完成
+18:24:41.251 › 74dw9k07gd400000 onTimeout says nothing
+18:25:02.882 › TcpServer connect host=10.92.119.183, port=9006
+18:25:02.888 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+18:25:02.985 › 写入完成
+18:25:03.459 › TcpServer connect host=10.92.119.183, port=9006
+18:25:03.460 › TcpServer send to:9006 {"type":"ws","momoid":"862234285","nickname":"杨杨","mac_address":"a021bd08-e7b8-5c11-9735-dec4695641eb"}
+18:25:03.558 › 写入完成
+18:25:08.465 › w7zc33friow00000 onTimeout says nothing
+18:25:15.080 › --closeManagerWin--- {}

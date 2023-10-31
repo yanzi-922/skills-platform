@@ -1,0 +1,4787 @@
+11:47:22.994 › start http://localhost:9222
+11:47:23.010 › listenDevtoolMsg 已经创建监听事件
+11:47:23.142 › initStats true
+11:47:24.570 › 当前本机Node版本：v14.17.0
+11:47:24.571 › apiServer started on 9001
+11:47:24.572 › wsServer started on 127.0.0.1:9002
+11:47:24.582 › install `vue-devtools` success
+
+11:47:24.650 › referer null
+11:47:24.651 › configRoot /fdt/httprequest/log/vue.config.js
+11:47:24.651 › sendData {
+  uri: 'http://api.immomo.com/v1/mk/version/checkupdate',
+  method: 'post',
+  headers: {
+    'User-Agent': 'MomoChat/9.7.1 ios/5268 (iPhone 6S; iOS 15.7.1; zh_CN; iPhone8,1; S1)',
+    'Fdt-Uid': '100f0e30f98a4dd51b27fa0071245ff8',
+    'Fdt-Token': '66ED02C7-E1F3-9A47-415D-0133F3E6C320',
+    'Accept-Encoding': 'utf-8',
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  resolveWithFullResponse: true,
+  json: true,
+  qs: {
+    __FDT_URL__: 'http://api.immomo.com/v1/mk/version/checkupdate',
+    bid: '1001009'
+  }
+}
+11:47:24.749 › repos {
+  statusCode: 200,
+  body: {
+    ec: 0,
+    em: 'success',
+    errcode: 0,
+    errmsg: 'success',
+    timesec: 1678852044,
+    data: { is_v3: 1 }
+  },
+  headers: {
+    date: 'Wed, 15 Mar 2023 03:47:24 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'transfer-encoding': 'chunked',
+    connection: 'close',
+    vary: 'Accept-Encoding',
+    'cache-control': 'max-age=0',
+    'fdt-code': '4004',
+    server: 'momo',
+    via: 'vweb003.ali.momo.com',
+    'x-frame-options': 'SAMEORIGIN'
+  },
+  request: {
+    uri: {
+      protocol: 'http:',
+      slashes: true,
+      auth: null,
+      host: 'api.immomo.com',
+      port: null,
+      hostname: 'api.immomo.com',
+      hash: null,
+      search: '?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      query: '__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      pathname: '/v1/mk/version/checkupdate',
+      path: '/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009',
+      href: 'http://api.immomo.com/v1/mk/version/checkupdate?__FDT_URL__=http%3A%2F%2Fapi.immomo.com%2Fv1%2Fmk%2Fversion%2Fcheckupdate&bid=1001009'
+    },
+    method: 'post',
+    headers: {
+      'User-Agent': 'MomoChat/9.7.1 ios/5268 (iPhone 6S; iOS 15.7.1; zh_CN; iPhone8,1; S1)',
+      'Fdt-Uid': '100f0e30f98a4dd51b27fa0071245ff8',
+      'Fdt-Token': '66ED02C7-E1F3-9A47-415D-0133F3E6C320',
+      'Accept-Encoding': 'utf-8',
+      'Content-Type': 'application/x-www-form-urlencoded',
+      accept: 'application/json',
+      'content-length': 0
+    }
+  }
+}
+11:47:24.773 › Error: [bridge]http.request请求失败，需要重新登录。
+    at /Applications/fdt.app/Contents/Resources/app.asar/dist/electron/main.js:9:252128
+    at tryCatcher (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromise0 (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:649:10)
+    at Promise._settlePromises (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/promise.js:729:18)
+    at _drainQueueStep (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:93:12)
+    at _drainQueue (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:102:5)
+    at Immediate.Async.drainQueues [as _onImmediate] (/Applications/fdt.app/Contents/Resources/app.asar/node_modules/bluebird/js/release/async.js:15:14)
+    at processImmediate (internal/timers.js:439:21)
+11:47:24.894 › 写入完成
+11:47:25.256 › did-finish-load
+11:47:25.331 › 写入完成
+11:47:28.923 › 授权登录成功
+11:47:28.945 › ipcAcountEventsCallback {
+  success: true,
+  message: 'success',
+  type: 'login',
+  data: { type: 'main' }
+} { source: 'qr' }
+11:47:29.180 › 写入完成
+11:47:29.450 › stdout 开始执行命令：`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`
+11:47:29.450 › stdout 安装/更新准备就绪..
+11:47:29.461 › checkInnerNetwork 10.92.120.187
+11:47:29.466 › stdout [spawn:exit] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，返回码 code:0 signal:null
+11:47:29.511 › emitRender constants.RENDER_WATCH_WIFI render.watch.wifi
+11:47:29.512 › stdout [spawn:close] 命令`/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I`执行完成，状态码：0
+11:47:29.543 › on:update.ready null
+11:47:29.548 › Checking for update
+11:47:29.552 › requestCookie {}
+11:47:29.552 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectInfo?bid=1001357&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectInfo?bid=1001357&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+11:47:29.603 › requestCookie {}
+11:47:29.604 › [GET] https://test-mg.immomo.com//mg/api/open/fdt/template?type=template 
+options {
+  uri: '/mg/api/open/fdt/template?type=template',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://test-mg.immomo.com/',
+  json: true
+}
+11:47:29.608 › requestCookie {}
+11:47:29.608 › [GET] https://fep.wemomo.com/api/v1/fep/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1 
+options {
+  uri: '/project/projectList?gitGroupId=5ebd0f7fb14ed40396233217&source=fdt_request&companyId=1',
+  method: 'GET',
+  qs: '',
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://fep.wemomo.com/api/v1/fep',
+  json: true
+}
+11:47:29.613 › requestCookie {}
+11:47:29.613 › [GET] https://npm.wemomo.com/-/search/@fdt%2F 
+options {
+  uri: '/-/search/@fdt%2F',
+  method: 'GET',
+  qs: {},
+  jar: { _jar: { enableLooseMode: true, store: '[object]' } },
+  baseUrl: 'https://npm.wemomo.com',
+  json: true
+}
+11:47:29.725 › 写入完成
+11:47:29.863 › Update for version 2.3.1 is not available (latest version: 2.3.1, downgrade is disallowed).
+11:47:29.864 › updateResult {
+  versionInfo: {
+    version: '2.3.1',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.3.1-mac.zip',
+    sha512: 'ofNTqbQhpD86m+voDT8K87EbpA0NaMYT3PZlfP+GpPPSbuXfPPRplCEOSoMSJPDCx4CyiM/gYVnqbgTgo9FZsA==',
+    releaseNotes: '1、支持MWC容器调试\n2、修复已知问题',
+    releaseDate: '2022-01-05T11:10:48.978Z'
+  },
+  updateInfo: {
+    version: '2.3.1',
+    files: [ '[object]', '[object]' ],
+    path: 'fdt-2.3.1-mac.zip',
+    sha512: 'ofNTqbQhpD86m+voDT8K87EbpA0NaMYT3PZlfP+GpPPSbuXfPPRplCEOSoMSJPDCx4CyiM/gYVnqbgTgo9FZsA==',
+    releaseNotes: '1、支持MWC容器调试\n2、修复已知问题',
+    releaseDate: '2022-01-05T11:10:48.978Z'
+  }
+}
+11:47:29.898 › did-finish-load
+11:47:29.966 › 写入完成
+11:47:31.577 › device_manager create
+11:47:31.679 › 写入完成
+11:47:32.121 › 写入完成
+11:47:32.161 › did-finish-load
+11:47:32.249 › 写入完成
+11:47:34.531 › pha501u97rk00000 onTimeout says nothing
+11:47:34.660 › 13bej3p2pgmo00000 onTimeout says nothing
+11:47:36.762 › **********日志*********-S
+11:47:36.763 › {
+  type: 'deviceAdded',
+  data: {
+    brand: 'apple',
+    model: 'iPhone XS Max',
+    deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+    momoVersion: '9.6.2'
+  }
+}
+11:47:36.765 › **********************-E
+11:47:36.766 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:36.766 › {
+  level: 'log',
+  content: {
+    type: 'deviceAdded',
+    data: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:36.767 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:36.874 › 写入完成
+11:47:37.755 › **********日志*********-S
+11:47:37.756 › {
+  type: 'log',
+  data: {
+    isResourceOfflined: 1,
+    uploadTime: 1678852057329,
+    isFirstError: 1,
+    id: '91705EDB-18C0-44B6-99A8-4A5F0C920F2B',
+    log: [
+      '1678852054916|native|log|[LC]showLoadingPage&&&native',
+      '1678852054916|native|log|[MM]createTimer',
+      '1678852054916|native|log|[LC]onWebViewCreate',
+      '1678852054938|native|log|[LC]onPageStart&&&https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187&_offline=1',
+      '1678852055039|native|log|[LC]hideLoadingPage&&&JSBridge',
+      '1678852055054|native|log|[LC]hideLoadingPage&&&onPageFinished',
+      '1678852055054|native|log|[MM]closeTimer&&&onPageFinished',
+      '1678852055054|native|log|[LC]onPageFinished&&&https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187&_offline=1',
+      '1678852055234|native|log|[LC]onResume',
+      '1678852057329|native|log|[MB]BridgeCall&&&ui&&&close&&&{}&&&83AAD005-85A1-4032-9130-9DFA5C87CD2B'
+    ],
+    foreground: true,
+    bid: '1001009',
+    createTime: 1678852054916,
+    url: 'https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187'
+  }
+}
+11:47:37.758 › **********************-E
+11:47:37.759 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:37.759 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isResourceOfflined: 1,
+      uploadTime: 1678852057329,
+      isFirstError: 1,
+      id: '91705EDB-18C0-44B6-99A8-4A5F0C920F2B',
+      log: '[array]',
+      foreground: true,
+      bid: '1001009',
+      createTime: 1678852054916,
+      url: 'https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187'
+    }
+  }
+}
+11:47:37.760 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:37.770 › **********日志*********-S
+11:47:37.770 › {
+  type: 'log',
+  data: {
+    isResourceOfflined: 1,
+    uploadTime: 1678852057331,
+    isFirstError: 0,
+    id: '91705EDB-18C0-44B6-99A8-4A5F0C920F2B',
+    log: [ '1678852057331|native|log|[LC]onPause' ],
+    foreground: true,
+    bid: '1001009',
+    createTime: 1678852054916,
+    url: 'https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187'
+  }
+}
+11:47:37.771 › **********************-E
+11:47:37.772 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:37.773 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isResourceOfflined: 1,
+      uploadTime: 1678852057331,
+      isFirstError: 0,
+      id: '91705EDB-18C0-44B6-99A8-4A5F0C920F2B',
+      log: '[array]',
+      foreground: true,
+      bid: '1001009',
+      createTime: 1678852054916,
+      url: 'https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187'
+    }
+  }
+}
+11:47:37.773 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:37.879 › 写入完成
+11:47:38.050 › **********日志*********-S
+11:47:38.051 › {
+  type: 'pageRemoved',
+  data: { uuid: '83AAD005-85A1-4032-9130-9DFA5C87CD2B' }
+}
+11:47:38.052 › **********************-E
+11:47:38.053 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:38.053 › {
+  level: 'log',
+  content: {
+    type: 'pageRemoved',
+    data: { uuid: '83AAD005-85A1-4032-9130-9DFA5C87CD2B' }
+  }
+}
+11:47:38.054 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:38.060 › **********日志*********-S
+11:47:38.060 › {
+  type: 'log',
+  data: {
+    isResourceOfflined: 1,
+    uploadTime: 1678852057672,
+    isFirstError: 0,
+    id: '91705EDB-18C0-44B6-99A8-4A5F0C920F2B',
+    log: [ '1678852057672|native|log|[LC]destroy' ],
+    foreground: true,
+    bid: '1001009',
+    createTime: 1678852054916,
+    url: 'https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187'
+  }
+}
+11:47:38.061 › **********************-E
+11:47:38.061 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:38.061 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isResourceOfflined: 1,
+      uploadTime: 1678852057672,
+      isFirstError: 0,
+      id: '91705EDB-18C0-44B6-99A8-4A5F0C920F2B',
+      log: '[array]',
+      foreground: true,
+      bid: '1001009',
+      createTime: 1678852054916,
+      url: 'https://test-s.immomo.com/fep/momo/m-fes-sdk/fdt-landing-page/index.html?_bid=1001009&codef=kU9kIr7dnOTUYmVPYYdKxcRKpT77sfpZGTUWe7sf6fVCd8rh17nl8AfoxHN%2FWra7Q4Kv05HpwuQVsYhMEn94IA%3D%3D&codee=-BB0B-9102-A084-E3C2178124A3&ip=172.16.232.187'
+    }
+  }
+}
+11:47:38.062 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:38.063 › **********日志*********-S
+11:47:38.063 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852057680|native|MWC_LOG|[MWC]Log&&&workerId的日志清除成功，[MWC]ts=2.81660，method:+[MWCLogManager destroyWorkerLog:]，wid=83AAD005-85A1-4032-9130-9DFA5C87CD2B，bid=(null)，jsf=0.0.0,',
+    funcName: '+[MWCLogManager destroyWorkerLog:]',
+    source: 'mwc',
+    workerId: '83AAD005-85A1-4032-9130-9DFA5C87CD2B',
+    diffDate: 2.8165969848632812
+  }
+}
+11:47:38.064 › **********************-E
+11:47:38.064 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:38.064 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852057680|native|MWC_LOG|[MWC]Log&&&workerId的日志清除成功，[MWC]ts=2.81660，method:+[MWCLogManager destroyWorkerLog:]，wid=83AAD005-85A1-4032-9130-9DFA5C87CD2B，bid=(null)，jsf=0.0.0,',
+      funcName: '+[MWCLogManager destroyWorkerLog:]',
+      source: 'mwc',
+      workerId: '83AAD005-85A1-4032-9130-9DFA5C87CD2B',
+      diffDate: 2.8165969848632812
+    }
+  }
+}
+11:47:38.065 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:38.168 › 写入完成
+11:47:39.768 › **********日志*********-S
+11:47:39.771 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:39.772 › **********************-E
+11:47:39.773 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:39.774 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:39.774 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:39.881 › 写入完成
+11:47:41.750 › 146pvyt1ephc00000 onTimeout says nothing
+11:47:42.635 › **********日志*********-S
+11:47:42.636 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852062259|native|MWC_LOG|[MWC]Log&&&fep config 配置被关了，[MWC]ts=0.00017，method:+[MKHolderMWC create:workerId:package:]，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+    funcName: '+[MKHolderMWC create:workerId:package:]',
+    source: 'mwc',
+    workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+    diffDate: 0.00017011165618896484
+  }
+}
+11:47:42.638 › **********************-E
+11:47:42.639 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.639 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852062259|native|MWC_LOG|[MWC]Log&&&fep config 配置被关了，[MWC]ts=0.00017，method:+[MKHolderMWC create:workerId:package:]，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+      funcName: '+[MKHolderMWC create:workerId:package:]',
+      source: 'mwc',
+      workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+      diffDate: 0.00017011165618896484
+    }
+  }
+}
+11:47:42.640 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.686 › **********日志*********-S
+11:47:42.687 › {
+  type: 'pageOpened',
+  data: {
+    userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+    deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+    title: '',
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495',
+    uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+  }
+}
+11:47:42.688 › **********************-E
+11:47:42.688 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.689 › {
+  level: 'log',
+  content: {
+    type: 'pageOpened',
+    data: {
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      title: '',
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495',
+      uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    }
+  }
+}
+11:47:42.690 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.745 › **********日志*********-S
+11:47:42.746 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852062373|native|log|[MB]BridgeCall&&&response&&&{\\"network_type\\":\\"wifi\\"}&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852062366"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852062374,
+    isFirstError: 1
+  }
+}
+11:47:42.747 › **********************-E
+11:47:42.748 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.749 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852062374, isFirstError: 1 }
+  }
+}
+11:47:42.749 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.753 › **********日志*********-S
+11:47:42.753 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852062373|native|log|[MB]BridgeCall&&&response&&&{\\"network_type\\":\\"wifi\\"}&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852062366"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852062374,
+    isFirstError: 0
+  }
+}
+11:47:42.754 › **********************-E
+11:47:42.754 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.754 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852062374, isFirstError: 0 }
+  }
+}
+11:47:42.755 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.761 › **********日志*********-S
+11:47:42.762 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:42.762 › **********************-E
+11:47:42.763 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.763 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:42.764 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.817 › **********日志*********-S
+11:47:42.818 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852062445|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://mk.immomo.com/optech/girlgreet/feedGreetDetail?mkVersion=1.0.11.0，[MWC]ts=0.18638，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+    funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+    source: 'mwc',
+    workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+    diffDate: 0.18637704849243164
+  }
+}
+11:47:42.819 › **********************-E
+11:47:42.820 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.820 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852062445|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://mk.immomo.com/optech/girlgreet/feedGreetDetail?mkVersion=1.0.11.0，[MWC]ts=0.18638，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+      funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+      source: 'mwc',
+      workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+      diffDate: 0.18637704849243164
+    }
+  }
+}
+11:47:42.821 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.822 › **********日志*********-S
+11:47:42.822 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852062445|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"avatar\\":\\"https:\\\\/\\\\/img.momocdn.com\\\\/album\\\\/2D\\\\/24\\\\/2D24D4FF-E9E5-9E15-E01A-8E5AAC6B876220211118_S.jpg\\",\\"feedInfo\\":{\\"owner\\":\\"913350404\\",\\"gotoStr\\":\\"[查看详情|goto_commonfeed_profile|az11278903664]\\",\\"userInfo\\":null,\\"id\\":\\"az11278903664\\",\\"microvideo\\":null,\\"contentJson\\":[{\\"action\\":\\"\\",\\"color\\":\\"\\",\\"type\\":1,\\"text\\":\\"[\\\\/得意][\\\\/得意]\\"}],\\"likeCount\\":null,\\"likeInfo\\":null,\\"createTime\\":null,\\"clientLayoutPics\\":[]},\\"remoteId\\":\\"913350404\\",\\"age\\":33,\\"chatGoto\\":\\"{\\\\\\"cb_path\\\\\\":\\\\\\"\\\\\\",\\\\\\"cb_prm\\\\\\":\\\\\\"\\\\\\",\\\\\\"m\\\\\\":{\\\\\\"a\\\\\\":\\\\\\"goto_hello_chat_card\\\\\\",\\\\\\"t\\\\\\":\\\\\\"聊天\\\\\\",\\\\\\"a_id\\\\\\":\\\\\\"\\\\\\",\\\\\\"prm\\\\\\":\\\\\\"{\\\\\\\\\\\\\\"momoid\\\\\\\\\\\\\\":\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\"}\\\\\\"},\\\\\\"cb_url\\\\\\":\\\\\\"\\\\\\"}\\",\\"msg\\":null,\\"sex\\":\\"M\\",\\"name\\":\\"好惆怅1\\",\\"remoteCity\\":\\"北京市\\"},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852062}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852062366"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852062446,
+    isFirstError: 1
+  }
+}
+11:47:42.823 › **********************-E
+11:47:42.824 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.824 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852062446, isFirstError: 1 }
+  }
+}
+11:47:42.825 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.825 › **********日志*********-S
+11:47:42.826 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852062445|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"avatar\\":\\"https:\\\\/\\\\/img.momocdn.com\\\\/album\\\\/2D\\\\/24\\\\/2D24D4FF-E9E5-9E15-E01A-8E5AAC6B876220211118_S.jpg\\",\\"feedInfo\\":{\\"owner\\":\\"913350404\\",\\"gotoStr\\":\\"[查看详情|goto_commonfeed_profile|az11278903664]\\",\\"userInfo\\":null,\\"id\\":\\"az11278903664\\",\\"microvideo\\":null,\\"contentJson\\":[{\\"action\\":\\"\\",\\"color\\":\\"\\",\\"type\\":1,\\"text\\":\\"[\\\\/得意][\\\\/得意]\\"}],\\"likeCount\\":null,\\"likeInfo\\":null,\\"createTime\\":null,\\"clientLayoutPics\\":[]},\\"remoteId\\":\\"913350404\\",\\"age\\":33,\\"chatGoto\\":\\"{\\\\\\"cb_path\\\\\\":\\\\\\"\\\\\\",\\\\\\"cb_prm\\\\\\":\\\\\\"\\\\\\",\\\\\\"m\\\\\\":{\\\\\\"a\\\\\\":\\\\\\"goto_hello_chat_card\\\\\\",\\\\\\"t\\\\\\":\\\\\\"聊天\\\\\\",\\\\\\"a_id\\\\\\":\\\\\\"\\\\\\",\\\\\\"prm\\\\\\":\\\\\\"{\\\\\\\\\\\\\\"momoid\\\\\\\\\\\\\\":\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\"}\\\\\\"},\\\\\\"cb_url\\\\\\":\\\\\\"\\\\\\"}\\",\\"msg\\":null,\\"sex\\":\\"M\\",\\"name\\":\\"好惆怅1\\",\\"remoteCity\\":\\"北京市\\"},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852062}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852062366"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852062446,
+    isFirstError: 0
+  }
+}
+11:47:42.826 › **********************-E
+11:47:42.827 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.827 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852062446, isFirstError: 0 }
+  }
+}
+11:47:42.827 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.894 › **********日志*********-S
+11:47:42.894 › {
+  type: 'pageOpened',
+  data: {
+    userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+    deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+    title: '',
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1',
+    uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+  }
+}
+11:47:42.895 › **********************-E
+11:47:42.895 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:42.896 › {
+  level: 'log',
+  content: {
+    type: 'pageOpened',
+    data: {
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      title: '',
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1',
+      uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    }
+  }
+}
+11:47:42.896 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:43.000 › 写入完成
+11:47:43.721 › ---constants.WS_MESSAGE_TO_DEVICE---
+11:47:43.721 › {"type":"injectScript","data":{"uuid":"5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2","deviceID":"c1b2fd82a7a1f66d7f466cab93472495","wsId":"de5bbcrz6ls00000"}}
+11:47:43.726 › ---constants.WS_MESSAGE_TO_DEVICE---
+11:47:43.726 › {"type":"injectScript","data":{"uuid":"5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2","deviceID":"c1b2fd82a7a1f66d7f466cab93472495","wsId":"de5bbcrz6ls00000"}}
+11:47:43.768 › 真机bridges面板 又读取了文件
+11:47:43.843 › 写入完成
+11:47:44.148 › did-finish-load
+11:47:44.149 › did-finish-load
+11:47:44.149 › DevtoolsWin-opts.title 
+11:47:44.258 › 写入完成
+11:47:45.107 › **********日志*********-S
+11:47:45.108 › {
+  type: 'log',
+  data: {
+    isFirstError: 1,
+    uploadTime: 1678852062315,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062315|native|log|[LC]showLoadingPage&&&native' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.110 › **********************-E
+11:47:45.110 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.111 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 1,
+      uploadTime: 1678852062315,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.112 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.114 › **********日志*********-S
+11:47:45.115 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062315,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062315|native|log|[MM]createTimer' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.116 › **********************-E
+11:47:45.116 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.117 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062315,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.117 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.118 › **********日志*********-S
+11:47:45.118 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062315,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062315|native|log|[LC]onWebViewCreate' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.119 › **********************-E
+11:47:45.119 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.119 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062315,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.120 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.120 › **********日志*********-S
+11:47:45.121 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062323,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062323|native|log|[LC]onResume' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.121 › **********************-E
+11:47:45.122 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.122 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062323,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.122 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.123 › **********日志*********-S
+11:47:45.123 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062342,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062342|native|log|[LC]onPageStart&&&https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.124 › **********************-E
+11:47:45.124 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.124 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062342,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.125 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.125 › **********日志*********-S
+11:47:45.126 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062374,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062374|native|log|[MB]BridgeCall&&&device&&&getNetworkType&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852062366"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.126 › **********************-E
+11:47:45.126 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.127 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062374,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.127 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.128 › **********日志*********-S
+11:47:45.128 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062374,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062374|native|log|[MB]BridgeCall&&&ui&&&setPulldown&&&{"type":0}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.129 › **********************-E
+11:47:45.129 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.130 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062374,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.130 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.131 › **********日志*********-S
+11:47:45.131 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062374,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062374|native|log|[MB]BridgeCall&&&ui&&&showVerticalScrollIndicator&&&{"showIndicator":0}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.131 › **********************-E
+11:47:45.132 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.132 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062374,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.132 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.133 › **********日志*********-S
+11:47:45.133 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062375,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062375|native|log|[MB]BridgeCall&&&http&&&request&&&{"encode":0,"method":"post","dataType":"json","data":{"_version_":1000},"type":"POST","callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852062366","url":"https:\\/\\/mk.immomo.com\\/optech\\/girlgreet\\/feedGreetDetail"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.134 › **********************-E
+11:47:45.134 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.134 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062375,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.135 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.135 › **********日志*********-S
+11:47:45.136 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062385,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062385|native|log|[LC]hideLoadingPage&&&JSBridge' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.136 › **********************-E
+11:47:45.136 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.137 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062385,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.137 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.138 › **********日志*********-S
+11:47:45.138 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062386,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062385|native|log|[MB]BridgeCall&&&ui&&&loadingView&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.138 › **********************-E
+11:47:45.138 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.139 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062386,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.139 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.140 › **********日志*********-S
+11:47:45.140 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062448,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062448|native|log|[MB]BridgeCall&&&action&&&analyzeRecord&&&{"action_name":"content.feeddetail","require_id":"16541","log_id":"","args":{"feed_id":"az11278903664","content":"1","feed_owner":"913350404","city":"北京市","photo":"0"},"page_name":"female_ecology.feedpage","event_type":"show"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.141 › **********************-E
+11:47:45.141 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.141 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062448,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.142 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.142 › **********日志*********-S
+11:47:45.142 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062520,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062520|native|log|[LC]hideLoadingPage&&&onPageFinished' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.143 › **********************-E
+11:47:45.143 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.143 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062520,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.144 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.144 › **********日志*********-S
+11:47:45.145 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062520,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852062520|native|log|[MM]closeTimer&&&onPageFinished' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.145 › **********************-E
+11:47:45.145 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.145 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062520,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.146 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.154 › **********日志*********-S
+11:47:45.154 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852062520,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852062520|native|log|[LC]onPageFinished&&&https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.155 › **********************-E
+11:47:45.155 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.155 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852062520,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.155 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.156 › **********日志*********-S
+11:47:45.157 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852063469,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852063469|js|ERR_3.1|[JE]console.error&&&{"message":"{}","stack":"https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1:1:622 Ht@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11507 Kt@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11426 Vt@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11105 https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:34901 ……"}'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.157 › **********************-E
+11:47:45.157 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.157 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852063469,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.158 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.266 › 写入完成
+11:47:45.769 › **********日志*********-S
+11:47:45.770 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:45.770 › **********************-E
+11:47:45.771 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.771 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:45.772 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.877 › 写入完成
+11:47:45.947 › **********日志*********-S
+11:47:45.947 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852065517,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852065517|native|log|[MB]BridgeCall&&&fdt&&&keepScreenAlwaysLight&&&{}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:45.948 › **********************-E
+11:47:45.949 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:45.949 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852065517,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:45.950 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.056 › 写入完成
+11:47:46.150 › **********日志*********-S
+11:47:46.150 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852065771,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852065771|native|log|[MB]BridgeCall&&&storage&&&getItem&&&{"path":"mk_tool_hide","key":"mk_tool_hide","callback":"mm._callbacks.getItem.__BRIDGE_CALLBACK__3_1678852065770"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:46.151 › **********************-E
+11:47:46.152 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.153 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852065771,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:46.153 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.157 › **********日志*********-S
+11:47:46.158 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852065779|native|log|[MB]BridgeCall&&&response&&&1000000110&&&{"callback":"mm._callbacks.getVersion.__BRIDGE_CALLBACK__4_1678852065779"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852065780,
+    isFirstError: 1
+  }
+}
+11:47:46.158 › **********************-E
+11:47:46.159 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.159 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852065780, isFirstError: 1 }
+  }
+}
+11:47:46.159 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.160 › **********日志*********-S
+11:47:46.160 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852065779|native|log|[MB]BridgeCall&&&response&&&1000000110&&&{"callback":"mm._callbacks.getVersion.__BRIDGE_CALLBACK__4_1678852065779"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852065780,
+    isFirstError: 0
+  }
+}
+11:47:46.161 › **********************-E
+11:47:46.161 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.161 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852065780, isFirstError: 0 }
+  }
+}
+11:47:46.162 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.162 › **********日志*********-S
+11:47:46.163 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852065780,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852065780|native|log|[MB]BridgeCall&&&offline&&&getVersion&&&{"bid":"1003741","callback":"mm._callbacks.getVersion.__BRIDGE_CALLBACK__4_1678852065779"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:46.163 › **********************-E
+11:47:46.163 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.163 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852065780,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:46.164 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.164 › **********日志*********-S
+11:47:46.165 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852065782,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852065782|native|log|[MB]BridgeCall&&&http&&&request&&&{"data":{"bid":"1003741","referer":"https:\\/\\/g.immomo.com\\/fep\\/momo\\/m-fep-projects\\/female-ecology\\/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1"},"method":"post","url":"https:\\/\\/api.immomo.com\\/v1\\/mk\\/version\\/checkupdate","callback":"mm._callbacks.request.__BRIDGE_CALLBACK__5_1678852065779"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:47:46.165 › **********************-E
+11:47:46.165 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.166 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852065782,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:47:46.166 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.181 › **********日志*********-S
+11:47:46.181 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852065810|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://api.immomo.com/v1/mk/version/checkupdate?mkVersion=1.0.11.0，[MWC]ts=3.55163，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+    funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+    source: 'mwc',
+    workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+    diffDate: 3.5516330003738403
+  }
+}
+11:47:46.182 › **********************-E
+11:47:46.183 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.183 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852065810|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://api.immomo.com/v1/mk/version/checkupdate?mkVersion=1.0.11.0，[MWC]ts=3.55163，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+      funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+      source: 'mwc',
+      workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+      diffDate: 3.5516330003738403
+    }
+  }
+}
+11:47:46.184 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.185 › **********日志*********-S
+11:47:46.185 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852065810|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"momoid\\":\\"816470456\\",\\"isSandbox\\":0,\\"patch_url\\":\\"\\",\\"asymEncrypt\\":0,\\"mk_config\\":{},\\"zip_url\\":\\"https:\\\\/\\\\/test-g.momocdn.com\\\\/offline\\\\/1003741\\\\/1003741-1.0.11.zip\\",\\"version\\":0,\\"bid\\":1003741,\\"newest_version\\":1000000110},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852066}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__5_1678852065779"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852065810,
+    isFirstError: 0
+  }
+}
+11:47:46.186 › **********************-E
+11:47:46.186 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.187 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852065810, isFirstError: 0 }
+  }
+}
+11:47:46.187 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.194 › **********日志*********-S
+11:47:46.195 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852065810|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"momoid\\":\\"816470456\\",\\"isSandbox\\":0,\\"patch_url\\":\\"\\",\\"asymEncrypt\\":0,\\"mk_config\\":{},\\"zip_url\\":\\"https:\\\\/\\\\/test-g.momocdn.com\\\\/offline\\\\/1003741\\\\/1003741-1.0.11.zip\\",\\"version\\":0,\\"bid\\":1003741,\\"newest_version\\":1000000110},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852066}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__5_1678852065779"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852065811,
+    isFirstError: 0
+  }
+}
+11:47:46.196 › **********************-E
+11:47:46.196 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.196 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852065811, isFirstError: 0 }
+  }
+}
+11:47:46.197 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:46.303 › 写入完成
+11:47:48.775 › **********日志*********-S
+11:47:48.776 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:48.777 › **********************-E
+11:47:48.777 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:48.778 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:48.778 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:48.884 › 写入完成
+11:47:49.646 › 写入完成
+11:47:51.764 › **********日志*********-S
+11:47:51.765 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:51.770 › **********************-E
+11:47:51.771 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:51.771 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:51.771 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:51.875 › 写入完成
+11:47:52.906 › ---constants.WS_MESSAGE_TO_DEVICE---
+11:47:52.906 › {"type":"injectScript","data":{"uuid":"5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2","deviceID":"c1b2fd82a7a1f66d7f466cab93472495","wsId":"de5bbcrz6ls00000"}}
+11:47:52.911 › ---constants.WS_MESSAGE_TO_DEVICE---
+11:47:52.911 › {"type":"injectScript","data":{"uuid":"5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2","deviceID":"c1b2fd82a7a1f66d7f466cab93472495","wsId":"de5bbcrz6ls00000"}}
+11:47:52.934 › 真机bridges面板 又读取了文件
+11:47:53.042 › 写入完成
+11:47:53.251 › did-finish-load
+11:47:53.252 › did-finish-load
+11:47:53.252 › DevtoolsWin-opts.title 
+11:47:53.356 › 写入完成
+11:47:54.827 › **********日志*********-S
+11:47:54.828 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:54.830 › **********************-E
+11:47:54.832 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:54.833 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:54.834 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:54.937 › 写入完成
+11:47:57.153 › 写入完成
+11:47:57.769 › **********日志*********-S
+11:47:57.770 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:47:57.771 › **********************-E
+11:47:57.772 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:57.773 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:47:57.774 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:47:57.878 › 写入完成
+11:47:58.596 › ---constants.WS_MESSAGE_TO_DEVICE---
+11:47:58.597 › {"type":"injectScript","data":{"uuid":"5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2","deviceID":"c1b2fd82a7a1f66d7f466cab93472495","wsId":"de5bbcrz6ls00000"}}
+11:47:58.602 › ---constants.WS_MESSAGE_TO_DEVICE---
+11:47:58.603 › {"type":"injectScript","data":{"uuid":"5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2","deviceID":"c1b2fd82a7a1f66d7f466cab93472495","wsId":"de5bbcrz6ls00000"}}
+11:47:58.626 › 真机bridges面板 又读取了文件
+11:47:58.718 › 写入完成
+11:47:58.894 › did-finish-load
+11:47:58.894 › did-finish-load
+11:47:58.895 › DevtoolsWin-opts.title 
+11:47:59.012 › 写入完成
+11:48:00.762 › **********日志*********-S
+11:48:00.763 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:00.763 › **********************-E
+11:48:00.764 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:00.764 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:00.765 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:00.867 › 写入完成
+11:48:03.859 › bs9diekomu800000 onTimeout says nothing
+11:48:03.867 › **********日志*********-S
+11:48:03.868 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:03.869 › **********************-E
+11:48:03.870 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:03.870 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:03.871 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:03.975 › 写入完成
+11:48:04.259 › **********日志*********-S
+11:48:04.260 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083888,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083887|native|log|[LC]onPageStart&&&https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.260 › **********************-E
+11:48:04.260 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.261 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083888,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.261 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.297 › **********日志*********-S
+11:48:04.298 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852083924|native|log|[MB]BridgeCall&&&response&&&{\\"network_type\\":\\"wifi\\"}&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852083910"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852083924,
+    isFirstError: 0
+  }
+}
+11:48:04.299 › **********************-E
+11:48:04.299 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.300 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852083924, isFirstError: 0 }
+  }
+}
+11:48:04.302 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.303 › **********日志*********-S
+11:48:04.304 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852083924|native|log|[MB]BridgeCall&&&response&&&{\\"network_type\\":\\"wifi\\"}&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852083910"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852083924,
+    isFirstError: 0
+  }
+}
+11:48:04.304 › **********************-E
+11:48:04.304 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.305 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852083924, isFirstError: 0 }
+  }
+}
+11:48:04.305 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.306 › **********日志*********-S
+11:48:04.306 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083924,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083924|native|log|[MB]BridgeCall&&&device&&&getNetworkType&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852083910"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.306 › **********************-E
+11:48:04.307 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.307 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083924,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.307 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.311 › **********日志*********-S
+11:48:04.311 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083925,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083924|native|log|[MB]BridgeCall&&&ui&&&setPulldown&&&{"type":0}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.312 › **********************-E
+11:48:04.312 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.312 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083925,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.313 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.314 › **********日志*********-S
+11:48:04.314 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083926,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083925|native|log|[MB]BridgeCall&&&ui&&&showVerticalScrollIndicator&&&{"showIndicator":0}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.315 › **********************-E
+11:48:04.315 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.315 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083926,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.315 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.316 › **********日志*********-S
+11:48:04.316 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083927,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083926|native|log|[MB]BridgeCall&&&http&&&request&&&{"encode":0,"method":"post","dataType":"json","data":{"_version_":1000},"type":"POST","callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852083911","url":"https:\\/\\/mk.immomo.com\\/optech\\/girlgreet\\/feedGreetDetail"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.317 › **********************-E
+11:48:04.317 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.318 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083927,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.318 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.319 › **********日志*********-S
+11:48:04.319 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083936,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083936|native|log|[MB]BridgeCall&&&ui&&&loadingView&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.320 › **********************-E
+11:48:04.320 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.320 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083936,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.321 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.335 › **********日志*********-S
+11:48:04.335 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083967,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852083966|native|log|[LC]hideLoadingPage&&&onPageFinished' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.335 › **********************-E
+11:48:04.336 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.336 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083967,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.336 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.340 › **********日志*********-S
+11:48:04.340 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083967,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852083967|native|log|[MM]closeTimer&&&onPageFinished' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.340 › **********************-E
+11:48:04.341 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.341 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083967,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.341 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.343 › **********日志*********-S
+11:48:04.343 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083967,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083967|native|log|[LC]onPageFinished&&&https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.344 › **********************-E
+11:48:04.344 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.344 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083967,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.345 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.349 › **********日志*********-S
+11:48:04.349 › {
+  type: 'pageOpened',
+  data: {
+    userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+    deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+    title: '',
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1',
+    uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+  }
+}
+11:48:04.349 › **********************-E
+11:48:04.350 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.350 › {
+  level: 'log',
+  content: {
+    type: 'pageOpened',
+    data: {
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      title: '',
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1',
+      uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    }
+  }
+}
+11:48:04.350 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.361 › **********日志*********-S
+11:48:04.362 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852083989|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://mk.immomo.com/optech/girlgreet/feedGreetDetail?mkVersion=1.0.11.0，[MWC]ts=21.73106，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+    funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+    source: 'mwc',
+    workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+    diffDate: 21.731060028076172
+  }
+}
+11:48:04.363 › **********************-E
+11:48:04.363 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.363 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852083989|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://mk.immomo.com/optech/girlgreet/feedGreetDetail?mkVersion=1.0.11.0，[MWC]ts=21.73106，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+      funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+      source: 'mwc',
+      workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+      diffDate: 21.731060028076172
+    }
+  }
+}
+11:48:04.364 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.364 › **********日志*********-S
+11:48:04.365 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852083990|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"avatar\\":\\"https:\\\\/\\\\/img.momocdn.com\\\\/album\\\\/2D\\\\/24\\\\/2D24D4FF-E9E5-9E15-E01A-8E5AAC6B876220211118_S.jpg\\",\\"feedInfo\\":{\\"owner\\":\\"913350404\\",\\"gotoStr\\":\\"[查看详情|goto_commonfeed_profile|az11278903664]\\",\\"userInfo\\":null,\\"id\\":\\"az11278903664\\",\\"microvideo\\":null,\\"contentJson\\":[{\\"action\\":\\"\\",\\"color\\":\\"\\",\\"type\\":1,\\"text\\":\\"[\\\\/得意][\\\\/得意]\\"}],\\"likeCount\\":null,\\"likeInfo\\":null,\\"createTime\\":null,\\"clientLayoutPics\\":[]},\\"remoteId\\":\\"913350404\\",\\"age\\":33,\\"chatGoto\\":\\"{\\\\\\"cb_path\\\\\\":\\\\\\"\\\\\\",\\\\\\"cb_prm\\\\\\":\\\\\\"\\\\\\",\\\\\\"m\\\\\\":{\\\\\\"a\\\\\\":\\\\\\"goto_hello_chat_card\\\\\\",\\\\\\"t\\\\\\":\\\\\\"聊天\\\\\\",\\\\\\"a_id\\\\\\":\\\\\\"\\\\\\",\\\\\\"prm\\\\\\":\\\\\\"{\\\\\\\\\\\\\\"momoid\\\\\\\\\\\\\\":\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\"}\\\\\\"},\\\\\\"cb_url\\\\\\":\\\\\\"\\\\\\"}\\",\\"msg\\":null,\\"sex\\":\\"M\\",\\"name\\":\\"好惆怅1\\",\\"remoteCity\\":\\"北京市\\"},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852084}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852083911"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852083990,
+    isFirstError: 0
+  }
+}
+11:48:04.365 › **********************-E
+11:48:04.365 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.366 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852083990, isFirstError: 0 }
+  }
+}
+11:48:04.366 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.369 › **********日志*********-S
+11:48:04.370 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852083990|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"avatar\\":\\"https:\\\\/\\\\/img.momocdn.com\\\\/album\\\\/2D\\\\/24\\\\/2D24D4FF-E9E5-9E15-E01A-8E5AAC6B876220211118_S.jpg\\",\\"feedInfo\\":{\\"owner\\":\\"913350404\\",\\"gotoStr\\":\\"[查看详情|goto_commonfeed_profile|az11278903664]\\",\\"userInfo\\":null,\\"id\\":\\"az11278903664\\",\\"microvideo\\":null,\\"contentJson\\":[{\\"action\\":\\"\\",\\"color\\":\\"\\",\\"type\\":1,\\"text\\":\\"[\\\\/得意][\\\\/得意]\\"}],\\"likeCount\\":null,\\"likeInfo\\":null,\\"createTime\\":null,\\"clientLayoutPics\\":[]},\\"remoteId\\":\\"913350404\\",\\"age\\":33,\\"chatGoto\\":\\"{\\\\\\"cb_path\\\\\\":\\\\\\"\\\\\\",\\\\\\"cb_prm\\\\\\":\\\\\\"\\\\\\",\\\\\\"m\\\\\\":{\\\\\\"a\\\\\\":\\\\\\"goto_hello_chat_card\\\\\\",\\\\\\"t\\\\\\":\\\\\\"聊天\\\\\\",\\\\\\"a_id\\\\\\":\\\\\\"\\\\\\",\\\\\\"prm\\\\\\":\\\\\\"{\\\\\\\\\\\\\\"momoid\\\\\\\\\\\\\\":\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\"}\\\\\\"},\\\\\\"cb_url\\\\\\":\\\\\\"\\\\\\"}\\",\\"msg\\":null,\\"sex\\":\\"M\\",\\"name\\":\\"好惆怅1\\",\\"remoteCity\\":\\"北京市\\"},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852084}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852083911"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852083990,
+    isFirstError: 0
+  }
+}
+11:48:04.370 › **********************-E
+11:48:04.371 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.371 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852083990, isFirstError: 0 }
+  }
+}
+11:48:04.371 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.372 › **********日志*********-S
+11:48:04.372 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083993,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083993|native|log|[MB]BridgeCall&&&action&&&analyzeRecord&&&{"action_name":"content.feeddetail","require_id":"16541","log_id":"","args":{"feed_id":"az11278903664","content":"1","feed_owner":"913350404","city":"北京市","photo":"0"},"page_name":"female_ecology.feedpage","event_type":"show"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.372 › **********************-E
+11:48:04.373 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.373 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083993,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.373 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.374 › **********日志*********-S
+11:48:04.374 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852083995,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852083995|js|ERR_3.1|[JE]console.error&&&{"message":"{}","stack":"https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1:1:622 Ht@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11507 Kt@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11426 Vt@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11105 https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:34901 ……"}'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:04.375 › **********************-E
+11:48:04.375 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.376 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852083995,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:04.376 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:04.576 › 写入完成
+11:48:05.368 › **********日志*********-S
+11:48:05.369 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852084997,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852084996|js|ERR_3.1|[JE]console.error&&&{"message":"{}","stack":"https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1:1:622 Ht@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11507 Kt@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11426 Vt@https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:11105 https://test-g.momocdn.com/fep/momo/m-fep-projects/female-ecology/static/vendor.1e6cdb6c.js?_bid=1003741:7:34901 ……"}'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:05.370 › **********************-E
+11:48:05.371 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:05.372 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852084997,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:05.373 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:05.477 › 写入完成
+11:48:06.840 › **********日志*********-S
+11:48:06.841 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:06.843 › **********************-E
+11:48:06.844 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:06.844 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:06.845 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:06.956 › 写入完成
+11:48:07.328 › **********日志*********-S
+11:48:07.329 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852086958,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852086958|native|log|[MB]BridgeCall&&&fdt&&&keepScreenAlwaysLight&&&{}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:07.330 › **********************-E
+11:48:07.331 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.331 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852086958,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:07.332 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.437 › 写入完成
+11:48:07.668 › **********日志*********-S
+11:48:07.669 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852087279,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852087279|native|log|[MB]BridgeCall&&&storage&&&getItem&&&{"path":"mk_tool_hide","key":"mk_tool_hide","callback":"mm._callbacks.getItem.__BRIDGE_CALLBACK__3_1678852087278"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:07.670 › **********************-E
+11:48:07.671 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.672 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852087279,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:07.673 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.674 › **********日志*********-S
+11:48:07.675 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852087288|native|log|[MB]BridgeCall&&&response&&&1000000110&&&{"callback":"mm._callbacks.getVersion.__BRIDGE_CALLBACK__4_1678852087287"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852087288,
+    isFirstError: 0
+  }
+}
+11:48:07.675 › **********************-E
+11:48:07.676 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.676 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852087288, isFirstError: 0 }
+  }
+}
+11:48:07.677 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.678 › **********日志*********-S
+11:48:07.678 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852087288|native|log|[MB]BridgeCall&&&response&&&1000000110&&&{"callback":"mm._callbacks.getVersion.__BRIDGE_CALLBACK__4_1678852087287"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852087289,
+    isFirstError: 0
+  }
+}
+11:48:07.678 › **********************-E
+11:48:07.679 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.679 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852087289, isFirstError: 0 }
+  }
+}
+11:48:07.680 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.680 › **********日志*********-S
+11:48:07.681 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852087289,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852087288|native|log|[MB]BridgeCall&&&offline&&&getVersion&&&{"bid":"1003741","callback":"mm._callbacks.getVersion.__BRIDGE_CALLBACK__4_1678852087287"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:07.681 › **********************-E
+11:48:07.681 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.682 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852087289,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:07.682 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.698 › **********日志*********-S
+11:48:07.699 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852087291,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852087290|native|log|[MB]BridgeCall&&&http&&&request&&&{"data":{"bid":"1003741","referer":"https:\\/\\/g.immomo.com\\/fep\\/momo\\/m-fep-projects\\/female-ecology\\/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495&_offline=1"},"method":"post","url":"https:\\/\\/api.immomo.com\\/v1\\/mk\\/version\\/checkupdate","callback":"mm._callbacks.request.__BRIDGE_CALLBACK__5_1678852087287"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:07.700 › **********************-E
+11:48:07.700 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.700 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852087291,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:07.701 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.702 › **********日志*********-S
+11:48:07.702 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852087322|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://api.immomo.com/v1/mk/version/checkupdate?mkVersion=1.0.11.0，[MWC]ts=25.06304，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+    funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+    source: 'mwc',
+    workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+    diffDate: 25.06303608417511
+  }
+}
+11:48:07.703 › **********************-E
+11:48:07.703 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.703 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852087322|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=https://api.immomo.com/v1/mk/version/checkupdate?mkVersion=1.0.11.0，[MWC]ts=25.06304，method:-[MKBridgeHttp request:]_block_invoke_2，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=1003741，jsf=0.0.0,',
+      funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+      source: 'mwc',
+      workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+      diffDate: 25.06303608417511
+    }
+  }
+}
+11:48:07.705 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.708 › **********日志*********-S
+11:48:07.709 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852087322|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"momoid\\":\\"816470456\\",\\"isSandbox\\":0,\\"patch_url\\":\\"\\",\\"asymEncrypt\\":0,\\"mk_config\\":{},\\"zip_url\\":\\"https:\\\\/\\\\/test-g.momocdn.com\\\\/offline\\\\/1003741\\\\/1003741-1.0.11.zip\\",\\"version\\":0,\\"bid\\":1003741,\\"newest_version\\":1000000110},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852087}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__5_1678852087287"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852087322,
+    isFirstError: 0
+  }
+}
+11:48:07.709 › **********************-E
+11:48:07.709 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.710 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852087322, isFirstError: 0 }
+  }
+}
+11:48:07.710 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.711 › **********日志*********-S
+11:48:07.711 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852087322|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"momoid\\":\\"816470456\\",\\"isSandbox\\":0,\\"patch_url\\":\\"\\",\\"asymEncrypt\\":0,\\"mk_config\\":{},\\"zip_url\\":\\"https:\\\\/\\\\/test-g.momocdn.com\\\\/offline\\\\/1003741\\\\/1003741-1.0.11.zip\\",\\"version\\":0,\\"bid\\":1003741,\\"newest_version\\":1000000110},\\"errmsg\\":\\"success\\",\\"timesec\\":1678852087}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__5_1678852087287"}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    uploadTime: 1678852087322,
+    isFirstError: 0
+  }
+}
+11:48:07.712 › **********************-E
+11:48:07.712 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.712 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852087322, isFirstError: 0 }
+  }
+}
+11:48:07.713 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:07.814 › 写入完成
+11:48:09.479 › x08pe8ktv9c00000 onTimeout says nothing
+11:48:09.807 › **********日志*********-S
+11:48:09.808 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:09.810 › **********************-E
+11:48:09.811 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:09.811 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:09.812 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:09.920 › 写入完成
+11:48:12.823 › **********日志*********-S
+11:48:12.824 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:12.825 › **********************-E
+11:48:12.826 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:12.827 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:12.828 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:12.932 › 写入完成
+11:48:14.586 › bs9diekomu800000 onTimeout says nothing
+11:48:15.768 › **********日志*********-S
+11:48:15.769 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:15.770 › **********************-E
+11:48:15.772 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:15.772 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:15.773 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:15.879 › 写入完成
+11:48:18.818 › **********日志*********-S
+11:48:18.819 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:18.820 › **********************-E
+11:48:18.821 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:18.822 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:18.823 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:18.927 › 写入完成
+11:48:19.833 › bs9diekomu800000 onTimeout says nothing
+11:48:21.788 › **********日志*********-S
+11:48:21.791 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852101284,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852101284|native|log|[LC]appBackground' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:48:21.792 › **********************-E
+11:48:21.792 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:21.793 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852101284,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:48:21.794 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:21.801 › **********日志*********-S
+11:48:21.801 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:21.802 › **********************-E
+11:48:21.803 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:21.803 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:21.803 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:21.906 › 写入完成
+11:48:24.880 › **********日志*********-S
+11:48:24.881 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:24.883 › **********************-E
+11:48:24.884 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:24.885 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:24.886 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:24.989 › 写入完成
+11:48:25.051 › bs9diekomu800000 onTimeout says nothing
+11:48:27.896 › **********日志*********-S
+11:48:27.897 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:27.897 › **********************-E
+11:48:27.897 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:27.898 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:27.899 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:28.005 › 写入完成
+11:48:30.288 › bs9diekomu800000 onTimeout says nothing
+11:48:30.855 › **********日志*********-S
+11:48:30.855 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:30.857 › **********************-E
+11:48:30.857 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:30.858 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:30.858 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:30.964 › 写入完成
+11:48:33.973 › **********日志*********-S
+11:48:33.974 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:33.976 › **********************-E
+11:48:33.977 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:33.978 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:33.979 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:34.084 › 写入完成
+11:48:35.440 › bs9diekomu800000 onTimeout says nothing
+11:48:36.844 › **********日志*********-S
+11:48:36.844 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:36.846 › **********************-E
+11:48:36.847 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:36.848 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:36.849 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:36.955 › 写入完成
+11:48:39.911 › **********日志*********-S
+11:48:39.912 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:39.913 › **********************-E
+11:48:39.914 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:39.915 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:39.916 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:40.021 › 写入完成
+11:48:40.560 › bs9diekomu800000 onTimeout says nothing
+11:48:42.888 › **********日志*********-S
+11:48:42.889 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:42.891 › **********************-E
+11:48:42.892 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:42.892 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:42.893 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:42.997 › 写入完成
+11:48:45.671 › bs9diekomu800000 onTimeout says nothing
+11:48:45.857 › **********日志*********-S
+11:48:45.858 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:45.860 › **********************-E
+11:48:45.862 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:45.862 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:45.863 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:45.970 › 写入完成
+11:48:48.822 › **********日志*********-S
+11:48:48.823 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:48.824 › **********************-E
+11:48:48.825 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:48.825 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:48.828 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:48.935 › 写入完成
+11:48:50.782 › bs9diekomu800000 onTimeout says nothing
+11:48:51.777 › **********日志*********-S
+11:48:51.778 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:48:51.780 › **********************-E
+11:48:51.781 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:51.781 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:48:51.782 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:48:51.886 › 写入完成
+11:48:55.902 › bs9diekomu800000 onTimeout says nothing
+11:48:56.780 › pha501u97rk00000 onTimeout says nothing
+11:49:04.016 › 写入完成
+11:49:05.908 › bs9diekomu800000 onTimeout says nothing
+11:49:31.028 › 写入完成
+11:50:29.357 › **********日志*********-S
+11:50:29.360 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852229030,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852229030|native|log|[LC]appForeground' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:50:29.362 › **********************-E
+11:50:29.362 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:29.363 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852229030,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:50:29.365 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:29.470 › 写入完成
+11:50:29.758 › **********日志*********-S
+11:50:29.759 › {
+  type: 'heartBeat',
+  data: {
+    pages: { '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:29.760 › **********************-E
+11:50:29.760 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:29.761 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:29.761 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:29.869 › 写入完成
+11:50:30.372 › 写入完成
+11:50:31.401 › **********日志*********-S
+11:50:31.402 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852231079,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [
+      '1678852231079|native|log|[MB]BridgeCall&&&ui&&&close&&&{"type":1,"keep_top_page":1,"force_operation":true}&&&5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2'
+    ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:50:31.403 › **********************-E
+11:50:31.404 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.404 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852231079,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:50:31.405 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.479 › **********日志*********-S
+11:50:31.480 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852231080,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852231080|native|log|[LC]onPause' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:50:31.481 › **********************-E
+11:50:31.481 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.482 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852231080,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:50:31.483 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.588 › 写入完成
+11:50:31.826 › **********日志*********-S
+11:50:31.827 › {
+  type: 'pageRemoved',
+  data: { uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2' }
+}
+11:50:31.828 › **********************-E
+11:50:31.829 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.830 › {
+  level: 'log',
+  content: {
+    type: 'pageRemoved',
+    data: { uuid: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2' }
+  }
+}
+11:50:31.831 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.844 › **********日志*********-S
+11:50:31.845 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852231500,
+    isResourceOfflined: 1,
+    id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+    log: [ '1678852231500|native|log|[LC]destroy' ],
+    foreground: true,
+    bid: '1003741',
+    createTime: 1678852062315,
+    url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:50:31.845 › **********************-E
+11:50:31.846 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.846 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852231500,
+      isResourceOfflined: 1,
+      id: '7052B2A6-5F78-49F7-B0FB-17CC5288A21F',
+      log: '[array]',
+      foreground: true,
+      bid: '1003741',
+      createTime: 1678852062315,
+      url: 'https://g.immomo.com/fep/momo/m-fep-projects/female-ecology/index.html?_bid=1003741&_ui=256&_ui_mode=0&_ui_bg=FFDEDB&_wk=1&_resize=1&_pageID=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:50:31.846 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.847 › **********日志*********-S
+11:50:31.847 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852231506|native|MWC_LOG|[MWC]Log&&&workerId的日志清除成功，[MWC]ts=169.24763，method:+[MWCLogManager destroyWorkerLog:]，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=(null)，jsf=0.0.0,',
+    funcName: '+[MWCLogManager destroyWorkerLog:]',
+    source: 'mwc',
+    workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+    diffDate: 169.24763405323029
+  }
+}
+11:50:31.847 › **********************-E
+11:50:31.848 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:31.848 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852231506|native|MWC_LOG|[MWC]Log&&&workerId的日志清除成功，[MWC]ts=169.24763，method:+[MWCLogManager destroyWorkerLog:]，wid=5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2，bid=(null)，jsf=0.0.0,',
+      funcName: '+[MWCLogManager destroyWorkerLog:]',
+      source: 'mwc',
+      workerId: '5EBDEFCC-1ED8-4D6D-B437-98E082A2C1A2',
+      diffDate: 169.24763405323029
+    }
+  }
+}
+11:50:31.848 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:32.012 › 写入完成
+11:50:32.756 › **********日志*********-S
+11:50:32.757 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:32.758 › **********************-E
+11:50:32.758 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:32.759 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:32.760 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:32.863 › 写入完成
+11:50:35.020 › 写入完成
+11:50:35.428 › 14tm3s5txqak00000 onTimeout says nothing
+11:50:35.767 › **********日志*********-S
+11:50:35.768 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:35.768 › **********************-E
+11:50:35.769 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:35.769 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:35.770 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:35.874 › 写入完成
+11:50:38.772 › **********日志*********-S
+11:50:38.772 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:38.774 › **********************-E
+11:50:38.775 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:38.776 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:38.777 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:38.882 › 写入完成
+11:50:41.769 › **********日志*********-S
+11:50:41.772 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:41.773 › **********************-E
+11:50:41.773 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:41.774 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:41.776 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:41.879 › 写入完成
+11:50:44.756 › **********日志*********-S
+11:50:44.757 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:44.759 › **********************-E
+11:50:44.760 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:44.760 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:44.761 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:44.866 › 写入完成
+11:50:47.758 › **********日志*********-S
+11:50:47.758 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:47.758 › **********************-E
+11:50:47.759 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:47.759 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:47.759 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:47.862 › 写入完成
+11:50:50.766 › **********日志*********-S
+11:50:50.767 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:50.769 › **********************-E
+11:50:50.770 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:50.771 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:50.773 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:50.880 › 写入完成
+11:50:53.759 › **********日志*********-S
+11:50:53.762 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:53.763 › **********************-E
+11:50:53.763 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:53.764 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:53.765 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:53.869 › 写入完成
+11:50:56.803 › **********日志*********-S
+11:50:56.805 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:56.806 › **********************-E
+11:50:56.807 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:56.807 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:56.808 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:56.912 › 写入完成
+11:50:59.790 › **********日志*********-S
+11:50:59.791 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:50:59.792 › **********************-E
+11:50:59.793 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:59.794 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:50:59.794 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:50:59.898 › 写入完成
+11:51:02.757 › **********日志*********-S
+11:51:02.758 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:02.760 › **********************-E
+11:51:02.761 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:02.761 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:02.762 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:02.868 › 写入完成
+11:51:05.757 › **********日志*********-S
+11:51:05.760 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:05.761 › **********************-E
+11:51:05.762 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:05.763 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:05.763 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:05.872 › 写入完成
+11:51:08.800 › **********日志*********-S
+11:51:08.801 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:08.802 › **********************-E
+11:51:08.803 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:08.804 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:08.806 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:08.910 › 写入完成
+11:51:11.771 › **********日志*********-S
+11:51:11.773 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:11.774 › **********************-E
+11:51:11.774 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:11.775 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:11.775 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:11.878 › 写入完成
+11:51:14.843 › **********日志*********-S
+11:51:14.845 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:14.845 › **********************-E
+11:51:14.846 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:14.846 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:14.847 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:14.954 › 写入完成
+11:51:17.905 › **********日志*********-S
+11:51:17.905 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:17.906 › **********************-E
+11:51:17.906 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:17.906 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:17.907 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:18.016 › 写入完成
+11:51:20.760 › **********日志*********-S
+11:51:20.761 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:20.763 › **********************-E
+11:51:20.763 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:20.764 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:20.765 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:20.873 › 写入完成
+11:51:23.854 › **********日志*********-S
+11:51:23.855 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:23.856 › **********************-E
+11:51:23.856 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:23.857 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:23.857 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:23.868 › **********日志*********-S
+11:51:23.868 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852283542|native|MWC_DEBUG|[MWC]Log&&&没有update数据000，[MWC]ts=0.00019，method:+[MKHolderMWC create:workerId:package:]，wid=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A，bid=000，jsf=0.0.0,[STYLE:185ae2,d9e5ff,a7c3ff]',
+    funcName: '+[MKHolderMWC create:workerId:package:]',
+    source: 'mwc',
+    workerId: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A',
+    diffDate: 0.00018906593322753906
+  }
+}
+11:51:23.869 › **********************-E
+11:51:23.869 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:23.869 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852283542|native|MWC_DEBUG|[MWC]Log&&&没有update数据000，[MWC]ts=0.00019，method:+[MKHolderMWC create:workerId:package:]，wid=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A，bid=000，jsf=0.0.0,[STYLE:185ae2,d9e5ff,a7c3ff]',
+      funcName: '+[MKHolderMWC create:workerId:package:]',
+      source: 'mwc',
+      workerId: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A',
+      diffDate: 0.00018906593322753906
+    }
+  }
+}
+11:51:23.869 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:23.936 › **********日志*********-S
+11:51:23.937 › {
+  type: 'pageOpened',
+  data: {
+    userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+    deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+    title: '',
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495',
+    uuid: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+  }
+}
+11:51:23.938 › **********************-E
+11:51:23.938 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:23.939 › {
+  level: 'log',
+  content: {
+    type: 'pageOpened',
+    data: {
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      title: '',
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495',
+      uuid: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    }
+  }
+}
+11:51:23.940 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.046 › 写入完成
+11:51:24.876 › **********日志*********-S
+11:51:24.877 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852284551|native|log|[MB]BridgeCall&&&response&&&{\\"network_type\\":\\"wifi\\"}&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852284545"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    uploadTime: 1678852284552,
+    isFirstError: 1
+  }
+}
+11:51:24.878 › **********************-E
+11:51:24.879 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.879 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852284552, isFirstError: 1 }
+  }
+}
+11:51:24.880 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.883 › **********日志*********-S
+11:51:24.884 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852284552|native|log|[MB]BridgeCall&&&response&&&{\\"network_type\\":\\"wifi\\"}&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852284545"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    uploadTime: 1678852284552,
+    isFirstError: 0
+  }
+}
+11:51:24.884 › **********************-E
+11:51:24.884 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.884 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852284552, isFirstError: 0 }
+  }
+}
+11:51:24.885 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.937 › **********日志*********-S
+11:51:24.937 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852284614|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=http://local.m.immomo.com:5091/optech/girlgreet/feedGreetDetail?mkVersion=0，[MWC]ts=1.07224，method:-[MKBridgeHttp request:]_block_invoke_2，wid=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A，bid=000，jsf=0.0.0,',
+    funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+    source: 'mwc',
+    workerId: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A',
+    diffDate: 1.072242021560669
+  }
+}
+11:51:24.938 › **********************-E
+11:51:24.938 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.938 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852284614|native|MWC_LOG|[MWC]Log&&&[MK页面接口请求成功]，url=http://local.m.immomo.com:5091/optech/girlgreet/feedGreetDetail?mkVersion=0，[MWC]ts=1.07224，method:-[MKBridgeHttp request:]_block_invoke_2，wid=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A，bid=000，jsf=0.0.0,',
+      funcName: '-[MKBridgeHttp request:]_block_invoke_2',
+      source: 'mwc',
+      workerId: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A',
+      diffDate: 1.072242021560669
+    }
+  }
+}
+11:51:24.939 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.942 › **********日志*********-S
+11:51:24.942 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852284615|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"avatar\\":\\"https:\\\\/\\\\/img.momocdn.com\\\\/album\\\\/2D\\\\/24\\\\/2D24D4FF-E9E5-9E15-E01A-8E5AAC6B876220211118_S.jpg\\",\\"feedInfo\\":{\\"owner\\":\\"913350404\\",\\"gotoStr\\":\\"[查看详情|goto_commonfeed_profile|az11278903664]\\",\\"userInfo\\":null,\\"id\\":\\"az11278903664\\",\\"microvideo\\":null,\\"contentJson\\":[{\\"action\\":\\"\\",\\"color\\":\\"\\",\\"type\\":1,\\"text\\":\\"[\\\\/得意][\\\\/得意]\\"}],\\"likeCount\\":null,\\"likeInfo\\":null,\\"createTime\\":null,\\"clientLayoutPics\\":[]},\\"remoteId\\":\\"913350404\\",\\"age\\":33,\\"chatGoto\\":\\"{\\\\\\"cb_path\\\\\\":\\\\\\"\\\\\\",\\\\\\"cb_prm\\\\\\":\\\\\\"\\\\\\",\\\\\\"m\\\\\\":{\\\\\\"a\\\\\\":\\\\\\"goto_hello_chat_card\\\\\\",\\\\\\"t\\\\\\":\\\\\\"聊天\\\\\\",\\\\\\"a_id\\\\\\":\\\\\\"\\\\\\",\\\\\\"prm\\\\\\":\\\\\\"{\\\\\\\\\\\\\\"momoid\\\\\\\\\\\\\\":\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\"}\\\\\\"},\\\\\\"cb_url\\\\\\":\\\\\\"\\\\\\"}\\",\\"msg\\":null,\\"sex\\":\\"M\\",\\"name\\":\\"好惆怅1\\",\\"remoteCity\\":\\"北京市\\"},\\"errmsg\\":\\"success\\",\\"timesec\\":1631853254}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852284547"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    uploadTime: 1678852284615,
+    isFirstError: 1
+  }
+}
+11:51:24.943 › **********************-E
+11:51:24.943 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.943 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852284615, isFirstError: 1 }
+  }
+}
+11:51:24.944 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.944 › **********日志*********-S
+11:51:24.945 › {
+  type: 'log',
+  data: {
+    log: [
+      '1678852284615|native|log|[MB]BridgeCall&&&response&&&{\\"errcode\\":0,\\"ec\\":0,\\"em\\":\\"success\\",\\"data\\":{\\"avatar\\":\\"https:\\\\/\\\\/img.momocdn.com\\\\/album\\\\/2D\\\\/24\\\\/2D24D4FF-E9E5-9E15-E01A-8E5AAC6B876220211118_S.jpg\\",\\"feedInfo\\":{\\"owner\\":\\"913350404\\",\\"gotoStr\\":\\"[查看详情|goto_commonfeed_profile|az11278903664]\\",\\"userInfo\\":null,\\"id\\":\\"az11278903664\\",\\"microvideo\\":null,\\"contentJson\\":[{\\"action\\":\\"\\",\\"color\\":\\"\\",\\"type\\":1,\\"text\\":\\"[\\\\/得意][\\\\/得意]\\"}],\\"likeCount\\":null,\\"likeInfo\\":null,\\"createTime\\":null,\\"clientLayoutPics\\":[]},\\"remoteId\\":\\"913350404\\",\\"age\\":33,\\"chatGoto\\":\\"{\\\\\\"cb_path\\\\\\":\\\\\\"\\\\\\",\\\\\\"cb_prm\\\\\\":\\\\\\"\\\\\\",\\\\\\"m\\\\\\":{\\\\\\"a\\\\\\":\\\\\\"goto_hello_chat_card\\\\\\",\\\\\\"t\\\\\\":\\\\\\"聊天\\\\\\",\\\\\\"a_id\\\\\\":\\\\\\"\\\\\\",\\\\\\"prm\\\\\\":\\\\\\"{\\\\\\\\\\\\\\"momoid\\\\\\\\\\\\\\":\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\"}\\\\\\"},\\\\\\"cb_url\\\\\\":\\\\\\"\\\\\\"}\\",\\"msg\\":null,\\"sex\\":\\"M\\",\\"name\\":\\"好惆怅1\\",\\"remoteCity\\":\\"北京市\\"},\\"errmsg\\":\\"success\\",\\"timesec\\":1631853254}&&&{"callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852284547"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    uploadTime: 1678852284615,
+    isFirstError: 0
+  }
+}
+11:51:24.946 › **********************-E
+11:51:24.947 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:24.947 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: { log: '[array]', uploadTime: 1678852284615, isFirstError: 0 }
+  }
+}
+11:51:24.947 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:25.050 › 写入完成
+11:51:25.219 › **********日志*********-S
+11:51:25.220 › {
+  type: 'pageOpened',
+  data: {
+    userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+    deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+    title: '',
+    url: 'http://local.m.immomo.com:5091/index.html?_bid=000&_ui=256&source=shake',
+    uuid: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+  }
+}
+11:51:25.222 › **********************-E
+11:51:25.223 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:25.223 › {
+  level: 'log',
+  content: {
+    type: 'pageOpened',
+    data: {
+      userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 14_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 momoWebView/9.6.2 ios/5065(iPhone11,6;iOS 14.5.1;zh_CN;S2;netType/1) momoKit/1.0.0 nt/wifi',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      title: '',
+      url: 'http://local.m.immomo.com:5091/index.html?_bid=000&_ui=256&source=shake',
+      uuid: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    }
+  }
+}
+11:51:25.224 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:25.330 › 写入完成
+11:51:26.824 › **********日志*********-S
+11:51:26.825 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:26.826 › **********************-E
+11:51:26.827 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:26.828 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:26.828 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:26.943 › 写入完成
+11:51:27.642 › **********日志*********-S
+11:51:27.643 › {
+  type: 'log',
+  data: {
+    isFirstError: 1,
+    uploadTime: 1678852283616,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852283616|native|log|[LC]showLoadingPage&&&native' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.645 › **********************-E
+11:51:27.646 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.647 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 1,
+      uploadTime: 1678852283616,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.649 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.650 › **********日志*********-S
+11:51:27.650 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852283616,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852283616|native|log|[MM]createTimer' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.651 › **********************-E
+11:51:27.651 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.652 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852283616,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.652 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.653 › **********日志*********-S
+11:51:27.653 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852283616,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852283616|native|log|[LC]onWebViewCreate' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.654 › **********************-E
+11:51:27.654 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.655 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852283616,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.655 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.656 › **********日志*********-S
+11:51:27.656 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852283616,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852283616|native|log|[MM]closeTimer&&&resouce Online' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.656 › **********************-E
+11:51:27.656 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.657 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852283616,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.657 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.658 › **********日志*********-S
+11:51:27.658 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852283623,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852283623|native|log|[LC]onResume' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.658 › **********************-E
+11:51:27.659 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.659 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852283623,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.659 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.660 › **********日志*********-S
+11:51:27.660 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852283916,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852283916|native|log|[LC]onPageStart&&&http://local.m.immomo.com:5091/index.html?_bid=000&_ui=256&source=shake'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.661 › **********************-E
+11:51:27.661 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.661 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852283916,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.663 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.664 › **********日志*********-S
+11:51:27.664 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284552,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284552|native|log|[MB]BridgeCall&&&device&&&getNetworkType&&&{"callback":"mm._callbacks.getNetworkType.__BRIDGE_CALLBACK__1_1678852284545"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.664 › **********************-E
+11:51:27.665 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.665 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284552,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.666 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.666 › **********日志*********-S
+11:51:27.666 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284553,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284553|native|log|[MB]BridgeCall&&&ui&&&setPulldown&&&{"type":0}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.667 › **********************-E
+11:51:27.668 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.668 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284553,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.668 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.669 › **********日志*********-S
+11:51:27.669 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284553,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284553|native|log|[MB]BridgeCall&&&ui&&&showVerticalScrollIndicator&&&{"showIndicator":0}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.670 › **********************-E
+11:51:27.670 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.670 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284553,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.671 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.671 › **********日志*********-S
+11:51:27.671 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284556,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284556|native|log|[MB]BridgeCall&&&http&&&request&&&{"encode":0,"method":"post","dataType":"json","data":{"_version_":1000},"type":"POST","callback":"mm._callbacks.request.__BRIDGE_CALLBACK__2_1678852284547","url":"http:\\/\\/local.m.immomo.com:5091\\/optech\\/girlgreet\\/feedGreetDetail"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.672 › **********************-E
+11:51:27.672 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.672 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284556,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.673 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.673 › **********日志*********-S
+11:51:27.674 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284588,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852284588|native|log|[LC]hideLoadingPage&&&JSBridge' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.674 › **********************-E
+11:51:27.674 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.674 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284588,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.675 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.675 › **********日志*********-S
+11:51:27.676 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284588,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284588|native|log|[MB]BridgeCall&&&ui&&&loadingView&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.676 › **********************-E
+11:51:27.676 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.676 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284588,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.677 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.678 › **********日志*********-S
+11:51:27.678 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284622,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284622|native|log|[MB]BridgeCall&&&action&&&analyzeRecord&&&{"action_name":"content.feeddetail","require_id":"16541","log_id":"","args":{"feed_id":"az11278903664","content":"1","feed_owner":"913350404","city":"北京市","photo":"0"},"page_name":"female_ecology.feedpage","event_type":"show"}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.679 › **********************-E
+11:51:27.680 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.680 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284622,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.681 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.682 › **********日志*********-S
+11:51:27.682 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284625,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      `1678852284625|js|ERR_3.1|[JE]console.error&&&[Vue warn]: Error in render: "ReferenceError: Can't find variable: faceMap"\n` +
+        '\n' +
+        'found in\n' +
+        '\n' +
+        '---> <Shell> at src/pages/index/shell.vue\n' +
+        '       <Root>'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.683 › **********************-E
+11:51:27.683 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.683 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284625,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.684 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.684 › **********日志*********-S
+11:51:27.684 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284895,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852284895|native|log|[LC]hideLoadingPage&&&onPageFinished' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.685 › **********************-E
+11:51:27.685 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.685 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284895,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.685 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.686 › **********日志*********-S
+11:51:27.686 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852284895,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852284895|native|log|[LC]onPageFinished&&&http://local.m.immomo.com:5091/index.html?_bid=000&_ui=256&source=shake'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.687 › **********************-E
+11:51:27.687 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.687 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852284895,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.688 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.688 › **********日志*********-S
+11:51:27.689 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852285634,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      `1678852285634|js|ERR_3.1|[JE]console.error&&&{"message":"[Vue warn]: Error in render: \\"ReferenceError: Can't find variable: faceMap\\"\\n\\nfound in\\n\\n---> <Shell> at src/pages/index/shell.vue\\n       <Root>","stack":"http://local.m.immomo.com:5091/index.html?_bid=000&_ui=256&source=shake:1:622 warn logError globalHandleError handleError ……"}`
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.689 › **********************-E
+11:51:27.689 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.690 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852285634,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.690 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.691 › **********日志*********-S
+11:51:27.691 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852285635,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852285635|js|ERR_3.1|[JE]console.error&&&{"message":"{}","stack":"http://local.m.immomo.com:5091/index.html?_bid=000&_ui=256&source=shake:1:622 logError globalHandleError handleError  ……"}'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.691 › **********************-E
+11:51:27.692 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.692 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852285635,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.692 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.693 › **********日志*********-S
+11:51:27.693 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852287159,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852287158|native|ERR_2.5|[LC]offline error&&&{"errcode":404,"ec":404,"em":"no this version!","data":null,"errmsg":"no this version!","timesec":1678852287}'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:27.693 › **********************-E
+11:51:27.694 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.694 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852287159,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:27.695 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:27.804 › 写入完成
+11:51:28.215 › **********日志*********-S
+11:51:28.216 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852287886,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [
+      '1678852287886|native|log|[MB]BridgeCall&&&fdt&&&keepScreenAlwaysLight&&&{}&&&ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A'
+    ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:28.216 › **********************-E
+11:51:28.217 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:28.217 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852287886,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:28.217 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:28.320 › 写入完成
+11:51:29.759 › **********日志*********-S
+11:51:29.760 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:29.762 › **********************-E
+11:51:29.763 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:29.763 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:29.764 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:29.869 › 写入完成
+11:51:32.864 › **********日志*********-S
+11:51:32.866 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:32.867 › **********************-E
+11:51:32.867 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:32.867 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:32.868 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:32.970 › 写入完成
+11:51:35.839 › **********日志*********-S
+11:51:35.840 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:35.841 › **********************-E
+11:51:35.842 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:35.842 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:35.843 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:35.947 › 写入完成
+11:51:38.764 › **********日志*********-S
+11:51:38.764 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:38.765 › **********************-E
+11:51:38.766 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:38.766 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:38.767 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:38.875 › 写入完成
+11:51:41.773 › **********日志*********-S
+11:51:41.774 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:41.776 › **********************-E
+11:51:41.777 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:41.778 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:41.778 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:41.885 › 写入完成
+11:51:44.759 › **********日志*********-S
+11:51:44.760 › {
+  type: 'heartBeat',
+  data: {
+    pages: { 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A': '[object]' },
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:44.761 › **********************-E
+11:51:44.761 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:44.761 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:44.761 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:44.868 › 写入完成
+11:51:45.584 › **********日志*********-S
+11:51:45.585 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852305096,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852305096|native|log|[LC]onPause' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:45.585 › **********************-E
+11:51:45.585 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.586 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852305096,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:45.586 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.693 › 写入完成
+11:51:45.869 › **********日志*********-S
+11:51:45.870 › {
+  type: 'pageRemoved',
+  data: { uuid: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A' }
+}
+11:51:45.870 › **********************-E
+11:51:45.870 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.871 › {
+  level: 'log',
+  content: {
+    type: 'pageRemoved',
+    data: { uuid: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A' }
+  }
+}
+11:51:45.871 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.885 › **********日志*********-S
+11:51:45.886 › {
+  type: 'log',
+  data: {
+    isFirstError: 0,
+    uploadTime: 1678852305440,
+    isResourceOfflined: 0,
+    id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+    log: [ '1678852305440|native|log|[LC]destroy' ],
+    foreground: true,
+    bid: '000',
+    createTime: 1678852283616,
+    url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+  }
+}
+11:51:45.886 › **********************-E
+11:51:45.886 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.887 › {
+  level: 'log',
+  content: {
+    type: 'log',
+    data: {
+      isFirstError: 0,
+      uploadTime: 1678852305440,
+      isResourceOfflined: 0,
+      id: '75C4E421-2337-44B0-B3F0-40341F9544BD',
+      log: '[array]',
+      foreground: true,
+      bid: '000',
+      createTime: 1678852283616,
+      url: 'https://www.immomo.com/checkurl/?url=http://local.m.immomo.com:5091/index.html?_bid%3D000%26_ui%3D256%26source%3Dshake&_bid=000&_pageID=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A&_deviceId=c1b2fd82a7a1f66d7f466cab93472495'
+    }
+  }
+}
+11:51:45.887 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.888 › **********日志*********-S
+11:51:45.888 › {
+  type: 'log',
+  data: {
+    log_msg: '1678852305448|native|MWC_LOG|[MWC]Log&&&workerId的日志清除成功，[MWC]ts=21.90638，method:+[MWCLogManager destroyWorkerLog:]，wid=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A，bid=(null)，jsf=0.0.0,',
+    funcName: '+[MWCLogManager destroyWorkerLog:]',
+    source: 'mwc',
+    workerId: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A',
+    diffDate: 21.906381964683533
+  }
+}
+11:51:45.888 › **********************-E
+11:51:45.889 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:45.889 › {
+  level: 'mwc',
+  content: {
+    type: 'log',
+    data: {
+      log_msg: '1678852305448|native|MWC_LOG|[MWC]Log&&&workerId的日志清除成功，[MWC]ts=21.90638，method:+[MWCLogManager destroyWorkerLog:]，wid=ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A，bid=(null)，jsf=0.0.0,',
+      funcName: '+[MWCLogManager destroyWorkerLog:]',
+      source: 'mwc',
+      workerId: 'ECF6E76B-40AF-4AD6-91A0-D2EB8712EE8A',
+      diffDate: 21.906381964683533
+    }
+  }
+}
+11:51:45.890 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:46.005 › 写入完成
+11:51:47.818 › **********日志*********-S
+11:51:47.819 › {
+  type: 'heartBeat',
+  data: {
+    pages: {},
+    device: {
+      brand: 'apple',
+      model: 'iPhone XS Max',
+      deviceID: 'c1b2fd82a7a1f66d7f466cab93472495',
+      momoVersion: '9.6.2'
+    }
+  }
+}
+11:51:47.820 › **********************-E
+11:51:47.820 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:47.821 › {
+  level: 'log',
+  content: {
+    type: 'heartBeat',
+    data: { pages: '[object]', device: '[object]' }
+  }
+}
+11:51:47.821 › $$$$$$$$$$$$$$$$$$$$$$$$$$
+11:51:47.925 › 写入完成
+11:51:49.458 › 写入完成
+12:05:27.264 › 写入完成
+12:05:29.948 › device_manager close
+12:05:29.958 › --closeManagerWin--- {}
