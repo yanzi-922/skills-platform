@@ -1,0 +1,63 @@
+version: '3.8'
+
+services:
+  # MongoDB 数据库
+  mongodb:
+    image: mongo:6.0
+    container_name: skills-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    environment:
+      - MONGO_INITDB_DATABASE=skills-platform
+    networks:
+      - skills-network
+
+  # 后端服务
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: skills-server
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - MONGODB_URI=mongodb://mongodb:27017/skills-platform
+      - JWT_SECRET=your-super-secret-jwt-key-change-in-production
+      - JWT_EXPIRES_IN=7d
+      - ADMIN_USERNAME=admin
+      - ADMIN_PASSWORD=admin123456
+    volumes:
+      - uploads_data:/app/uploads
+    depends_on:
+      - mongodb
+    networks:
+      - skills-network
+
+  # 前端服务（生产环境使用 Nginx）
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    container_name: skills-client
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+    networks:
+      - skills-network
+
+networks:
+  skills-network:
+    driver: bridge
+
+volumes:
+  mongodb_data:
+  uploads_data:
+
